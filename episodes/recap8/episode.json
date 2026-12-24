@@ -1,0 +1,4092 @@
+{
+ "name": "Infinite Wood \u00b7 8 days in 60 seconds",
+ "duration": 75.95,
+ "fps": 30,
+ "night": 0,
+ "vignette": 0.3,
+ "data": {
+  "close": "../data/c8.json",
+  "day4": "../data/day4.json",
+  "day5": "../data/day5.json",
+  "day6": "../data/day6.json",
+  "day7": "../data/day7.json",
+  "day8": "../data/day8.json"
+ },
+ "set": {
+  "wallStone": 1,
+  "founderStone": 1,
+  "forgeStone": 1,
+  "kitchenStone": 1,
+  "campStone": 1,
+  "clouds": 0.5,
+  "cathedral": 1,
+  "rose": 1,
+  "crushN": 113,
+  "print3": 1,
+  "built7": 900,
+  "built8": 600,
+  "lib": 1,
+  "glass": 1,
+  "tower": 1,
+  "scope": -0.9,
+  "doors": 1,
+  "runes": 1,
+  "sway": 0.4,
+  "cut_west": 0,
+  "cut_east": 0
+ },
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 3.14,
+   "cam": [
+    [
+     0,
+     0,
+     4,
+     4.6
+    ],
+    [
+     3.14,
+     0,
+     4,
+     3.2
+    ]
+   ],
+   "set": {
+    "solo": true,
+    "campfire": 1,
+    "nightTint": [
+     1.0,
+     0.93,
+     0.8
+    ]
+   },
+   "night": 0,
+   "fx": [
+    {
+     "type": "birds",
+     "t0": 0.0,
+     "dur": 3.0,
+     "x0": -160,
+     "y0": 140,
+     "x1": 160,
+     "y1": -160,
+     "h": 90,
+     "n": 6,
+     "s": 3
+    }
+   ]
+  },
+  {
+   "t0": 3.14,
+   "t1": 4.1,
+   "cam": [
+    [
+     0,
+     0,
+     120,
+     1.2
+    ],
+    [
+     0.96,
+     0,
+     120,
+     0.17
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "sway": 0.4,
+    "cut_west": 0,
+    "cut_east": 0
+   },
+   "night": 0,
+   "wide": true,
+   "fx": [
+    {
+     "type": "birds",
+     "t0": 0.0,
+     "dur": 3.0,
+     "x0": -900,
+     "y0": 600,
+     "x1": 600,
+     "y1": -500,
+     "h": 260,
+     "n": 9,
+     "s": 4
+    }
+   ]
+  },
+  {
+   "t0": 4.1,
+   "t1": 7.07,
+   "cam": [
+    [
+     0,
+     0,
+     160,
+     0.17
+    ],
+    [
+     2.97,
+     0,
+     160,
+     0.21
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "sway": 0.4,
+    "cut_west": 0,
+    "cut_east": 0
+   },
+   "night": 0
+  },
+  {
+   "t0": 7.07,
+   "t1": 9.51,
+   "cam": [
+    [
+     0,
+     -1154.2,
+     1850.8,
+     1.5
+    ],
+    [
+     2.44,
+     -1154.2,
+     1850.8,
+     1.8
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": [
+     [
+      0.06,
+      300
+     ],
+     [
+      2.59,
+      600,
+      "linear"
+     ]
+    ],
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "sway": 0.4,
+    "cut_west": 0,
+    "cut_east": 0
+   },
+   "night": 0
+  },
+  {
+   "t0": 9.51,
+   "t1": 11.1,
+   "cam": [
+    [
+     0,
+     -2115.2,
+     647.4,
+     2.6
+    ],
+    [
+     1.59,
+     -2115.2,
+     647.4,
+     2.9
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "sway": 0.4,
+    "cut_west": 0,
+    "cut_east": 0
+   },
+   "night": 0,
+   "labels": [
+    {
+     "x": -2092.3,
+     "y": 717.8,
+     "h": 16,
+     "text": "YOUR NAME",
+     "size": 17,
+     "t0": 0.1
+    },
+    {
+     "x": -2104.0,
+     "y": 682.7,
+     "h": 16,
+     "text": "YOUR NAME",
+     "size": 17,
+     "t0": 0.22
+    },
+    {
+     "x": -2115.2,
+     "y": 647.4,
+     "h": 16,
+     "text": "YOUR NAME",
+     "size": 17,
+     "t0": 0.33999999999999997
+    },
+    {
+     "x": -2125.7,
+     "y": 611.9,
+     "h": 16,
+     "text": "YOUR NAME",
+     "size": 17,
+     "t0": 0.45999999999999996
+    },
+    {
+     "x": -2135.6,
+     "y": 576.2,
+     "h": 16,
+     "text": "YOUR NAME",
+     "size": 17,
+     "t0": 0.58
+    },
+    {
+     "x": -2145.0,
+     "y": 540.4,
+     "h": 16,
+     "text": "YOUR NAME",
+     "size": 17,
+     "t0": 0.7
+    }
+   ]
+  },
+  {
+   "t0": 11.1,
+   "t1": 12.35,
+   "cam": [
+    [
+     0,
+     670.0,
+     723.3333333333334,
+     1.2
+    ],
+    [
+     1.25,
+     670.0,
+     723.3333333333334,
+     1.3
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 0,
+    "glass": 0,
+    "tower": 0,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "sway": 0.4,
+    "cut_west": 0,
+    "cut_east": 0
+   },
+   "night": 0
+  },
+  {
+   "t0": 12.35,
+   "t1": 13.89,
+   "cam": [
+    [
+     0,
+     670.0,
+     743.3333333333334,
+     1.25
+    ],
+    [
+     0.06,
+     670.0,
+     743.3333333333334,
+     1.2422077922077923,
+     "linear"
+    ],
+    [
+     0.2,
+     670.0,
+     743.3333333333334,
+     1.3912727272727274,
+     "out"
+    ],
+    [
+     1.54,
+     670.0,
+     743.3333333333334,
+     1.1760000000000002
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": [
+     [
+      0,
+      0
+     ],
+     [
+      1.0,
+      1,
+      "linear"
+     ]
+    ],
+    "glass": [
+     [
+      0.9,
+      0
+     ],
+     [
+      1.5,
+      1,
+      "linear"
+     ]
+    ],
+    "tower": [
+     [
+      0.5,
+      0
+     ],
+     [
+      1.4,
+      1,
+      "linear"
+     ]
+    ],
+    "scope": [
+     [
+      1.4,
+      -2.2
+     ],
+     [
+      1.6,
+      -0.9,
+      "linear"
+     ]
+    ],
+    "doors": 1,
+    "runes": 1,
+    "sway": 0.4,
+    "cut_west": 0,
+    "cut_east": 0
+   },
+   "night": 0,
+   "shake": 3,
+   "fx": [
+    {
+     "type": "dust",
+     "t0": 0.0,
+     "dur": 1.6,
+     "x0": 670.0,
+     "y0": 713.3333333333334,
+     "r": 120
+    }
+   ]
+  },
+  {
+   "t0": 13.89,
+   "t1": 16.17,
+   "cam": [
+    [
+     0,
+     0,
+     10,
+     3.6
+    ],
+    [
+     2.28,
+     0,
+     10,
+     4.2
+    ]
+   ],
+   "set": {
+    "solo": true,
+    "campfire": 1,
+    "nightTint": [
+     1.0,
+     0.74,
+     0.52
+    ]
+   },
+   "night": 0.15
+  },
+  {
+   "t0": 16.17,
+   "t1": 17.98,
+   "cam": [
+    [
+     0,
+     0,
+     20,
+     2.6
+    ],
+    [
+     1.81,
+     0,
+     20,
+     2.3
+    ]
+   ],
+   "set": {
+    "solo": true,
+    "campfire": 1,
+    "eyes": [
+     [
+      0.06,
+      0
+     ],
+     [
+      0.66,
+      1,
+      "linear"
+     ]
+    ]
+   },
+   "night": 0.78
+  },
+  {
+   "t0": 17.98,
+   "t1": 20.203,
+   "cam": [
+    [
+     0,
+     200,
+     -200,
+     1.15
+    ],
+    [
+     2.223,
+     180,
+     -200,
+     1.3
+    ]
+   ],
+   "set": {
+    "wallStone": 0,
+    "founderStone": 0,
+    "forgeStone": 0,
+    "kitchenStone": 0,
+    "campStone": 0,
+    "clouds": 0.5,
+    "cathedral": 0,
+    "rose": 1,
+    "crushN": 0,
+    "print3": 0,
+    "built4": 0,
+    "built5": 0,
+    "built6": 0,
+    "built7": 0,
+    "built8": 0,
+    "lib": -1,
+    "bar_west": 0,
+    "bar_east": 0,
+    "nightTint": [
+     1.0,
+     0.93,
+     0.8
+    ]
+   },
+   "night": 0,
+   "crowds": [
+    {
+     "kind": "villager",
+     "shape": "column",
+     "n": 40,
+     "width": 3,
+     "spacing": 7,
+     "path": [
+      [
+       291,
+       -59
+      ],
+      [
+       262,
+       -60
+      ],
+      [
+       236,
+       -60
+      ],
+      [
+       200,
+       -58
+      ],
+      [
+       150,
+       -52
+      ],
+      [
+       90,
+       -40
+      ],
+      [
+       30,
+       -20
+      ]
+     ],
+     "moving": true,
+     "keys": [
+      [
+       0,
+       {
+        "p": 0.05
+       }
+      ],
+      [
+       2.5230000000000024,
+       {
+        "p": 0.55
+       },
+       "linear"
+      ]
+     ]
+    },
+    {
+     "kind": "villager",
+     "shape": "column",
+     "n": 40,
+     "width": 3,
+     "spacing": 7,
+     "path": [
+      [
+       287,
+       -207
+      ],
+      [
+       258,
+       -206
+      ],
+      [
+       232,
+       -205
+      ],
+      [
+       195,
+       -190
+      ],
+      [
+       150,
+       -160
+      ],
+      [
+       100,
+       -120
+      ],
+      [
+       50,
+       -80
+      ]
+     ],
+     "moving": true,
+     "keys": [
+      [
+       0,
+       {
+        "p": 0.05
+       }
+      ],
+      [
+       2.5230000000000024,
+       {
+        "p": 0.55
+       },
+       "linear"
+      ]
+     ]
+    },
+    {
+     "kind": "villager",
+     "shape": "column",
+     "n": 40,
+     "width": 3,
+     "spacing": 7,
+     "path": [
+      [
+       246,
+       -351
+      ],
+      [
+       228,
+       -350
+      ],
+      [
+       214,
+       -350
+      ],
+      [
+       180,
+       -320
+      ],
+      [
+       140,
+       -280
+      ],
+      [
+       100,
+       -230
+      ],
+      [
+       60,
+       -180
+      ]
+     ],
+     "moving": true,
+     "keys": [
+      [
+       0,
+       {
+        "p": 0.05
+       }
+      ],
+      [
+       2.5230000000000024,
+       {
+        "p": 0.55
+       },
+       "linear"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 20.203,
+   "t1": 23.17,
+   "cam": [
+    [
+     0,
+     190,
+     -70,
+     2.4
+    ],
+    [
+     2.967,
+     170,
+     -70,
+     2.7
+    ]
+   ],
+   "set": {
+    "wallStone": 0,
+    "founderStone": 0,
+    "forgeStone": 0,
+    "kitchenStone": 0,
+    "campStone": 0,
+    "clouds": 0.5,
+    "cathedral": 0,
+    "rose": 1,
+    "crushN": 0,
+    "print3": 0,
+    "built4": 0,
+    "built5": 0,
+    "built6": 0,
+    "built7": 0,
+    "built8": 0,
+    "lib": -1,
+    "bar_west": 0,
+    "bar_east": 0,
+    "nightTint": [
+     1.0,
+     0.93,
+     0.8
+    ]
+   },
+   "night": 0,
+   "crowds": [
+    {
+     "kind": "villager",
+     "shape": "column",
+     "n": 60,
+     "width": 3,
+     "spacing": 7,
+     "path": [
+      [
+       291,
+       -59
+      ],
+      [
+       262,
+       -60
+      ],
+      [
+       236,
+       -60
+      ],
+      [
+       200,
+       -58
+      ],
+      [
+       150,
+       -52
+      ],
+      [
+       90,
+       -40
+      ],
+      [
+       30,
+       -20
+      ]
+     ],
+     "moving": true,
+     "keys": [
+      [
+       0,
+       {
+        "p": 0.45
+       }
+      ],
+      [
+       3.0269999999999975,
+       {
+        "p": 0.95
+       },
+       "linear"
+      ]
+     ]
+    },
+    {
+     "kind": "villager",
+     "shape": "column",
+     "n": 60,
+     "width": 3,
+     "spacing": 7,
+     "path": [
+      [
+       287,
+       -207
+      ],
+      [
+       258,
+       -206
+      ],
+      [
+       232,
+       -205
+      ],
+      [
+       195,
+       -190
+      ],
+      [
+       150,
+       -160
+      ],
+      [
+       100,
+       -120
+      ],
+      [
+       50,
+       -80
+      ]
+     ],
+     "moving": true,
+     "keys": [
+      [
+       0,
+       {
+        "p": 0.45
+       }
+      ],
+      [
+       3.0269999999999975,
+       {
+        "p": 0.95
+       },
+       "linear"
+      ]
+     ]
+    },
+    {
+     "kind": "villager",
+     "shape": "column",
+     "n": 60,
+     "width": 3,
+     "spacing": 7,
+     "path": [
+      [
+       246,
+       -351
+      ],
+      [
+       228,
+       -350
+      ],
+      [
+       214,
+       -350
+      ],
+      [
+       180,
+       -320
+      ],
+      [
+       140,
+       -280
+      ],
+      [
+       100,
+       -230
+      ],
+      [
+       60,
+       -180
+      ]
+     ],
+     "moving": true,
+     "keys": [
+      [
+       0,
+       {
+        "p": 0.45
+       }
+      ],
+      [
+       3.0269999999999975,
+       {
+        "p": 0.95
+       },
+       "linear"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 23.17,
+   "t1": 24.12,
+   "cam": [
+    [
+     0,
+     90,
+     470,
+     1.1
+    ],
+    [
+     0.95,
+     90,
+     470,
+     1.25
+    ]
+   ],
+   "set": {
+    "wallStone": 0,
+    "founderStone": 0,
+    "forgeStone": 0,
+    "kitchenStone": 0,
+    "campStone": 0,
+    "clouds": 0.5,
+    "cathedral": 0,
+    "rose": 1,
+    "crushN": 0,
+    "print3": 0,
+    "built4": 0,
+    "built5": 0,
+    "built6": 0,
+    "built7": 0,
+    "built8": 0,
+    "lib": -1,
+    "bar_west": 0,
+    "bar_east": 0,
+    "ruins": true
+   },
+   "night": 0.72,
+   "crowds": [
+    {
+     "kind": "goblin",
+     "shape": "block",
+     "n": 60,
+     "x": 90,
+     "y": 600,
+     "w": 260,
+     "h": 120,
+     "torch": true,
+     "fewTorches": true,
+     "moving": true,
+     "keys": [
+      [
+       0,
+       {
+        "y": 660
+       }
+      ],
+      [
+       3.0,
+       {
+        "y": 590
+       },
+       "linear"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 24.12,
+   "t1": 27.48,
+   "cam": [
+    [
+     0,
+     90,
+     560,
+     1.7
+    ],
+    [
+     0.06,
+     90.0,
+     560.0,
+     1.6955357142857141,
+     "linear"
+    ],
+    [
+     0.2,
+     90.0,
+     560.0,
+     1.899,
+     "out"
+    ],
+    [
+     3.36,
+     90,
+     560,
+     1.624
+    ]
+   ],
+   "set": {
+    "wallStone": 0,
+    "founderStone": 0,
+    "forgeStone": 0,
+    "kitchenStone": 0,
+    "campStone": 0,
+    "clouds": 0.5,
+    "cathedral": 0,
+    "rose": 1,
+    "crushN": 0,
+    "print3": 0,
+    "built4": 0,
+    "built5": 0,
+    "built6": 0,
+    "built7": 0,
+    "built8": 0,
+    "lib": -1,
+    "bar_west": 0,
+    "bar_east": 0,
+    "ruins": true
+   },
+   "night": 0.66,
+   "shake": 4,
+   "crowds": [
+    {
+     "kind": "goblin",
+     "shape": "block",
+     "n": 60,
+     "x": 90,
+     "y": 600,
+     "w": 260,
+     "h": 120,
+     "torch": true,
+     "fewTorches": true,
+     "moving": true,
+     "keys": [
+      [
+       0,
+       {
+        "y": 660
+       }
+      ],
+      [
+       3.0,
+       {
+        "y": 590
+       },
+       "linear"
+      ]
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "fire",
+     "t0": 0,
+     "dur": 4,
+     "x0": 60,
+     "y0": 520,
+     "r": 70,
+     "a": 1
+    },
+    {
+     "type": "fire",
+     "t0": 0,
+     "dur": 4,
+     "x0": 130,
+     "y0": 520,
+     "r": 70,
+     "a": 1
+    },
+    {
+     "type": "fire",
+     "t0": 0,
+     "dur": 4,
+     "x0": 200,
+     "y0": 520,
+     "r": 70,
+     "a": 1
+    },
+    {
+     "type": "fire",
+     "t0": 0,
+     "dur": 4,
+     "x0": 270,
+     "y0": 520,
+     "r": 70,
+     "a": 1
+    },
+    {
+     "type": "fire",
+     "t0": 0,
+     "dur": 4,
+     "x0": 60,
+     "y0": 550,
+     "r": 70,
+     "a": 1
+    },
+    {
+     "type": "fire",
+     "t0": 0,
+     "dur": 4,
+     "x0": 130,
+     "y0": 550,
+     "r": 70,
+     "a": 1
+    },
+    {
+     "type": "fire",
+     "t0": 0,
+     "dur": 4,
+     "x0": 200,
+     "y0": 550,
+     "r": 70,
+     "a": 1
+    },
+    {
+     "type": "fire",
+     "t0": 0,
+     "dur": 4,
+     "x0": 270,
+     "y0": 550,
+     "r": 70,
+     "a": 1
+    },
+    {
+     "type": "fire",
+     "t0": 0,
+     "dur": 4,
+     "x0": 60,
+     "y0": 580,
+     "r": 70,
+     "a": 1
+    },
+    {
+     "type": "fire",
+     "t0": 0,
+     "dur": 4,
+     "x0": 130,
+     "y0": 580,
+     "r": 70,
+     "a": 1
+    },
+    {
+     "type": "fire",
+     "t0": 0,
+     "dur": 4,
+     "x0": 200,
+     "y0": 580,
+     "r": 70,
+     "a": 1
+    },
+    {
+     "type": "fire",
+     "t0": 0,
+     "dur": 4,
+     "x0": 270,
+     "y0": 580,
+     "r": 70,
+     "a": 1
+    },
+    {
+     "type": "dust",
+     "t0": 0.2,
+     "dur": 2.4,
+     "x0": 90,
+     "y0": 560,
+     "r": 140
+    }
+   ]
+  },
+  {
+   "t0": 27.48,
+   "t1": 28.65,
+   "cam": [
+    [
+     0,
+     0,
+     -1207.9558187832515,
+     1.6
+    ],
+    [
+     1.17,
+     0,
+     -1207.9558187832515,
+     1.9
+    ]
+   ],
+   "set": {
+    "wallStone": 0,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "sway": 0.4,
+    "cut_west": 0,
+    "cut_east": 0,
+    "nightTint": [
+     1.0,
+     0.74,
+     0.52
+    ]
+   },
+   "night": 0.1
+  },
+  {
+   "t0": 28.65,
+   "t1": 29.62,
+   "cam": [
+    [
+     0,
+     0,
+     -1247.9558187832515,
+     2.6
+    ],
+    [
+     0.05,
+     0.0,
+     -1247.9558187832515,
+     2.584536082474227,
+     "linear"
+    ],
+    [
+     0.19,
+     0.0,
+     -1247.9558187832515,
+     2.8946804123711343,
+     "out"
+    ],
+    [
+     0.97,
+     0,
+     -1247.9558187832515,
+     2.576
+    ]
+   ],
+   "set": {
+    "wallStone": 0,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "sway": 0.4,
+    "cut_west": 0,
+    "cut_east": 0,
+    "nightTint": [
+     1.0,
+     0.74,
+     0.52
+    ]
+   },
+   "night": 0.1,
+   "shake": 3
+  },
+  {
+   "t0": 29.62,
+   "t1": 30.79,
+   "cam": [
+    [
+     0,
+     882.3047638797588,
+     882.3047638797588,
+     1.4
+    ],
+    [
+     1.17,
+     882.3047638797588,
+     882.3047638797588,
+     1.6
+    ]
+   ],
+   "set": {
+    "wallStone": 0,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "sway": 0.4,
+    "cut_west": 0,
+    "cut_east": 0,
+    "nightTint": [
+     1.0,
+     0.74,
+     0.52
+    ]
+   },
+   "night": 0.12
+  },
+  {
+   "t0": 30.79,
+   "t1": 32.46,
+   "cam": [
+    [
+     0,
+     0,
+     60,
+     0.22
+    ],
+    [
+     1.67,
+     0,
+     60,
+     0.19
+    ]
+   ],
+   "set": {
+    "wallStone": 0,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "sway": 0.4,
+    "cut_west": 0,
+    "cut_east": 0,
+    "nightTint": [
+     1.0,
+     0.74,
+     0.52
+    ]
+   },
+   "night": 0.2
+  },
+  {
+   "t0": 32.46,
+   "t1": 33.47,
+   "cam": [
+    [
+     0,
+     -330,
+     2620,
+     0.9
+    ],
+    [
+     1.01,
+     -330,
+     2620,
+     1.0
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "sway": 0.4,
+    "cut_west": 0,
+    "cut_east": 0
+   },
+   "night": 0.35,
+   "crowds": [
+    {
+     "kind": "mage",
+     "shape": "arc",
+     "n": 100,
+     "cx": -330,
+     "cy": 2600,
+     "r": 270,
+     "a0": 3.55,
+     "a1": 5.87,
+     "rows": 2,
+     "gap": 12,
+     "squash": 0.9
+    },
+    {
+     "kind": "knight",
+     "shape": "arc",
+     "n": 300,
+     "cx": -330,
+     "cy": 2600,
+     "r": 190,
+     "a0": 3.75,
+     "a1": 5.67,
+     "rows": 5,
+     "gap": 9,
+     "keys": [
+      [
+       0,
+       {
+        "r": 230
+       }
+      ],
+      [
+       2.0,
+       {
+        "r": 150
+       },
+       "linear"
+      ]
+     ]
+    },
+    {
+     "kind": "goblin",
+     "shape": "block",
+     "n": 80,
+     "x": -330,
+     "y": 2600,
+     "w": 170,
+     "h": 50,
+     "torch": true,
+     "fewTorches": true
+    }
+   ]
+  },
+  {
+   "t0": 33.47,
+   "t1": 34.92,
+   "cam": [
+    [
+     0,
+     -330,
+     2610,
+     1.5
+    ],
+    [
+     0.05,
+     -330.0,
+     2610.0,
+     1.506896551724138,
+     "linear"
+    ],
+    [
+     0.19,
+     -330.0,
+     2610.0,
+     1.6877241379310346,
+     "out"
+    ],
+    [
+     1.45,
+     -330,
+     2610,
+     1.9040000000000001
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "sway": 0.4,
+    "cut_west": 0,
+    "cut_east": 0
+   },
+   "night": 0.38,
+   "shake": 6,
+   "spectacle": true,
+   "crowds": [
+    {
+     "kind": "mage",
+     "shape": "arc",
+     "n": 100,
+     "cx": -330,
+     "cy": 2600,
+     "r": 270,
+     "a0": 3.55,
+     "a1": 5.87,
+     "rows": 2,
+     "gap": 12,
+     "squash": 0.9
+    },
+    {
+     "kind": "knight",
+     "shape": "arc",
+     "n": 300,
+     "cx": -330,
+     "cy": 2600,
+     "r": 190,
+     "a0": 3.75,
+     "a1": 5.67,
+     "rows": 5,
+     "gap": 9,
+     "keys": [
+      [
+       0,
+       {
+        "r": 230
+       }
+      ],
+      [
+       2.0,
+       {
+        "r": 150
+       },
+       "linear"
+      ]
+     ]
+    },
+    {
+     "kind": "goblin",
+     "shape": "block",
+     "n": 80,
+     "x": -330,
+     "y": 2600,
+     "w": 170,
+     "h": 50,
+     "torch": true,
+     "fewTorches": true
+    }
+   ],
+   "fx": [
+    {
+     "type": "volley",
+     "count": 14,
+     "every": 0.13,
+     "dur": 0.45,
+     "t0": 0.1,
+     "from": [
+      -330,
+      2330
+     ],
+     "to": [
+      -330,
+      2600
+     ]
+    },
+    {
+     "type": "burst",
+     "x0": -330,
+     "y0": 2600,
+     "t0": 0.6,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "t0": 34.92,
+   "t1": 38.13,
+   "cam": [
+    [
+     0,
+     36.0,
+     -52.0,
+     3.0
+    ],
+    [
+     3.21,
+     36.0,
+     -52.0,
+     3.4
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "sway": 0.4,
+    "cut_west": 0,
+    "cut_east": 0,
+    "windows": 0.3
+   },
+   "night": 0.78
+  },
+  {
+   "t0": 38.13,
+   "t1": 40.55,
+   "cam": [
+    [
+     0,
+     0,
+     900,
+     0.75
+    ],
+    [
+     2.42,
+     0,
+     900,
+     0.85
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "sway": 0.4,
+    "cut_west": 0,
+    "cut_east": 0,
+    "windows": 1
+   },
+   "night": 0.62
+  },
+  {
+   "t0": 40.55,
+   "t1": 41.84,
+   "cam": [
+    [
+     0,
+     -470,
+     909,
+     3.4
+    ],
+    [
+     0.08,
+     -470.0,
+     909.0,
+     3.4248062015503873,
+     "linear"
+    ],
+    [
+     0.22,
+     -470.0,
+     909.0,
+     3.835782945736434,
+     "out"
+    ],
+    [
+     1.29,
+     -470,
+     909,
+     4.256
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "sway": 0.4,
+    "cut_west": 1,
+    "cut_east": 0,
+    "windows": 1,
+    "cheers": [
+     40.7
+    ]
+   },
+   "night": 0.62
+  },
+  {
+   "t0": 41.84,
+   "t1": 43.75,
+   "cam": [
+    [
+     0,
+     1233.079788611966,
+     247.93054737947128,
+     3.2
+    ],
+    [
+     1.91,
+     1233.079788611966,
+     247.93054737947128,
+     3.5
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "sway": 0.4,
+    "cut_west": 0,
+    "cut_east": 0,
+    "windows": 0.25,
+    "spy": [
+     [
+      0,
+      {
+       "a": 0.2,
+       "u": 0.25,
+       "eyes": true
+      }
+     ],
+     [
+      1.87,
+      {
+       "a": 0.2,
+       "u": 0.78,
+       "eyes": true
+      },
+      "linear"
+     ]
+    ]
+   },
+   "night": 0.8
+  },
+  {
+   "t0": 43.75,
+   "t1": 46.21,
+   "cam": [
+    [
+     0,
+     -20.0,
+     780.0,
+     1.1
+    ],
+    [
+     2.46,
+     -20.0,
+     780.0,
+     1.25
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": [
+     [
+      0,
+      0.05
+     ],
+     [
+      2.42,
+      1.0,
+      "linear"
+     ]
+    ],
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "sway": 0.4,
+    "cut_west": 0,
+    "cut_east": 0,
+    "nightTint": [
+     1.0,
+     0.93,
+     0.8
+    ]
+   },
+   "night": 0,
+   "fx": [
+    {
+     "type": "dust",
+     "t0": 0,
+     "dur": 2.0,
+     "x0": -20.0,
+     "y0": 760.0,
+     "r": 140
+    }
+   ]
+  },
+  {
+   "t0": 46.21,
+   "t1": 48.07,
+   "cam": [
+    [
+     0,
+     -1360,
+     0,
+     1.4
+    ],
+    [
+     0.06,
+     -1360.0,
+     0.0,
+     1.4064516129032256,
+     "linear"
+    ],
+    [
+     0.2,
+     -1360.0,
+     0.0,
+     1.575225806451613,
+     "out"
+    ],
+    [
+     1.86,
+     -1360,
+     0,
+     1.7920000000000003
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "sway": 0.4,
+    "cut_west": 0,
+    "cut_east": 0,
+    "windows": 1
+   },
+   "night": 0.62,
+   "shake": 7,
+   "crowds": [
+    {
+     "kind": "knight",
+     "shape": "arc",
+     "n": 140,
+     "cx": -1248,
+     "cy": 0,
+     "r": 34,
+     "a0": 2.55,
+     "a1": 3.73,
+     "rows": 4,
+     "gap": 8
+    },
+    {
+     "kind": "troll",
+     "shape": "block",
+     "n": 3,
+     "x": -1440,
+     "y": 0,
+     "w": 60,
+     "h": 150,
+     "moving": true,
+     "smash": true,
+     "keys": [
+      [
+       0,
+       {
+        "x": -1470
+       }
+      ],
+      [
+       2.0,
+       {
+        "x": -1380
+       },
+       "linear"
+      ]
+     ]
+    },
+    {
+     "kind": "goblin",
+     "shape": "block",
+     "n": 60,
+     "x": -1430,
+     "y": 0,
+     "w": 70,
+     "h": 200,
+     "torch": true,
+     "fewTorches": true,
+     "moving": true
+    }
+   ],
+   "fx": [
+    {
+     "type": "lightning",
+     "t0": 0.8500000000000014,
+     "dur": 1.2,
+     "count": 4,
+     "every": 0.25,
+     "x0": -1400,
+     "y0": 0,
+     "spread": 60
+    }
+   ]
+  },
+  {
+   "t0": 48.07,
+   "t1": 49.31,
+   "cam": [
+    [
+     0,
+     -20.0,
+     891.0,
+     2.6
+    ],
+    [
+     1.24,
+     -20.0,
+     891.0,
+     2.9
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "sway": 0.4,
+    "cut_west": 0,
+    "cut_east": 0,
+    "windows": 1,
+    "bells": [
+     48.13
+    ]
+   },
+   "night": 0.6,
+   "crowds": [
+    {
+     "kind": "wounded",
+     "shape": "block",
+     "n": 40,
+     "x": -20.0,
+     "y": 895.0,
+     "w": 110,
+     "h": 40,
+     "moving": false,
+     "keys": [
+      [
+       0,
+       {
+        "glow": 0
+       }
+      ],
+      [
+       1.0,
+       {
+        "glow": 1
+       }
+      ]
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "heal",
+     "t0": 0.0,
+     "dur": 2.0,
+     "x0": -20.0,
+     "y0": 895.0,
+     "r": 110,
+     "n": 40
+    }
+   ]
+  },
+  {
+   "t0": 49.31,
+   "t1": 50.56,
+   "cam": [
+    [
+     0,
+     5900,
+     -60,
+     0.9
+    ],
+    [
+     1.25,
+     6000,
+     -60,
+     1.0
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "sway": 0.4,
+    "cut_west": 0,
+    "cut_east": 0,
+    "nightTint": [
+     1.0,
+     0.93,
+     0.8
+    ]
+   },
+   "night": 0.08,
+   "crowds": [
+    {
+     "kind": "rider",
+     "shape": "column",
+     "n": 1,
+     "width": 1,
+     "spacing": 8,
+     "path": [
+      [
+       1248,
+       0
+      ],
+      [
+       1700,
+       0
+      ],
+      [
+       2250,
+       12
+      ],
+      [
+       2700,
+       28
+      ],
+      [
+       3300,
+       20
+      ],
+      [
+       3700,
+       0
+      ],
+      [
+       4300,
+       -60
+      ],
+      [
+       5200,
+       -120
+      ],
+      [
+       6100,
+       -60
+      ],
+      [
+       6800,
+       40
+      ],
+      [
+       7600,
+       120
+      ],
+      [
+       8500,
+       60
+      ],
+      [
+       9600,
+       -40
+      ],
+      [
+       10800,
+       30
+      ],
+      [
+       12000,
+       90
+      ],
+      [
+       12800,
+       60
+      ],
+      [
+       13160,
+       40
+      ],
+      [
+       13400,
+       96
+      ],
+      [
+       13620,
+       190
+      ],
+      [
+       13840,
+       262
+      ],
+      [
+       14000,
+       262
+      ],
+      [
+       14000,
+       214
+      ]
+     ],
+     "moving": true,
+     "keys": [
+      [
+       0,
+       {
+        "p": 0.3699
+       }
+      ],
+      [
+       1.2499999999999978,
+       {
+        "p": 0.3746
+       },
+       "linear"
+      ]
+     ],
+     "face": "fwd"
+    },
+    {
+     "kind": "knight",
+     "shape": "column",
+     "n": 12,
+     "width": 2,
+     "spacing": 9,
+     "path": [
+      [
+       1248,
+       0
+      ],
+      [
+       1700,
+       0
+      ],
+      [
+       2250,
+       12
+      ],
+      [
+       2700,
+       28
+      ],
+      [
+       3300,
+       20
+      ],
+      [
+       3700,
+       0
+      ],
+      [
+       4300,
+       -60
+      ],
+      [
+       5200,
+       -120
+      ],
+      [
+       6100,
+       -60
+      ],
+      [
+       6800,
+       40
+      ],
+      [
+       7600,
+       120
+      ],
+      [
+       8500,
+       60
+      ],
+      [
+       9600,
+       -40
+      ],
+      [
+       10800,
+       30
+      ],
+      [
+       12000,
+       90
+      ],
+      [
+       12800,
+       60
+      ],
+      [
+       13160,
+       40
+      ],
+      [
+       13400,
+       96
+      ],
+      [
+       13620,
+       190
+      ],
+      [
+       13840,
+       262
+      ],
+      [
+       14000,
+       262
+      ],
+      [
+       14000,
+       214
+      ]
+     ],
+     "moving": true,
+     "keys": [
+      [
+       0,
+       {
+        "p": 0.3681902546019729
+       }
+      ],
+      [
+       1.2499999999999978,
+       {
+        "p": 0.3728902546019729
+       },
+       "linear"
+      ]
+     ]
+    },
+    {
+     "kind": "banner",
+     "shape": "column",
+     "n": 1,
+     "width": 1,
+     "spacing": 8,
+     "path": [
+      [
+       1248,
+       0
+      ],
+      [
+       1700,
+       0
+      ],
+      [
+       2250,
+       12
+      ],
+      [
+       2700,
+       28
+      ],
+      [
+       3300,
+       20
+      ],
+      [
+       3700,
+       0
+      ],
+      [
+       4300,
+       -60
+      ],
+      [
+       5200,
+       -120
+      ],
+      [
+       6100,
+       -60
+      ],
+      [
+       6800,
+       40
+      ],
+      [
+       7600,
+       120
+      ],
+      [
+       8500,
+       60
+      ],
+      [
+       9600,
+       -40
+      ],
+      [
+       10800,
+       30
+      ],
+      [
+       12000,
+       90
+      ],
+      [
+       12800,
+       60
+      ],
+      [
+       13160,
+       40
+      ],
+      [
+       13400,
+       96
+      ],
+      [
+       13620,
+       190
+      ],
+      [
+       13840,
+       262
+      ],
+      [
+       14000,
+       262
+      ],
+      [
+       14000,
+       214
+      ]
+     ],
+     "moving": true,
+     "keys": [
+      [
+       0,
+       {
+        "p": 0.36368274400717415
+       }
+      ],
+      [
+       1.2499999999999978,
+       {
+        "p": 0.36838274400717413
+       },
+       "linear"
+      ]
+     ]
+    },
+    {
+     "kind": "cart",
+     "shape": "column",
+     "n": 6,
+     "width": 1,
+     "spacing": 30,
+     "path": [
+      [
+       1248,
+       0
+      ],
+      [
+       1700,
+       0
+      ],
+      [
+       2250,
+       12
+      ],
+      [
+       2700,
+       28
+      ],
+      [
+       3300,
+       20
+      ],
+      [
+       3700,
+       0
+      ],
+      [
+       4300,
+       -60
+      ],
+      [
+       5200,
+       -120
+      ],
+      [
+       6100,
+       -60
+      ],
+      [
+       6800,
+       40
+      ],
+      [
+       7600,
+       120
+      ],
+      [
+       8500,
+       60
+      ],
+      [
+       9600,
+       -40
+      ],
+      [
+       10800,
+       30
+      ],
+      [
+       12000,
+       90
+      ],
+      [
+       12800,
+       60
+      ],
+      [
+       13160,
+       40
+      ],
+      [
+       13400,
+       96
+      ],
+      [
+       13620,
+       190
+      ],
+      [
+       13840,
+       262
+      ],
+      [
+       14000,
+       262
+      ],
+      [
+       14000,
+       214
+      ]
+     ],
+     "moving": true,
+     "keys": [
+      [
+       0,
+       {
+        "p": 0.3621284300089677
+       }
+      ],
+      [
+       1.2499999999999978,
+       {
+        "p": 0.3668284300089677
+       },
+       "linear"
+      ]
+     ],
+     "face": "fwd",
+     "dir": 1
+    },
+    {
+     "kind": "villager",
+     "shape": "column",
+     "n": 120,
+     "width": 3,
+     "spacing": 8,
+     "path": [
+      [
+       1248,
+       0
+      ],
+      [
+       1700,
+       0
+      ],
+      [
+       2250,
+       12
+      ],
+      [
+       2700,
+       28
+      ],
+      [
+       3300,
+       20
+      ],
+      [
+       3700,
+       0
+      ],
+      [
+       4300,
+       -60
+      ],
+      [
+       5200,
+       -120
+      ],
+      [
+       6100,
+       -60
+      ],
+      [
+       6800,
+       40
+      ],
+      [
+       7600,
+       120
+      ],
+      [
+       8500,
+       60
+      ],
+      [
+       9600,
+       -40
+      ],
+      [
+       10800,
+       30
+      ],
+      [
+       12000,
+       90
+      ],
+      [
+       12800,
+       60
+      ],
+      [
+       13160,
+       40
+      ],
+      [
+       13400,
+       96
+      ],
+      [
+       13620,
+       190
+      ],
+      [
+       13840,
+       262
+      ],
+      [
+       14000,
+       262
+      ],
+      [
+       14000,
+       214
+      ]
+     ],
+     "moving": true,
+     "keys": [
+      [
+       0,
+       {
+        "p": 0.3473624470260063
+       }
+      ],
+      [
+       1.2499999999999978,
+       {
+        "p": 0.3520624470260063
+       },
+       "linear"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 50.56,
+   "t1": 53.53,
+   "cam": [
+    [
+     0,
+     14000,
+     -500,
+     0.2
+    ],
+    [
+     2.97,
+     14000,
+     -500,
+     0.28
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "sway": 0.4,
+    "cut_west": 0,
+    "cut_east": 0,
+    "nightTint": [
+     1.0,
+     0.74,
+     0.52
+    ]
+   },
+   "night": 0.2
+  },
+  {
+   "t0": 53.53,
+   "t1": 55.9,
+   "cam": [
+    [
+     0,
+     14000,
+     0,
+     2.4
+    ],
+    [
+     2.37,
+     14000,
+     0,
+     1.6
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": [
+     [
+      0,
+      0
+     ],
+     [
+      1.3,
+      1,
+      "inOut"
+     ]
+    ],
+    "runes": [
+     [
+      0,
+      0
+     ],
+     [
+      1.3,
+      1,
+      "linear"
+     ]
+    ],
+    "sway": 0.4,
+    "cut_west": 0,
+    "cut_east": 0,
+    "nightTint": [
+     0.85,
+     0.55,
+     0.5
+    ]
+   },
+   "night": 0.6,
+   "shakes": [
+    [
+     0.1,
+     4
+    ]
+   ],
+   "crowds": [
+    {
+     "kind": "dwarf",
+     "shape": "column",
+     "n": 40,
+     "width": 4,
+     "spacing": 7,
+     "path": [
+      [
+       14000,
+       -6
+      ],
+      [
+       14000,
+       40
+      ]
+     ],
+     "moving": true,
+     "keys": [
+      [
+       0,
+       {
+        "p": 0.0
+       }
+      ],
+      [
+       1.8,
+       {
+        "p": 0.9
+       },
+       "linear"
+      ]
+     ]
+    },
+    {
+     "kind": "xbow",
+     "shape": "block",
+     "n": 60,
+     "x": 14000,
+     "y": 2,
+     "w": 500,
+     "h": 2,
+     "z": 92,
+     "aim": 1,
+     "moving": false
+    }
+   ]
+  },
+  {
+   "t0": 55.9,
+   "t1": 58.1,
+   "cam": [
+    [
+     0,
+     670.0,
+     733.3333333333334,
+     1.2
+    ],
+    [
+     2.2,
+     670.0,
+     733.3333333333334,
+     1.45
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "sway": 0.4,
+    "cut_west": 0,
+    "cut_east": 0,
+    "windows": 0.6
+   },
+   "night": 0.7
+  },
+  {
+   "t0": 58.1,
+   "t1": 60.34,
+   "cam": [
+    [
+     0,
+     30000.0,
+     -286.0,
+     4.6
+    ],
+    [
+     2.24,
+     30000.0,
+     -286.0,
+     5.2
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "sway": 0.4,
+    "cut_west": 0,
+    "cut_east": 0,
+    "fresco": 1,
+    "skullGlow": 0,
+    "bookGlow": 1.2,
+    "bookOn": 1,
+    "runes8": 1,
+    "torches": 1,
+    "nightTint": [
+     0.78,
+     0.52,
+     0.36
+    ]
+   },
+   "night": 0.72,
+   "crowds": [
+    {
+     "kind": "king",
+     "shape": "points",
+     "pts": [
+      [
+       30018.0,
+       -284.0
+      ]
+     ],
+     "n": 1
+    }
+   ]
+  },
+  {
+   "t0": 60.34,
+   "t1": 65.89,
+   "cam": [
+    [
+     0,
+     670.0,
+     693.3333333333334,
+     1.6
+    ],
+    [
+     5.55,
+     670.0,
+     693.3333333333334,
+     1.8
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "sway": 0.4,
+    "cut_west": 0,
+    "cut_east": 0,
+    "windows": 0.6
+   },
+   "night": 0.72
+  },
+  {
+   "t0": 65.89,
+   "t1": 68.54,
+   "cam": [
+    [
+     0,
+     30205.0,
+     -392.0,
+     2.4
+    ],
+    [
+     2.65,
+     30205.0,
+     -392.0,
+     3.4
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "sway": 0.4,
+    "cut_west": 0,
+    "cut_east": 0,
+    "fresco": 1,
+    "skullGlow": [
+     [
+      0.3,
+      0
+     ],
+     [
+      0.9,
+      1,
+      "linear"
+     ]
+    ],
+    "bookGlow": 0.8,
+    "bookOn": 1,
+    "runes8": 1,
+    "torches": 1,
+    "nightTint": [
+     0.78,
+     0.52,
+     0.36
+    ]
+   },
+   "night": 0.76,
+   "shake": 4
+  },
+  {
+   "t0": 68.54,
+   "t1": 70.32,
+   "cam": [
+    [
+     0,
+     0,
+     150,
+     0.2
+    ],
+    [
+     1.78,
+     0,
+     150,
+     0.22
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "sway": 0.4,
+    "cut_west": 0,
+    "cut_east": 0,
+    "windows": 0.45
+   },
+   "night": 0.7
+  },
+  {
+   "t0": 70.32,
+   "t1": 74.55,
+   "cam": [
+    [
+     0,
+     -2115.2,
+     647.4,
+     1.3
+    ],
+    [
+     4.23,
+     -2115.2,
+     647.4,
+     2.4
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "sway": 0.4,
+    "cut_west": 0,
+    "cut_east": 0
+   },
+   "night": 0,
+   "labels": [
+    {
+     "x": -2092.3,
+     "y": 717.8,
+     "h": 16,
+     "text": "YOUR NAME",
+     "size": 17,
+     "t0": 0.1
+    },
+    {
+     "x": -2104.0,
+     "y": 682.7,
+     "h": 16,
+     "text": "YOUR NAME",
+     "size": 17,
+     "t0": 0.2
+    },
+    {
+     "x": -2115.2,
+     "y": 647.4,
+     "h": 16,
+     "text": "YOUR NAME",
+     "size": 17,
+     "t0": 0.30000000000000004
+    },
+    {
+     "x": -2125.7,
+     "y": 611.9,
+     "h": 16,
+     "text": "YOUR NAME",
+     "size": 17,
+     "t0": 0.4
+    },
+    {
+     "x": -2135.6,
+     "y": 576.2,
+     "h": 16,
+     "text": "YOUR NAME",
+     "size": 17,
+     "t0": 0.5
+    },
+    {
+     "x": -2145.0,
+     "y": 540.4,
+     "h": 16,
+     "text": "YOUR NAME",
+     "size": 17,
+     "t0": 0.6
+    }
+   ]
+  },
+  {
+   "t0": 74.55,
+   "t1": 75.95,
+   "cam": [
+    [
+     0,
+     0,
+     150,
+     0.19
+    ],
+    [
+     1.4,
+     0,
+     150,
+     0.2
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "sway": 0.4,
+    "cut_west": 0,
+    "cut_east": 0
+   },
+   "night": 0
+  }
+ ],
+ "captions": [
+  {
+   "t0": 0.15,
+   "t1": 1.37,
+   "text": "*8 DAYS* AGO..."
+  },
+  {
+   "t0": 1.37,
+   "t1": 3.16,
+   "text": "THIS WAS\n*ONE* HOUSE."
+  },
+  {
+   "t0": 3.16,
+   "t1": 4.12,
+   "text": "NOW !LOOK!!"
+  },
+  {
+   "t0": 4.16,
+   "t1": 7.09,
+   "text": "*19,800* OF YOU!"
+  },
+  {
+   "t0": 7.09,
+   "t1": 8.4,
+   "text": "EVERY FOLLOWER..."
+  },
+  {
+   "t0": 8.4,
+   "t1": 9.53,
+   "text": "GETS\nA *HOUSE*."
+  },
+  {
+   "t0": 9.53,
+   "t1": 11.12,
+   "text": "WITH THEIR\n*NAME* ON IT."
+  },
+  {
+   "t0": 11.12,
+   "t1": 12.37,
+   "text": "AND THE\nTOP COMMENT..."
+  },
+  {
+   "t0": 12.37,
+   "t1": 13.91,
+   "text": "DECIDES WHAT\nWE *BUILD*."
+  },
+  {
+   "t0": 13.95,
+   "t1": 15.0,
+   "text": "DAY 1."
+  },
+  {
+   "t0": 15.0,
+   "t1": 16.19,
+   "text": "ONE CABIN."
+  },
+  {
+   "t0": 16.19,
+   "t1": 18.0,
+   "text": "!RED EYES!\nIN THE DARK."
+  },
+  {
+   "t0": 18.0,
+   "t1": 20.19,
+   "text": "DAY 2...\n*2,975* OF"
+  },
+  {
+   "t0": 20.19,
+   "t1": 23.19,
+   "text": "YOU... ARRIVED\nBY *BOAT*!"
+  },
+  {
+   "t0": 23.19,
+   "t1": 24.14,
+   "text": "THAT NIGHT..."
+  },
+  {
+   "t0": 24.14,
+   "t1": 27.5,
+   "text": "GOBLINS !BURNED!\n*595* HOUSES."
+  },
+  {
+   "t0": 27.54,
+   "t1": 28.67,
+   "text": "DAY 3?"
+  },
+  {
+   "t0": 28.67,
+   "t1": 29.64,
+   "text": "A *WALL*."
+  },
+  {
+   "t0": 29.64,
+   "t1": 30.81,
+   "text": "*8* GATES."
+  },
+  {
+   "t0": 30.81,
+   "t1": 32.48,
+   "text": "*32* TOWERS."
+  },
+  {
+   "t0": 32.48,
+   "t1": 33.49,
+   "text": "DAY 4..."
+  },
+  {
+   "t0": 33.49,
+   "t1": 34.94,
+   "text": "WE !HUNTED! THEM!"
+  },
+  {
+   "t0": 34.94,
+   "t1": 36.95,
+   "text": "*214* OF US..."
+  },
+  {
+   "t0": 36.95,
+   "t1": 38.15,
+   "text": "DIDN'T COME BACK."
+  },
+  {
+   "t0": 38.19,
+   "t1": 39.38,
+   "text": "DAY 5."
+  },
+  {
+   "t0": 39.38,
+   "t1": 40.57,
+   "text": "TWO BARS..."
+  },
+  {
+   "t0": 40.57,
+   "t1": 41.86,
+   "text": "AND\nA *PARTY*."
+  },
+  {
+   "t0": 41.86,
+   "t1": 43.77,
+   "text": "AND A\n!SPY! CLIMBED IN."
+  },
+  {
+   "t0": 43.77,
+   "t1": 44.84,
+   "text": "DAY 6."
+  },
+  {
+   "t0": 44.84,
+   "t1": 46.23,
+   "text": "A *CATHEDRAL*!"
+  },
+  {
+   "t0": 46.23,
+   "t1": 47.02,
+   "text": "THEN..."
+  },
+  {
+   "t0": 47.02,
+   "t1": 48.09,
+   "text": "!TROLLS!."
+  },
+  {
+   "t0": 48.09,
+   "t1": 49.33,
+   "text": "NOBODY DIED."
+  },
+  {
+   "t0": 49.37,
+   "t1": 50.58,
+   "text": "DAY 7."
+  },
+  {
+   "t0": 50.58,
+   "t1": 51.44,
+   "text": "*200* OF US"
+  },
+  {
+   "t0": 51.44,
+   "t1": 53.55,
+   "text": "LEFT... FOR\nTHE MOUNTAINS."
+  },
+  {
+   "t0": 53.55,
+   "t1": 54.37,
+   "text": "WE FOUND A"
+  },
+  {
+   "t0": 54.37,
+   "t1": 55.92,
+   "text": "CITY OF *DWARVES*."
+  },
+  {
+   "t0": 55.92,
+   "t1": 56.93,
+   "text": "DAY 8."
+  },
+  {
+   "t0": 56.93,
+   "t1": 58.12,
+   "text": "A *LIBRARY*..."
+  },
+  {
+   "t0": 58.12,
+   "t1": 58.76,
+   "text": "AND AN OLD"
+  },
+  {
+   "t0": 58.76,
+   "t1": 60.36,
+   "text": "BOOK ABOUT\nTHE !DRAGON!."
+  },
+  {
+   "t0": 60.4,
+   "t1": 62.01,
+   "text": "ON THE\nLAST PAGE..."
+  },
+  {
+   "t0": 62.01,
+   "t1": 63.06,
+   "text": "A FOREST."
+  },
+  {
+   "t0": 63.06,
+   "t1": 64.66,
+   "text": "A ROUND WALL."
+  },
+  {
+   "t0": 64.66,
+   "t1": 65.91,
+   "text": "!US!."
+  },
+  {
+   "t0": 65.91,
+   "t1": 67.4,
+   "text": "THE !DRAGON! COMES"
+  },
+  {
+   "t0": 67.4,
+   "t1": 68.56,
+   "text": "ON *DAY 100*."
+  },
+  {
+   "t0": 68.56,
+   "t1": 70.34,
+   "text": "*92* DAYS LEFT."
+  },
+  {
+   "t0": 70.38,
+   "t1": 72.56,
+   "text": "FOLLOW... AND\nGET YOUR *HOUSE*."
+  },
+  {
+   "t0": 72.56,
+   "t1": 74.45,
+   "text": "YOUR NAME\nCOULD BE *NEXT*!"
+  }
+ ],
+ "cards": [
+  {
+   "type": "stats",
+   "t0": 4.16,
+   "t1": 7.73,
+   "y": 300,
+   "head": "FOLLOWERS",
+   "count": 19800,
+   "roll": 1.8,
+   "line1": "18,991 VILLAGERS",
+   "line2": "19,205 HOUSES",
+   "pill": "1 FOLLOWER = 1 HOUSE"
+  },
+  {
+   "type": "mlc",
+   "t0": 11.26,
+   "t1": 12.81,
+   "y": 300,
+   "text": "A LIBRARY"
+  },
+  {
+   "type": "label",
+   "t0": 13.9,
+   "t1": 17.94,
+   "y": 170,
+   "text": "DAY 1",
+   "bg": "rgba(14,14,16,0.88)",
+   "border": "#ffd43b"
+  },
+  {
+   "type": "label",
+   "t0": 17.98,
+   "t1": 27.44,
+   "y": 170,
+   "text": "DAY 2",
+   "bg": "rgba(14,14,16,0.88)",
+   "border": "#ffd43b"
+  },
+  {
+   "type": "label",
+   "t0": 27.49,
+   "t1": 32.42,
+   "y": 170,
+   "text": "DAY 3",
+   "bg": "rgba(14,14,16,0.88)",
+   "border": "#ffd43b"
+  },
+  {
+   "type": "label",
+   "t0": 32.47,
+   "t1": 38.09,
+   "y": 170,
+   "text": "DAY 4",
+   "bg": "rgba(14,14,16,0.88)",
+   "border": "#ffd43b"
+  },
+  {
+   "type": "label",
+   "t0": 38.14,
+   "t1": 43.71,
+   "y": 170,
+   "text": "DAY 5",
+   "bg": "rgba(14,14,16,0.88)",
+   "border": "#ffd43b"
+  },
+  {
+   "type": "label",
+   "t0": 43.76,
+   "t1": 49.27,
+   "y": 170,
+   "text": "DAY 6",
+   "bg": "rgba(14,14,16,0.88)",
+   "border": "#ffd43b"
+  },
+  {
+   "type": "label",
+   "t0": 49.32,
+   "t1": 55.86,
+   "y": 170,
+   "text": "DAY 7",
+   "bg": "rgba(14,14,16,0.88)",
+   "border": "#ffd43b"
+  },
+  {
+   "type": "label",
+   "t0": 55.91,
+   "t1": 60.3,
+   "y": 170,
+   "text": "DAY 8",
+   "bg": "rgba(14,14,16,0.88)",
+   "border": "#ffd43b"
+  },
+  {
+   "type": "book",
+   "t0": 60.45,
+   "t1": 65.94,
+   "y": 430,
+   "flipEnd": 61.1,
+   "treesAt": 61.95,
+   "wallAt": 63.0,
+   "usAt": 64.65,
+   "dragonAt": 65.0
+  },
+  {
+   "type": "pill",
+   "t0": 68.6,
+   "t1": 70.33,
+   "y": 300,
+   "sub": "THE DRAGON KING ARRIVES ON DAY 100",
+   "text": "92 DAYS LEFT",
+   "color": "#ff5a4e"
+  },
+  {
+   "type": "endcard",
+   "t0": 74.55,
+   "t1": 76.45,
+   "y": 330,
+   "text": "8 DAYS",
+   "pill": "FOLLOW \u00b7 GET YOUR HOUSE"
+  }
+ ],
+ "flashes": [
+  [
+   3.14,
+   0.8
+  ],
+  [
+   24.18,
+   0.3
+  ],
+  [
+   33.52,
+   0.4
+  ],
+  [
+   40.65,
+   0.25
+  ],
+  [
+   47.06,
+   0.5
+  ],
+  [
+   54.73,
+   0.5
+  ],
+  [
+   64.7,
+   0.25
+  ],
+  [
+   66.24,
+   0.3
+  ]
+ ],
+ "fadeOut": 0.2,
+ "audio": {
+  "music": {
+   "bpm": 112,
+   "key": "D",
+   "sections": [
+    [
+     0,
+     "hook"
+    ],
+    [
+     4.1,
+     "rise"
+    ],
+    [
+     15.45,
+     "build"
+    ],
+    [
+     32.46,
+     "battle"
+    ],
+    [
+     34.92,
+     "sad"
+    ],
+    [
+     38.13,
+     "tavern"
+    ],
+    [
+     43.75,
+     "battle"
+    ],
+    [
+     49.31,
+     "rise"
+    ],
+    [
+     60.34,
+     "silence"
+    ],
+    [
+     70.32,
+     "end"
+    ]
+   ]
+  },
+  "sfx": [
+   [
+    0.0,
+    "impact"
+   ],
+   [
+    0.05,
+    "whoosh"
+   ],
+   [
+    3.14,
+    "boom"
+   ],
+   [
+    3.14,
+    "riser"
+   ],
+   [
+    4.1,
+    "whoosh"
+   ],
+   [
+    4.16,
+    "pops"
+   ],
+   [
+    4.96,
+    "pops"
+   ],
+   [
+    5.76,
+    "chime"
+   ],
+   [
+    7.13,
+    "pops"
+   ],
+   [
+    8.44,
+    "pops"
+   ],
+   [
+    9.67,
+    "pop"
+   ],
+   [
+    9.97,
+    "pop"
+   ],
+   [
+    10.27,
+    "pop"
+   ],
+   [
+    11.26,
+    "pop"
+   ],
+   [
+    12.35,
+    "impact"
+   ],
+   [
+    12.55,
+    "stone"
+   ],
+   [
+    13.55,
+    "chime"
+   ],
+   [
+    13.89,
+    "whoosh"
+   ],
+   [
+    13.95,
+    "whoosh"
+   ],
+   [
+    16.23,
+    "growl_low"
+   ],
+   [
+    16.23,
+    "hush"
+   ],
+   [
+    17.98,
+    "crowd"
+   ],
+   [
+    18.28,
+    "creak"
+   ],
+   [
+    20.2,
+    "cheers"
+   ],
+   [
+    23.23,
+    "growl"
+   ],
+   [
+    24.18,
+    "boom"
+   ],
+   [
+    24.28,
+    "smash"
+   ],
+   [
+    27.48,
+    "whoosh"
+   ],
+   [
+    27.54,
+    "whoosh"
+   ],
+   [
+    28.71,
+    "impact"
+   ],
+   [
+    28.76,
+    "hammer"
+   ],
+   [
+    29.68,
+    "stone"
+   ],
+   [
+    30.85,
+    "boom"
+   ],
+   [
+    32.52,
+    "march"
+   ],
+   [
+    33.47,
+    "clash"
+   ],
+   [
+    33.57,
+    "zap"
+   ],
+   [
+    33.87,
+    "zap"
+   ],
+   [
+    34.98,
+    "hush"
+   ],
+   [
+    38.13,
+    "whoosh"
+   ],
+   [
+    38.19,
+    "whoosh"
+   ],
+   [
+    40.65,
+    "clink"
+   ],
+   [
+    40.7,
+    "cheers"
+   ],
+   [
+    41.84,
+    "hush"
+   ],
+   [
+    42.24,
+    "growl_low"
+   ],
+   [
+    43.75,
+    "stone"
+   ],
+   [
+    44.88,
+    "impact"
+   ],
+   [
+    44.98,
+    "bells"
+   ],
+   [
+    47.06,
+    "roar"
+   ],
+   [
+    47.11,
+    "thunder"
+   ],
+   [
+    48.13,
+    "chime"
+   ],
+   [
+    49.31,
+    "whoosh"
+   ],
+   [
+    49.37,
+    "hooves"
+   ],
+   [
+    50.56,
+    "horn"
+   ],
+   [
+    50.66,
+    "whoosh"
+   ],
+   [
+    53.53,
+    "door"
+   ],
+   [
+    54.73,
+    "boom"
+   ],
+   [
+    54.78,
+    "horn"
+   ],
+   [
+    55.96,
+    "chime"
+   ],
+   [
+    58.1,
+    "chime"
+   ],
+   [
+    58.7,
+    "growl_low"
+   ],
+   [
+    60.34,
+    "whoosh"
+   ],
+   [
+    60.45,
+    "whoosh"
+   ],
+   [
+    62.05,
+    "pour"
+   ],
+   [
+    63.1,
+    "creak"
+   ],
+   [
+    64.7,
+    "impact"
+   ],
+   [
+    66.19,
+    "boom"
+   ],
+   [
+    66.19,
+    "growl"
+   ],
+   [
+    68.9,
+    "tick"
+   ],
+   [
+    70.38,
+    "pops"
+   ],
+   [
+    70.88,
+    "pop"
+   ],
+   [
+    74.55,
+    "impact"
+   ],
+   [
+    75.92,
+    "cut"
+   ]
+  ],
+  "voice": [
+   [
+    "voice/tight-01.wav",
+    0.15
+   ],
+   [
+    "voice/tight-02.wav",
+    4.16
+   ],
+   [
+    "voice/tight-03.wav",
+    13.95
+   ],
+   [
+    "voice/tight-04.wav",
+    27.54
+   ],
+   [
+    "voice/tight-05.wav",
+    38.19
+   ],
+   [
+    "voice/tight-06.wav",
+    49.37
+   ],
+   [
+    "voice/tight-07.wav",
+    60.4
+   ],
+   [
+    "voice/tight-08.wav",
+    70.38
+   ]
+  ]
+ }
+}

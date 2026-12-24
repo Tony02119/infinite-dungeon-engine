@@ -1,0 +1,60 @@
+{
+ "TXT": {
+  "1": "they reached my door at midnight my worm was hungry",
+  "2": "kyle albert again a giant worm thousands of teeth the size of five trucks",
+  "3": "and tiarnan on tiktok wanted a dragon guarding gold at the very bottom",
+  "4": "new here i'm zero every like and every follow makes me stronger the top comment builds my dungeon",
+  "5": "new rule your likes are my x p now two hundred eighty four likes plus thirteen new followers",
+  "6": "they're at your door fight them or let them in",
+  "7": "neither let the worm decide",
+  "8": "it swallowed every one of them except one",
+  "9": "he's holding the red key",
+  "10": "the worm won't touch him what do i do",
+  "11": "new here follow tomorrow you decide"
+ },
+ "SRC": {
+  "1": [
+   "H",
+   0
+  ],
+  "2": [
+   "H",
+   1
+  ],
+  "3": [
+   "H",
+   2
+  ],
+  "4": [
+   "H",
+   3
+  ],
+  "5": [
+   "H",
+   4
+  ],
+  "7": [
+   "H",
+   5
+  ],
+  "8": [
+   "H",
+   6
+  ],
+  "10": [
+   "H",
+   7
+  ],
+  "6": [
+   "S",
+   0
+  ],
+  "9": [
+   "S",
+   1
+  ]
+ },
+ "REUSE": {
+  "11": "dungeon15/voice/take-10.wav"
+ }
+}

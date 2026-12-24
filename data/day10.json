@@ -1,0 +1,139 @@
+{
+ "day": 10,
+ "subscribers": 21300,
+ "subscribers_new": 1100,
+ "villagers": 20491,
+ "houses": 20705,
+ "dead": 0,
+ "dragonDays": 90,
+ "rules": 5,
+ "traps": [
+  [
+   -46,
+   30
+  ],
+  [
+   30,
+   98
+  ],
+  [
+   122,
+   30
+  ]
+ ],
+ "hall": {
+  "x": 40000.0,
+  "y": 0.0,
+  "w": 210,
+  "n": 190,
+  "s": 170,
+  "pillars": [
+   [
+    39895,
+    -120
+   ],
+   [
+    39895,
+    -10
+   ],
+   [
+    39895,
+    95
+   ],
+   [
+    40105,
+    -120
+   ],
+   [
+    40105,
+    -10
+   ],
+   [
+    40105,
+    95
+   ]
+  ],
+  "tunnels": [
+   [
+    -1.0,
+    -0.05
+   ],
+   [
+    -0.85,
+    0.5
+   ],
+   [
+    0.75,
+    -0.4
+   ],
+   [
+    1.0,
+    0.4
+   ],
+   [
+    0.0,
+    -1.0
+   ]
+  ],
+  "table": [
+   40000,
+   -30
+  ],
+  "banner": [
+   40000,
+   -180
+  ],
+  "ladder": [
+   40000,
+   158
+  ],
+  "armoury": [
+   39835,
+   110
+  ],
+  "forge": [
+   40165,
+   115
+  ]
+ },
+ "chase": [
+  [
+   320,
+   -170
+  ],
+  [
+   275,
+   -140
+  ],
+  [
+   235,
+   -110
+  ],
+  [
+   198,
+   -75
+  ],
+  [
+   165,
+   -40
+  ],
+  [
+   135,
+   0
+  ],
+  [
+   108,
+   36
+  ]
+ ],
+ "credits": {
+  "comment": "@il_muccio_",
+  "name": "Zemo",
+  "likes": 196,
+  "text": "day 8 of asking if i can be the leader of the special guards of the village? (you) we'll be the elite unit in the army for the defence of the village also, and can the principal color of us be purple?",
+  "seconds": [
+   "@jscoredd_",
+   "@helgikort"
+  ]
+ }
+}

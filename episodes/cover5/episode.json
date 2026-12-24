@@ -1,0 +1,6 @@
+{"duration": 10, "fps": 30, "night": 0.72, "vignette": 0.6,
+ "data": {"close": "../data/c5.json", "day5": "../data/day5.json"},
+ "set": {"wallStone": 1, "founderStone": 1, "forgeStone": 1, "kitchenStone": 1, "campStone": 1, "cut_west": 1, "cut_east": 1, "windows": 1, "cheers": [4.6]},
+ "title": {"t0": -10, "out": 999, "text": "DAY 5", "y": 232},
+ "captions": [{"t0": 0, "t1": 10, "text": "TONIGHT, WE PARTY.", "y": 735, "size": 40}],
+ "shots": [{"t0": 0, "t1": 10, "cam": [[0, -470, 891, 4.7], [10, -470, 891, 4.7]], "drift": 0, "push": 0}]}

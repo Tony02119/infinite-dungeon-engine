@@ -1,0 +1,477 @@
+{
+ "1": {
+  "dur": 6.85,
+  "phrases": [
+   [
+    0.04,
+    0.72,
+    "A RAT..."
+   ],
+   [
+    1.03,
+    2.37,
+    "AS BIG AS A *CASTLE*!"
+   ],
+   [
+    2.7,
+    4.16,
+    "*THOUSANDS* MORE BEHIND IT."
+   ],
+   [
+    4.49,
+    5.11,
+    "AND TODAY..."
+   ],
+   [
+    5.34,
+    6.78,
+    "THEY !ATTACK! OUR VILLAGE!"
+   ]
+  ]
+ },
+ "2": {
+  "dur": 6.25,
+  "phrases": [
+   [
+    0.04,
+    1.66,
+    "EVERY FOLLOWER GETS A *HOUSE*."
+   ],
+   [
+    1.87,
+    3.77,
+    "*100* NEW ONES TODAY!"
+   ],
+   [
+    4.08,
+    6.18,
+    "AND THE TOP COMMENT DECIDES WHAT *HAPPENS*."
+   ]
+  ]
+ },
+ "3": {
+  "dur": 10.15,
+  "phrases": [
+   [
+    0.04,
+    1.26,
+    "*26* LIKES."
+   ],
+   [
+    1.59,
+    2.55,
+    "\"MORE *ARCHERS*..."
+   ],
+   [
+    2.88,
+    5.04,
+    "WHO INFUSE *MAGIC* INTO THEIR ARROWS."
+   ],
+   [
+    5.37,
+    6.93,
+    "MAKE THE ARROWS GROW *LARGER*."
+   ],
+   [
+    7.26,
+    8.22,
+    "!FIRE! ARROWS."
+   ],
+   [
+    8.53,
+    9.41,
+    "*LIGHTNING* ARROWS.\""
+   ],
+   [
+    9.74,
+    10.08,
+    "DONE."
+   ]
+  ]
+ },
+ "4": {
+  "dur": 10.94,
+  "phrases": [
+   [
+    0.04,
+    1.24,
+    "AT THE *SCHOOL OF MAGIC*,"
+   ],
+   [
+    1.51,
+    3.19,
+    "THE *ELVES* BROUGHT THEIR BOWS."
+   ],
+   [
+    3.52,
+    5.4,
+    "THE *OLD WIZARD* BROUGHT THE FIRE."
+   ],
+   [
+    5.73,
+    8.37,
+    "ARROWS OF !FLAME!! ARROWS OF *LIGHTNING*!"
+   ],
+   [
+    8.7,
+    9.56,
+    "AND ARROWS..."
+   ],
+   [
+    9.89,
+    10.87,
+    "THAT *GROW*."
+   ]
+  ]
+ },
+ "5": {
+  "dur": 8.85,
+  "phrases": [
+   [
+    0.04,
+    1.06,
+    "BUT FAR AWAY..."
+   ],
+   [
+    1.39,
+    3.25,
+    "OUR *EXPEDITION* WAS COMING HOME."
+   ],
+   [
+    3.58,
+    5.62,
+    "*200* LEFT ON DAY 7."
+   ],
+   [
+    5.95,
+    6.71,
+    "AND THE FOREST..."
+   ],
+   [
+    7.04,
+    8.78,
+    "IS *BIGGER* THAN WE EVER KNEW."
+   ]
+  ]
+ },
+ "6": {
+  "dur": 10.89,
+  "phrases": [
+   [
+    0.04,
+    1.98,
+    "A FOREST OF *ICE* IN THE NORTH."
+   ],
+   [
+    2.31,
+    4.33,
+    "A FOREST OF !BLOOD! IN THE SOUTH."
+   ],
+   [
+    4.66,
+    5.38,
+    "*CANYONS*."
+   ],
+   [
+    5.71,
+    7.01,
+    "TREES OF *STONE*."
+   ],
+   [
+    7.34,
+    8.52,
+    "A *BLACK* FOREST."
+   ],
+   [
+    8.85,
+    9.79,
+    "AND IN THE WEST..."
+   ],
+   [
+    10.12,
+    10.82,
+    "A !SWAMP!."
+   ]
+  ]
+ },
+ "7": {
+  "dur": 13.76,
+  "phrases": [
+   [
+    0.04,
+    0.9,
+    "IN THE SWAMP..."
+   ],
+   [
+    1.23,
+    2.43,
+    "SOMETHING !WOKE UP!."
+   ],
+   [
+    2.76,
+    3.96,
+    "THE !ROT KING!."
+   ],
+   [
+    4.29,
+    6.39,
+    "A RAT AS TALL AS OUR *GREAT HALL*."
+   ],
+   [
+    6.72,
+    8.1,
+    "A CROWN OF *BONES*."
+   ],
+   [
+    8.41,
+    9.71,
+    "A *SHAMAN* ON ITS BACK."
+   ],
+   [
+    10.04,
+    11.62,
+    "!60! SOLDIERS DIED..."
+   ],
+   [
+    11.95,
+    13.69,
+    "SO ONE *RIDER* COULD ESCAPE."
+   ]
+  ]
+ },
+ "8": {
+  "dur": 3.25,
+  "phrases": [
+   [
+    0.04,
+    1.16,
+    "HE RODE ALL NIGHT."
+   ],
+   [
+    1.43,
+    2.13,
+    "\"THEY'RE !COMING!!"
+   ],
+   [
+    2.38,
+    3.18,
+    "FROM THE !WEST!!\""
+   ]
+  ]
+ },
+ "9": {
+  "dur": 10.42,
+  "phrases": [
+   [
+    0.04,
+    0.82,
+    "FIRST..."
+   ],
+   [
+    1.11,
+    2.11,
+    "THE *GOLD MINE*."
+   ],
+   [
+    2.44,
+    2.96,
+    "!GONE!."
+   ],
+   [
+    3.29,
+    5.07,
+    "THEN THE HOUSES *OUTSIDE THE WALLS*."
+   ],
+   [
+    5.4,
+    5.9,
+    "!GONE!."
+   ],
+   [
+    6.23,
+    6.93,
+    "ITS BREATH..."
+   ],
+   [
+    7.26,
+    8.46,
+    "A !GREEN CLOUD!."
+   ],
+   [
+    8.79,
+    10.35,
+    "NOBODY BREATHES TWICE."
+   ]
+  ]
+ },
+ "10": {
+  "dur": 4.5,
+  "phrases": [
+   [
+    0.04,
+    2.6,
+    "THE WEST GATE OF THE SECOND WALL... !BROKE!!"
+   ],
+   [
+    2.93,
+    4.43,
+    "AND THE RATS !POURED IN!."
+   ]
+  ]
+ },
+ "11": {
+  "dur": 9.06,
+  "phrases": [
+   [
+    0.04,
+    2.24,
+    "THE *STONE SHIELDS* HELD THE LAST GATE."
+   ],
+   [
+    2.57,
+    4.09,
+    "THE MAGES CALLED THE *LIGHTNING*!"
+   ],
+   [
+    4.42,
+    7.06,
+    "BUT THE SHAMAN RAISED A DOME OF !BLACK WATER!..."
+   ],
+   [
+    7.39,
+    8.99,
+    "AND THE LIGHTNING !BOUNCED OFF!."
+   ]
+  ]
+ },
+ "12": {
+  "dur": 7.33,
+  "phrases": [
+   [
+    0.04,
+    1.98,
+    "THEN THE *ARCHERS* CLIMBED THE WALL."
+   ],
+   [
+    2.31,
+    3.61,
+    "*ELVES* AND *VILLAGERS*."
+   ],
+   [
+    3.94,
+    5.0,
+    "SIDE BY SIDE."
+   ],
+   [
+    5.33,
+    5.71,
+    "\"WAIT..."
+   ],
+   [
+    6.04,
+    7.26,
+    "FOR THE SHIELD TO *FALL*.\""
+   ]
+  ]
+ },
+ "13": {
+  "dur": 7.04,
+  "phrases": [
+   [
+    0.04,
+    0.76,
+    "!NOW!!"
+   ],
+   [
+    1.01,
+    3.63,
+    "!FIRE!! *LIGHTNING*! AND ONE ARROW..."
+   ],
+   [
+    3.86,
+    5.46,
+    "GREW AS TALL AS A *TOWER*!"
+   ],
+   [
+    5.79,
+    6.97,
+    "IT WENT THROUGH THE !CROWN!."
+   ]
+  ]
+ },
+ "14": {
+  "dur": 9.69,
+  "phrases": [
+   [
+    0.04,
+    1.38,
+    "THE ROT KING *FELL*."
+   ],
+   [
+    1.71,
+    2.79,
+    "THE RATS RAN."
+   ],
+   [
+    3.12,
+    4.34,
+    "BUT THE WEST IS !GONE!."
+   ],
+   [
+    4.92,
+    6.32,
+    "!1,000! DEAD."
+   ],
+   [
+    6.65,
+    7.53,
+    "RULE *5*:"
+   ],
+   [
+    7.86,
+    9.62,
+    "WE NEVER FORGET OUR DEAD."
+   ]
+  ]
+ },
+ "15": {
+  "dur": 6.0,
+  "phrases": [
+   [
+    0.04,
+    3.14,
+    "THE SHAMAN ESCAPED... INTO THE *BLACK FOREST*."
+   ],
+   [
+    3.47,
+    4.15,
+    "AND THERE..."
+   ],
+   [
+    4.73,
+    5.93,
+    "SOMEONE WAS !WAITING!."
+   ]
+  ]
+ },
+ "16": {
+  "dur": 6.89,
+  "phrases": [
+   [
+    0.04,
+    2.8,
+    "*20,441* OF US."
+   ],
+   [
+    3.13,
+    4.43,
+    "*85* DAYS LEFT."
+   ],
+   [
+    4.76,
+    6.82,
+    "FOLLOW... AND GET YOUR *HOUSE*!"
+   ]
+  ]
+ }
+}

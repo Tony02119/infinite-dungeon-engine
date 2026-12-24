@@ -1,0 +1,9383 @@
+{
+ "name": "Infinite Dungeon \u00b7 Day 7 \u00b7 The labyrinth",
+ "duration": 105.11,
+ "fps": 30,
+ "night": 0,
+ "vignette": 0.3,
+ "kinetic": 1,
+ "data": {
+  "close": "../data/c23.json",
+  "day4": "../data/day4.json",
+  "day5": "../data/day5.json",
+  "day6": "../data/day6.json",
+  "day7": "../data/day7.json",
+  "day8": "../data/day8.json",
+  "day9": "../data/day9.json",
+  "day10": "../data/day10.json",
+  "day11": "../data/day11.json",
+  "day12": "../data/day12.json",
+  "day13": "../data/day13.json",
+  "day14": "../data/day14.json",
+  "day15": "../data/day15.json",
+  "day16": "../data/day16.json",
+  "day17": "../data/day17.json",
+  "day18": "../data/day18.json",
+  "day19": "../data/day19.json",
+  "day20": "../data/day20.json",
+  "day21": "../data/day21.json",
+  "day22": "../data/day22.json",
+  "day23": "../data/day23.json"
+ },
+ "set": {
+  "wallStone": 1,
+  "founderStone": 1,
+  "forgeStone": 1,
+  "kitchenStone": 1,
+  "campStone": 1,
+  "clouds": 0.5,
+  "cathedral": 1,
+  "rose": 1,
+  "crushN": 113,
+  "print3": 1,
+  "built7": 900,
+  "built8": 600,
+  "lib": 1,
+  "glass": 1,
+  "tower": 1,
+  "scope": -0.9,
+  "doors": 1,
+  "runes": 1,
+  "wall2": 1,
+  "ballistas": 1,
+  "built9": 400,
+  "built10": 2000,
+  "built11": 900,
+  "built12": 300,
+  "built13": 300,
+  "built14": 200,
+  "built15": 200,
+  "built16": 80,
+  "built17": 120,
+  "built18": 200,
+  "built19": 50,
+  "built20": 30,
+  "built21": 10,
+  "built22": 0,
+  "built23": 0,
+  "build13": 1.2,
+  "nightTint": [
+   1.0,
+   0.93,
+   0.8
+  ],
+  "wallDead": 1,
+  "candle12": 1,
+  "lant14": 1,
+  "mine15": 1,
+  "rotA15": 1,
+  "rotB15": 0,
+  "breach15": 0,
+  "rkx15": 900000,
+  "rky15": -6,
+  "rkdir15": 1,
+  "rkstuck15": 1,
+  "rkdead15": 1,
+  "rknosham15": 1,
+  "fog15": 0,
+  "yard16": 1,
+  "tame16": 1,
+  "rune16": 0.35,
+  "nests16": 5,
+  "clean19": 1,
+  "guild19": 1,
+  "gold19": 1,
+  "wall19": 1,
+  "wall219": 1,
+  "town19": 1,
+  "founder19": 1,
+  "gx20": 2222,
+  "gy20": 1388,
+  "gpose20": 4,
+  "geyes20": 1,
+  "gcrack20": 0.4,
+  "gwater20": 0,
+  "gmist20": 0,
+  "gpool20": 1,
+  "ghole20": 1,
+  "gclue20": 0,
+  "gwarm20": 1,
+  "gtree20": 0,
+  "lake21": 0.3,
+  "arch21": 1,
+  "archel21": 1,
+  "archaim21": 0,
+  "vil21": 1,
+  "bless21": 0.3,
+  "beam21": 0,
+  "isbless21": 0,
+  "watch21": 0,
+  "snow21": 0,
+  "isk21": 1,
+  "freeze22": 0,
+  "things22": 0,
+  "rip22": 0,
+  "tow22": 0,
+  "rew22": 0,
+  "dome22": 1,
+  "dglow22": 1,
+  "arrows22": 0,
+  "eyes22": 0,
+  "look22": 0,
+  "ring22": 1,
+  "hg23": 0,
+  "crack23": 0,
+  "fall23": 0,
+  "raze23": 0,
+  "rzx23": 0,
+  "rzy23": 0,
+  "fire23": 0,
+  "ash23": 0,
+  "smoke23": 0,
+  "arch23": 0,
+  "pass23": 0,
+  "real23": 0,
+  "black23": 0,
+  "wake23": 0,
+  "phone23": 0,
+  "choice23": 0,
+  "wing23": 0,
+  "hgdesk23": 1
+ },
+ "hud": {
+  "from": 28.26,
+  "to": 97.1,
+  "day": 7,
+  "dungeon": 1,
+  "place": "THE INFINITE DUNGEON",
+  "boxLabel": "LEGENDARY HERO",
+  "evoName": "GOBLIN",
+  "evoMax": 1000,
+  "evoUnit": "XP",
+  "builds": 8,
+  "labels": [
+   "MONSTERS",
+   "BUILDS"
+  ],
+  "evo": [
+   [
+    0,
+    973
+   ],
+   [
+    54.93,
+    973
+   ],
+   [
+    56.66,
+    1000
+   ]
+  ],
+  "clock": [
+   [
+    28.26,
+    "7:10 AM"
+   ],
+   [
+    62.37,
+    "7:35 AM"
+   ],
+   [
+    62.4,
+    "8:05 AM"
+   ],
+   [
+    62.41,
+    "8:06 AM"
+   ],
+   [
+    62.44,
+    "11:59 PM"
+   ],
+   [
+    63.63,
+    "11:59 PM"
+   ],
+   [
+    63.64,
+    "12:00 AM"
+   ],
+   [
+    105.08,
+    "12:25 AM"
+   ],
+   [
+    105.11,
+    "12:31 AM"
+   ]
+  ],
+  "villagers": [
+   [
+    0,
+    14
+   ],
+   [
+    49.18,
+    14
+   ],
+   [
+    49.48,
+    15
+   ],
+   [
+    61.04,
+    15
+   ],
+   [
+    61.34,
+    16
+   ]
+  ],
+  "houses": [
+   [
+    0,
+    8
+   ],
+   [
+    29.66,
+    8
+   ],
+   [
+    29.98,
+    9
+   ],
+   [
+    41.41,
+    9
+   ],
+   [
+    41.73,
+    10
+   ]
+  ],
+  "dragon": [
+   [
+    0,
+    94
+   ],
+   [
+    88.71,
+    94
+   ],
+   [
+    88.76,
+    93
+   ]
+  ],
+  "dragonPulse": [
+   88.71
+  ],
+  "rules": [
+   [
+    0,
+    4
+   ]
+  ],
+  "deltas": [
+   {
+    "t0": 29.68,
+    "text": "+1 ARMORY",
+    "color": "#8ad8ff"
+   },
+   {
+    "t0": 41.43,
+    "text": "+1 LABYRINTH",
+    "color": "#5ef2ff"
+   },
+   {
+    "t0": 49.18,
+    "text": "+1 MINOTAUR",
+    "color": "#ff5a4a"
+   },
+   {
+    "t0": 61.04,
+    "text": "+1 SKELETON",
+    "color": "#8fd45a"
+   }
+  ]
+ },
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 1.41,
+   "cam": [
+    [
+     0,
+     68.424,
+     73.324,
+     92
+    ],
+    [
+     1.41,
+     68.562,
+     73.462,
+     104,
+     "sine"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 1,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 0.4,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "egA": 0,
+    "gA": 0,
+    "kA": 0,
+    "pu": 117.0,
+    "pN": 6,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "zx": -9.5,
+    "zy": -4.6,
+    "zz": -80.0,
+    "zf": 1,
+    "zmouth": [
+     [
+      0,
+      2
+     ],
+     [
+      0.51,
+      2
+     ]
+    ],
+    "zears": 1,
+    "zglow": 1,
+    "zwig": 1,
+    "zpop": [
+     [
+      0,
+      1.0
+     ],
+     [
+      0.61,
+      1
+     ],
+     [
+      0.66,
+      0.92
+     ],
+     [
+      0.91,
+      1.08,
+      "back"
+     ],
+     [
+      1.21,
+      1,
+      "sine"
+     ]
+    ],
+    "zpick": 1,
+    "zsw": 0,
+    "dgLab": [
+     {
+      "x": -9.5,
+      "y": -4.6,
+      "z": -78.72,
+      "text": "ZERO",
+      "sub": "THE GOBLIN",
+      "t0": 0.58,
+      "dx": 92,
+      "dy": -40,
+      "size": 40,
+      "col": "#8fd45a"
+     }
+    ],
+    "dgPhase": [
+     [
+      0,
+      0.0
+     ],
+     [
+      1.154,
+      1.0,
+      "linear"
+     ],
+     [
+      1.41,
+      1.2218,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": 68.424,
+    "fgy23": 73.324,
+    "fgs23": 92
+   },
+   "night": 0,
+   "noHud": true,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 830
+  },
+  {
+   "t0": 1.41,
+   "t1": 3.35,
+   "cam": [
+    [
+     0,
+     68.562,
+     73.462,
+     104
+    ],
+    [
+     1.94,
+     63.8,
+     63.8,
+     12.5,
+     "inout"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 1,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": [
+     [
+      0,
+      0.4
+     ],
+     [
+      1.94,
+      1.6,
+      "linear"
+     ]
+    ],
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "egA": 0,
+    "gA": 0,
+    "kA": 0,
+    "pu": 117.0,
+    "pN": 6,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "zx": -9.5,
+    "zy": -4.6,
+    "zz": -80.0,
+    "zf": 1,
+    "zmouth": 2,
+    "zears": 0.9,
+    "zpick": 1,
+    "dgPhase": [
+     [
+      0,
+      1.2218
+     ],
+     [
+      0.898,
+      2.0,
+      "linear"
+     ],
+     [
+      1.94,
+      2.9029,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": 68.562,
+    "fgy23": 73.462,
+    "fgs23": 104
+   },
+   "night": 0,
+   "noHud": true,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 780,
+   "wide": true
+  },
+  {
+   "t0": 3.35,
+   "t1": 5.77,
+   "cam": [
+    [
+     0,
+     63.8,
+     63.8,
+     12.5
+    ],
+    [
+     2.42,
+     63.741,
+     63.741,
+     13.5,
+     "sine"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 1,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 1.6,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "egA": 0,
+    "gA": 0,
+    "kA": 0,
+    "pu": 117.0,
+    "pN": 6,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "zx": -9.5,
+    "zy": -4.6,
+    "zz": -80.0,
+    "dgGhost": [
+     [
+      0,
+      0
+     ],
+     [
+      0.6,
+      2,
+      "linear"
+     ]
+    ],
+    "dgQ": 1,
+    "dgGmax": 2,
+    "dgOrd": 0,
+    "dgGLab": [
+     {
+      "text": "INSTAGRAM",
+      "col": "#ff7ac0"
+     },
+     {
+      "text": "TIKTOK",
+      "col": "#5ef2ff"
+     }
+    ],
+    "dgPhase": [
+     [
+      0,
+      2.9029
+     ],
+     [
+      0.112,
+      3.0,
+      "linear"
+     ],
+     [
+      1.265,
+      4.0,
+      "linear"
+     ],
+     [
+      2.419,
+      5.0,
+      "linear"
+     ],
+     [
+      2.42,
+      5.0008,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": 63.8,
+    "fgy23": 63.8,
+    "fgs23": 12.5
+   },
+   "night": 0,
+   "noHud": true,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 790
+  },
+  {
+   "t0": 5.77,
+   "t1": 6.57,
+   "cam": [
+    [
+     0,
+     -5.842,
+     42.258,
+     54
+    ],
+    [
+     0.8,
+     -5.555,
+     42.545,
+     62,
+     "sine"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 1,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 0.6,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "arB": 1,
+    "parm": 1,
+    "pswk": 3,
+    "pgear": 1,
+    "pu": 117.0,
+    "pN": 6,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "lbB": 1,
+    "lbT": 1,
+    "mnP": [
+     -52.3,
+     -12.1,
+     -39.18
+    ],
+    "mnf": 1,
+    "mnRise": 0,
+    "mnEye": 0,
+    "mnSteam": 0.4,
+    "zx": -47.6,
+    "zy": -0.9,
+    "zz": -48.58,
+    "zf": -1,
+    "gSmile": 1,
+    "zmouth": 2,
+    "zears": 1,
+    "dgLab": [
+     {
+      "x": -53.3,
+      "y": -2.3,
+      "z": -45.68,
+      "text": "GINGER",
+      "sub": "IDEA BY @THAT_ONE_GINGER__ \u00b7 INSTAGRAM",
+      "subSize": 9,
+      "t0": 5.82,
+      "dx": 40,
+      "dy": -60,
+      "size": 34,
+      "col": "#f2913f"
+     }
+    ],
+    "dgPhase": [
+     [
+      0,
+      5.0009
+     ],
+     [
+      0.8,
+      5.694,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": -5.842,
+    "fgy23": 42.258,
+    "fgs23": 54
+   },
+   "night": 0,
+   "noHud": true,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 860
+  },
+  {
+   "t0": 6.57,
+   "t1": 7.52,
+   "cam": [
+    [
+     0,
+     29.517,
+     23.594,
+     66
+    ],
+    [
+     0.95,
+     29.615,
+     23.692,
+     74,
+     "sine"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 1,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 0.8,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "egA": 0,
+    "gA": 0,
+    "kA": 0,
+    "pu": 117.0,
+    "pN": 6,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "nCast": 1,
+    "nWisp": 1,
+    "dgLab": [
+     {
+      "x": -1.876228680477274,
+      "y": -7.799842928733886,
+      "z": -31.00248571660664,
+      "text": "THE NECROMANCER",
+      "sub": "IDEA BY @AXEV03 \u00b7 INSTAGRAM",
+      "subSize": 9,
+      "t0": 6.62,
+      "dx": 0,
+      "dy": -60,
+      "size": 30,
+      "col": "#8fd45a"
+     }
+    ],
+    "dgPhase": [
+     [
+      0,
+      5.6941
+     ],
+     [
+      0.353,
+      6.0,
+      "linear"
+     ],
+     [
+      0.95,
+      6.5172,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": 29.517,
+    "fgy23": 23.594,
+    "fgs23": 66
+   },
+   "night": 0,
+   "noHud": true,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 820
+  },
+  {
+   "t0": 7.52,
+   "t1": 8.67,
+   "cam": [
+    [
+     0,
+     -0.255,
+     43.245,
+     62
+    ],
+    [
+     1.15,
+     -0.034,
+     43.466,
+     70,
+     "sine"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 1,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 0.5,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0.6,
+    "kS": 1.2,
+    "kSleep": 0,
+    "kExc": 0.4,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "arB": 1,
+    "parm": 1,
+    "pswk": 3,
+    "pgear": 1,
+    "pu": 117.0,
+    "pN": 6,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "lbB": 1,
+    "lbT": 1,
+    "mnP": [
+     -52.3,
+     -12.1,
+     -39.18
+    ],
+    "mnf": 1,
+    "mnRise": 0,
+    "mnEye": 0,
+    "mnSteam": 0.4,
+    "zx": -47.6,
+    "zy": -0.9,
+    "zz": -48.58,
+    "zf": -1,
+    "dgLab": [
+     {
+      "x": -45.9,
+      "y": -1.6,
+      "z": -46.18,
+      "text": "THE DRAGON KING'S EGG",
+      "sub": "IDEA BY @FORDDENBOW \u00b7 INSTAGRAM",
+      "subSize": 9,
+      "t0": 7.57,
+      "dx": 60,
+      "dy": -60,
+      "size": 28,
+      "col": "#ff8a4a"
+     }
+    ],
+    "dgPhase": [
+     [
+      0,
+      6.5173
+     ],
+     [
+      0.557,
+      7.0,
+      "linear"
+     ],
+     [
+      1.15,
+      7.5138,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": -0.255,
+    "fgy23": 43.245,
+    "fgs23": 62
+   },
+   "night": 0,
+   "noHud": true,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 860
+  },
+  {
+   "t0": 8.67,
+   "t1": 10.34,
+   "cam": [
+    [
+     0,
+     -17.227,
+     23.773,
+     13.5
+    ],
+    [
+     1.67,
+     -16.717,
+     24.283,
+     14.5,
+     "sine"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 1,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 1.0,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "arB": 1,
+    "parm": 1,
+    "pswk": 3,
+    "pgear": 1,
+    "pu": 117.0,
+    "pN": 6,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "lbB": 1,
+    "lbT": 1,
+    "mnP": [
+     -52.3,
+     -12.1,
+     -39.18
+    ],
+    "mnf": 1,
+    "mnRise": 0,
+    "mnEye": [
+     [
+      0,
+      0
+     ],
+     [
+      0.94,
+      0
+     ],
+     [
+      1.15,
+      1
+     ]
+    ],
+    "mnSteam": 0.4,
+    "lbRed": [
+     [
+      0,
+      0
+     ],
+     [
+      1.15,
+      0
+     ],
+     [
+      1.67,
+      0.6
+     ]
+    ],
+    "dgPhase": [
+     [
+      0,
+      7.5139
+     ],
+     [
+      0.561,
+      8.0,
+      "linear"
+     ],
+     [
+      1.67,
+      8.9609,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": -17.227,
+    "fgy23": 23.773,
+    "fgs23": 13.5
+   },
+   "night": 0,
+   "noHud": true,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 800,
+   "wide": true
+  },
+  {
+   "t0": 10.34,
+   "t1": 11.57,
+   "cam": [
+    [
+     0,
+     -16.091,
+     24.109,
+     70
+    ],
+    [
+     1.23,
+     -16.02,
+     24.18,
+     80,
+     "out"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 1,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 0.8,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "arB": 1,
+    "parm": 1,
+    "pswk": 3,
+    "pgear": 1,
+    "pu": 117.0,
+    "pN": 6,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "lbB": 1,
+    "lbT": 1,
+    "mnP": [
+     -52.3,
+     -12.1,
+     -39.18
+    ],
+    "mnf": 1,
+    "mnRise": [
+     [
+      0,
+      0.2
+     ],
+     [
+      0.35,
+      1,
+      "back"
+     ]
+    ],
+    "mnEye": 1,
+    "mnSteam": 1,
+    "mnRoar": [
+     [
+      0,
+      0
+     ],
+     [
+      0.3,
+      1,
+      "out"
+     ]
+    ],
+    "mnSwing": 0.3,
+    "lbRed": 1,
+    "dgLk": 0.8,
+    "dgPhase": [
+     [
+      0,
+      8.961
+     ],
+     [
+      0.045,
+      9.0,
+      "linear"
+     ],
+     [
+      1.198,
+      10.0,
+      "linear"
+     ],
+     [
+      1.23,
+      10.0276,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": -16.091,
+    "fgy23": 24.109,
+    "fgs23": 70
+   },
+   "night": 0,
+   "noHud": true,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 860,
+   "shakes": [
+    [
+     0.35,
+     10
+    ]
+   ]
+  },
+  {
+   "t0": 11.57,
+   "t1": 22.4,
+   "cam": [
+    [
+     0,
+     5.779,
+     20.779,
+     44
+    ],
+    [
+     10.83,
+     6.27,
+     21.27,
+     50,
+     "sine"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 1,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 0.6,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "egA": 0,
+    "gA": 0,
+    "kA": 0,
+    "pu": 117.0,
+    "pN": 6,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "arGhost": [
+     [
+      0,
+      0
+     ],
+     [
+      0.3,
+      0
+     ],
+     [
+      1.0,
+      0.75
+     ],
+     [
+      2.87,
+      0.75
+     ],
+     [
+      3.85,
+      1
+     ]
+    ],
+    "dgPhase": [
+     [
+      0,
+      10.0277
+     ],
+     [
+      1.122,
+      11.0,
+      "linear"
+     ],
+     [
+      2.276,
+      12.0,
+      "linear"
+     ],
+     [
+      3.43,
+      13.0,
+      "linear"
+     ],
+     [
+      4.584,
+      14.0,
+      "linear"
+     ],
+     [
+      5.738,
+      15.0,
+      "linear"
+     ],
+     [
+      6.892,
+      16.0,
+      "linear"
+     ],
+     [
+      8.045,
+      17.0,
+      "linear"
+     ],
+     [
+      9.199,
+      18.0,
+      "linear"
+     ],
+     [
+      10.353,
+      19.0,
+      "linear"
+     ],
+     [
+      10.83,
+      19.4133,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": 5.779,
+    "fgy23": 20.779,
+    "fgs23": 44
+   },
+   "night": 0,
+   "noHud": true,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 860
+  },
+  {
+   "t0": 22.4,
+   "t1": 28.26,
+   "cam": [
+    [
+     0,
+     -19.72,
+     21.28,
+     12.5
+    ],
+    [
+     5.86,
+     -19.246,
+     21.754,
+     13.5,
+     "sine"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 1,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 0.8,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "egA": 0,
+    "gA": 0,
+    "kA": 0,
+    "pu": 117.0,
+    "pN": 6,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "arB": 1,
+    "parm": 1,
+    "pswk": 3,
+    "pgear": 1,
+    "lbGhost": [
+     [
+      0.0,
+      0
+     ],
+     [
+      0.3,
+      0
+     ],
+     [
+      1.0,
+      0.75
+     ],
+     [
+      1.79,
+      0.75
+     ],
+     [
+      3.23,
+      1
+     ]
+    ],
+    "dgPhase": [
+     [
+      0,
+      19.4133
+     ],
+     [
+      0.677,
+      20.0,
+      "linear"
+     ],
+     [
+      1.831,
+      21.0,
+      "linear"
+     ],
+     [
+      2.985,
+      22.0,
+      "linear"
+     ],
+     [
+      4.138,
+      23.0,
+      "linear"
+     ],
+     [
+      5.292,
+      24.0,
+      "linear"
+     ],
+     [
+      5.86,
+      24.4921,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": -19.72,
+    "fgy23": 21.28,
+    "fgs23": 12.5
+   },
+   "night": 0,
+   "noHud": true,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 860
+  },
+  {
+   "t0": 28.26,
+   "t1": 30.5,
+   "cam": [
+    [
+     0,
+     8.617,
+     24.117,
+     38
+    ],
+    [
+     2.24,
+     8.761,
+     24.261,
+     44,
+     "sine"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 1,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 0.6,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "egA": 0,
+    "gA": 0,
+    "kA": 0,
+    "pu": 117.0,
+    "pN": 6,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "zx": -16.0,
+    "zy": -0.85,
+    "zz": -28.47,
+    "zf": -1,
+    "arB": [
+     [
+      0.15,
+      0.0
+     ],
+     [
+      2.09,
+      1.0,
+      "linear"
+     ]
+    ],
+    "arGlow": [
+     [
+      0,
+      0
+     ],
+     [
+      2.09,
+      0
+     ],
+     [
+      2.39,
+      1
+     ],
+     [
+      2.84,
+      0.4
+     ]
+    ],
+    "zpick": 1,
+    "zsw": [
+     [
+      0,
+      0
+     ],
+     [
+      2.24,
+      6
+     ]
+    ],
+    "zmouth": 2,
+    "zears": 1,
+    "dgLab": [
+     {
+      "x": -16.8,
+      "y": -1.3,
+      "z": -23.869999999999997,
+      "text": "THE MAGICAL ARMORY",
+      "sub": "IDEA BY @GEDITS710 \u00b7 INSTAGRAM",
+      "subSize": 9,
+      "t0": 29.65,
+      "dx": 0,
+      "dy": -50,
+      "size": 30,
+      "col": "#8ad8ff"
+     }
+    ],
+    "dgPhase": [
+     [
+      0,
+      24.4922
+     ],
+     [
+      0.586,
+      25.0,
+      "linear"
+     ],
+     [
+      1.74,
+      26.0,
+      "linear"
+     ],
+     [
+      2.24,
+      26.4332,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": 8.617,
+    "fgy23": 24.117,
+    "fgs23": 38
+   },
+   "night": 0,
+   "noHud": false,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 840
+  },
+  {
+   "t0": 30.5,
+   "t1": 35.17,
+   "cam": [
+    [
+     0,
+     23.7,
+     26.0,
+     50
+    ],
+    [
+     4.67,
+     23.871,
+     26.171,
+     56,
+     "sine"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 1,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 0.8,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "egA": 0,
+    "gA": 0,
+    "kA": 0,
+    "pu": 117.0,
+    "pN": 6,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "arB": 1,
+    "parm": 1,
+    "pswk": 3,
+    "pgear": [
+     [
+      0.36,
+      0
+     ],
+     [
+      1.96,
+      1,
+      "linear"
+     ]
+    ],
+    "pgStag": 0.12,
+    "arGlow": [
+     [
+      0,
+      0.4
+     ],
+     [
+      0.36,
+      0.4
+     ],
+     [
+      1.96,
+      1
+     ],
+     [
+      4.67,
+      0.6
+     ]
+    ],
+    "dgPhase": [
+     [
+      0,
+      26.4333
+     ],
+     [
+      0.654,
+      27.0,
+      "linear"
+     ],
+     [
+      1.808,
+      28.0,
+      "linear"
+     ],
+     [
+      2.962,
+      29.0,
+      "linear"
+     ],
+     [
+      4.115,
+      30.0,
+      "linear"
+     ],
+     [
+      4.67,
+      30.4808,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": 23.7,
+    "fgy23": 26.0,
+    "fgs23": 50
+   },
+   "night": 0,
+   "noHud": false,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 860
+  },
+  {
+   "t0": 35.17,
+   "t1": 36.97,
+   "cam": [
+    [
+     0,
+     23.49,
+     26.923,
+     86
+    ],
+    [
+     1.8,
+     23.587,
+     27.02,
+     96,
+     "sine"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 1,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 0.4,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "egA": 0,
+    "gA": 0,
+    "kA": 0,
+    "pu": 117.0,
+    "pN": 6,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "arB": 1,
+    "parm": 1,
+    "pswk": 3,
+    "pgear": 1,
+    "arGlow": 0.6,
+    "padv": 0.2,
+    "dgPhase": [
+     [
+      0,
+      30.4809
+     ],
+     [
+      0.599,
+      31.0,
+      "linear"
+     ],
+     [
+      1.753,
+      32.0,
+      "linear"
+     ],
+     [
+      1.8,
+      32.0406,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": 23.49,
+    "fgy23": 26.923,
+    "fgs23": 86
+   },
+   "night": 0,
+   "noHud": false,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 860
+  },
+  {
+   "t0": 36.97,
+   "t1": 39.488,
+   "cam": [
+    [
+     0,
+     24.935,
+     27.324,
+     86
+    ],
+    [
+     2.518,
+     25.032,
+     27.421,
+     96,
+     "sine"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 1,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 0.4,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "egA": 0,
+    "gA": 0,
+    "kA": 0,
+    "pu": 117.0,
+    "pN": 6,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "arB": 1,
+    "parm": 1,
+    "pswk": 3,
+    "pgear": 1,
+    "arGlow": 0.6,
+    "padv": 0.2,
+    "dgPhase": [
+     [
+      0,
+      32.0407
+     ],
+     [
+      1.107,
+      33.0,
+      "linear"
+     ],
+     [
+      2.261,
+      34.0,
+      "linear"
+     ],
+     [
+      2.518,
+      34.2226,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": 24.935,
+    "fgy23": 27.324,
+    "fgs23": 86
+   },
+   "night": 0,
+   "noHud": false,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 860
+  },
+  {
+   "t0": 39.488,
+   "t1": 46.278,
+   "cam": [
+    [
+     0,
+     -13.02,
+     27.98,
+     12.5
+    ],
+    [
+     4.68,
+     -12.783,
+     28.217,
+     13.5,
+     "sine"
+    ],
+    [
+     5.09,
+     -5.487,
+     34.113,
+     30,
+     "inout"
+    ],
+    [
+     6.05,
+     -6.953,
+     41.147,
+     36,
+     "inout"
+    ],
+    [
+     6.79,
+     -6.62,
+     41.48,
+     40,
+     "sine"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 1,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 0.9,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "pu": 117.0,
+    "pN": 6,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "arB": 1,
+    "parm": 1,
+    "pswk": 3,
+    "pgear": 1,
+    "mnP": [
+     -52.3,
+     -12.1,
+     -39.18
+    ],
+    "mnf": 1,
+    "mnRise": 0,
+    "mnEye": 0,
+    "mnSteam": 0.4,
+    "zx": [
+     [
+      0,
+      -36.5
+     ],
+     [
+      1.0,
+      -40.2
+     ]
+    ],
+    "zy": -1.3,
+    "zz": -39.18,
+    "zf": -1,
+    "mnA": [
+     [
+      0,
+      0
+     ],
+     [
+      5.25,
+      0
+     ],
+     [
+      5.95,
+      1
+     ]
+    ],
+    "hDz": [
+     [
+      0,
+      9
+     ],
+     [
+      5.75,
+      9
+     ],
+     [
+      6.62,
+      0,
+      "out"
+     ]
+    ],
+    "egA": [
+     [
+      0,
+      0
+     ],
+     [
+      6.32,
+      0
+     ],
+     [
+      6.72,
+      1
+     ]
+    ],
+    "kA": [
+     [
+      0,
+      0
+     ],
+     [
+      6.32,
+      0
+     ],
+     [
+      6.72,
+      1
+     ]
+    ],
+    "gA": [
+     [
+      0,
+      0
+     ],
+     [
+      6.42,
+      0
+     ],
+     [
+      6.82,
+      1
+     ]
+    ],
+    "lbB": [
+     [
+      0,
+      0.12
+     ],
+     [
+      1.45,
+      0.3,
+      "out"
+     ],
+     [
+      4.75,
+      0.9
+     ],
+     [
+      5.35,
+      1
+     ]
+    ],
+    "lbT": 1,
+    "zpick": 1,
+    "zsw": [
+     [
+      0,
+      0
+     ],
+     [
+      2.99,
+      5
+     ]
+    ],
+    "zrun": [
+     [
+      0,
+      0.6
+     ],
+     [
+      1.0,
+      0
+     ]
+    ],
+    "dgLab": [
+     {
+      "x": -46.5,
+      "y": -4.0,
+      "z": -36.18,
+      "text": "THE LABYRINTH",
+      "sub": "IDEA BY ED \u00b7 TIKTOK",
+      "subSize": 9,
+      "t0": 41.4,
+      "dx": 0,
+      "dy": -40,
+      "size": 30,
+      "col": "#5ef2ff"
+     }
+    ],
+    "dgPhase": [
+     [
+      0,
+      34.2227
+     ],
+     [
+      0.897,
+      35.0,
+      "linear"
+     ],
+     [
+      2.05,
+      36.0,
+      "linear"
+     ],
+     [
+      3.204,
+      37.0,
+      "linear"
+     ],
+     [
+      4.358,
+      38.0,
+      "linear"
+     ],
+     [
+      5.512,
+      39.0,
+      "linear"
+     ],
+     [
+      6.666,
+      40.0,
+      "linear"
+     ],
+     [
+      6.79,
+      40.1074,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": -13.02,
+    "fgy23": 27.98,
+    "fgs23": 12.5
+   },
+   "night": 0,
+   "noHud": false,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 860,
+   "wide": true
+  },
+  {
+   "t0": 46.278,
+   "t1": 48.818,
+   "cam": [
+    [
+     0,
+     -16.738,
+     23.462,
+     44
+    ],
+    [
+     2.54,
+     -16.401,
+     23.799,
+     54,
+     "sine"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 1,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 0.8,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "pu": 117.0,
+    "pN": 6,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "arB": 1,
+    "parm": 1,
+    "pswk": 3,
+    "pgear": 1,
+    "lbB": 1,
+    "lbT": 1,
+    "mnP": [
+     -52.3,
+     -12.1,
+     -39.18
+    ],
+    "mnf": 1,
+    "mnRise": 0,
+    "mnEye": [
+     [
+      0,
+      0
+     ],
+     [
+      1.79,
+      0
+     ],
+     [
+      2.09,
+      1
+     ]
+    ],
+    "mnSteam": [
+     [
+      0,
+      0.3
+     ],
+     [
+      2.04,
+      1
+     ]
+    ],
+    "lbRed": [
+     [
+      0,
+      0
+     ],
+     [
+      1.79,
+      0.5
+     ]
+    ],
+    "dgLk": 0.8,
+    "dgPhase": [
+     [
+      0,
+      40.1075
+     ],
+     [
+      1.03,
+      41.0,
+      "linear"
+     ],
+     [
+      2.184,
+      42.0,
+      "linear"
+     ],
+     [
+      2.54,
+      42.3087,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": -16.738,
+    "fgy23": 23.462,
+    "fgs23": 44
+   },
+   "night": 0,
+   "noHud": false,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 860
+  },
+  {
+   "t0": 48.818,
+   "t1": 51.278,
+   "cam": [
+    [
+     0,
+     -16.61,
+     23.59,
+     62
+    ],
+    [
+     2.46,
+     -16.431,
+     23.769,
+     72,
+     "out"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 1,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 0.8,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "pu": 117.0,
+    "pN": 6,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "arB": 1,
+    "parm": 1,
+    "pswk": 3,
+    "pgear": 1,
+    "lbB": 1,
+    "lbT": 1,
+    "mnP": [
+     -52.3,
+     -12.1,
+     -39.18
+    ],
+    "mnf": 1,
+    "mnRise": [
+     [
+      0,
+      0
+     ],
+     [
+      0.5,
+      1,
+      "back"
+     ]
+    ],
+    "mnEye": 1,
+    "mnSteam": 1,
+    "mnRoar": [
+     [
+      0,
+      0
+     ],
+     [
+      0.36,
+      0
+     ],
+     [
+      0.66,
+      1,
+      "out"
+     ],
+     [
+      2.26,
+      0.4
+     ]
+    ],
+    "lbRed": 1,
+    "dgLk": 0.85,
+    "dgLab": [
+     {
+      "x": -52.3,
+      "y": -12.1,
+      "z": -34.78,
+      "text": "THE MINOTAUR",
+      "sub": "IDEA BY ED \u00b7 TIKTOK",
+      "subSize": 9,
+      "t0": 49.15,
+      "dx": 0,
+      "dy": -50,
+      "size": 34,
+      "col": "#ff5a4a"
+     }
+    ],
+    "dgPhase": [
+     [
+      0,
+      42.3088
+     ],
+     [
+      0.797,
+      43.0,
+      "linear"
+     ],
+     [
+      1.951,
+      44.0,
+      "linear"
+     ],
+     [
+      2.46,
+      44.441,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": -16.61,
+    "fgy23": 23.59,
+    "fgs23": 62
+   },
+   "night": 0,
+   "noHud": false,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 880,
+   "shakes": [
+    [
+     0.46,
+     12
+    ]
+   ]
+  },
+  {
+   "t0": 51.278,
+   "t1": 58.898,
+   "cam": [
+    [
+     0,
+     -3.987,
+     43.113,
+     60
+    ],
+    [
+     7.62,
+     -3.744,
+     43.356,
+     66,
+     "sine"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 1,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 0.6,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "pu": 117.0,
+    "pN": 6,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "arB": 1,
+    "parm": 1,
+    "pswk": 3,
+    "pgear": 1,
+    "lbB": 1,
+    "lbT": 1,
+    "mnP": [
+     -52.3,
+     -12.1,
+     -39.18
+    ],
+    "mnf": 1,
+    "mnRise": 1,
+    "mnEye": 1,
+    "mnSteam": 1,
+    "zx": -47.6,
+    "zy": -0.9,
+    "zz": -48.58,
+    "zf": -1,
+    "zmouth": 2,
+    "zears": 1,
+    "zglow": 1,
+    "zwig": 1,
+    "zAura": [
+     [
+      0,
+      0
+     ],
+     [
+      3.97,
+      0
+     ],
+     [
+      5.38,
+      1
+     ]
+    ],
+    "zpop": [
+     [
+      4.08,
+      1
+     ],
+     [
+      5.08,
+      1
+     ],
+     [
+      5.13,
+      0.92
+     ],
+     [
+      5.38,
+      1.08,
+      "back"
+     ],
+     [
+      5.68,
+      1,
+      "sine"
+     ]
+    ],
+    "dgLab": [
+     {
+      "x": -47.6,
+      "y": -0.9,
+      "z": -47.18,
+      "text": "+140 XP",
+      "t0": 54.36,
+      "dx": 70,
+      "dy": -70,
+      "size": 40,
+      "col": "#8fd45a"
+     }
+    ],
+    "dgPhase": [
+     [
+      0,
+      44.4411
+     ],
+     [
+      0.645,
+      45.0,
+      "linear"
+     ],
+     [
+      1.799,
+      46.0,
+      "linear"
+     ],
+     [
+      2.953,
+      47.0,
+      "linear"
+     ],
+     [
+      4.107,
+      48.0,
+      "linear"
+     ],
+     [
+      5.26,
+      49.0,
+      "linear"
+     ],
+     [
+      6.414,
+      50.0,
+      "linear"
+     ],
+     [
+      7.568,
+      51.0,
+      "linear"
+     ],
+     [
+      7.62,
+      51.045,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": -3.987,
+    "fgy23": 43.113,
+    "fgs23": 60
+   },
+   "night": 0,
+   "noHud": false,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 860
+  },
+  {
+   "t0": 58.898,
+   "t1": 62.438,
+   "cam": [
+    [
+     0,
+     27.353,
+     23.345,
+     62
+    ],
+    [
+     3.54,
+     27.648,
+     23.64,
+     70,
+     "sine"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 1,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 1.0,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "pu": 117.0,
+    "pN": 7,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": [
+     [
+      0,
+      0
+     ],
+     [
+      2.04,
+      0
+     ],
+     [
+      3.14,
+      1,
+      "out"
+     ]
+    ],
+    "arB": 1,
+    "parm": 1,
+    "pswk": 3,
+    "pgear": 1,
+    "lbB": 1,
+    "lbT": 1,
+    "mnP": [
+     -52.3,
+     -12.1,
+     -39.18
+    ],
+    "mnf": 1,
+    "mnRise": 1,
+    "mnEye": 1,
+    "mnSteam": 1,
+    "dgPhase": [
+     [
+      0,
+      51.0451
+     ],
+     [
+      1.102,
+      52.0,
+      "linear"
+     ],
+     [
+      2.256,
+      53.0,
+      "linear"
+     ],
+     [
+      3.41,
+      54.0,
+      "linear"
+     ],
+     [
+      3.54,
+      54.1126,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": 27.353,
+    "fgy23": 23.345,
+    "fgs23": 62
+   },
+   "night": 0,
+   "noHud": false,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 860
+  },
+  {
+   "t0": 62.438,
+   "t1": 65.078,
+   "cam": [
+    [
+     0,
+     -14.667,
+     -14.667,
+     30
+    ],
+    [
+     2.64,
+     -14.353,
+     -14.353,
+     34,
+     "sine"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 0.9,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 1.0,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "pu": 117.0,
+    "pN": 7,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "arB": 1,
+    "parm": 1,
+    "pswk": 3,
+    "pgear": 1,
+    "lbB": 1,
+    "lbT": 1,
+    "mnP": [
+     -52.3,
+     -12.1,
+     -39.18
+    ],
+    "mnf": 1,
+    "mnRise": 1,
+    "mnEye": 1,
+    "mnSteam": 1,
+    "bmU": [
+     [
+      0,
+      34.365
+     ],
+     [
+      2.64,
+      40.86502644624574
+     ]
+    ],
+    "bkU": [
+     [
+      0,
+      33.065
+     ],
+     [
+      2.64,
+      39.565026446245746
+     ]
+    ],
+    "bmRun": 0.3,
+    "dgPhase": [
+     [
+      0,
+      54.1127
+     ],
+     [
+      1.024,
+      55.0,
+      "linear"
+     ],
+     [
+      2.177,
+      56.0,
+      "linear"
+     ],
+     [
+      2.64,
+      56.4011,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": -14.667,
+    "fgy23": -14.667,
+    "fgs23": 30
+   },
+   "night": 0,
+   "noHud": false,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 820
+  },
+  {
+   "t0": 65.078,
+   "t1": 67.138,
+   "cam": [
+    [
+     0,
+     22.1,
+     24.4,
+     50
+    ],
+    [
+     2.06,
+     22.337,
+     24.637,
+     54,
+     "sine"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 0.9,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 0.8,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "pu": 117.0,
+    "pN": 7,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "arB": 1,
+    "parm": 1,
+    "pswk": 3,
+    "pgear": 1,
+    "lbB": 1,
+    "lbT": 1,
+    "mnP": [
+     -52.3,
+     -12.1,
+     -39.18
+    ],
+    "mnf": 1,
+    "mnRise": 1,
+    "mnEye": 1,
+    "mnSteam": 1,
+    "bmU": 113.6,
+    "bkU": 112.7,
+    "bkdir": 1,
+    "pwI": 0,
+    "pward": [
+     [
+      0,
+      0
+     ],
+     [
+      3.16,
+      0
+     ],
+     [
+      3.21,
+      1
+     ],
+     [
+      5.1,
+      0.2
+     ],
+     [
+      5.5,
+      0
+     ]
+    ],
+    "mgBolt": [
+     [
+      0,
+      0
+     ],
+     [
+      2.88,
+      0
+     ],
+     [
+      3.16,
+      1
+     ]
+    ],
+    "mgT": [
+     -4.83,
+     -1.4,
+     -29.35
+    ],
+    "mgRic": [
+     [
+      0,
+      0
+     ],
+     [
+      4.5,
+      0
+     ],
+     [
+      5.0,
+      0.5
+     ],
+     [
+      5.4,
+      1
+     ]
+    ],
+    "mgR": [
+     -8.13,
+     -2.04,
+     -27.88
+    ],
+    "bmAtk": [
+     [
+      0,
+      0
+     ],
+     [
+      2.58,
+      0
+     ],
+     [
+      2.88,
+      0.6
+     ],
+     [
+      4.8,
+      0.6
+     ],
+     [
+      5.0,
+      0
+     ]
+    ],
+    "bmHurt": [
+     [
+      0,
+      0
+     ],
+     [
+      4.95,
+      0
+     ],
+     [
+      5.05,
+      0.3
+     ],
+     [
+      5.92,
+      0.3
+     ],
+     [
+      6.22,
+      0.8
+     ],
+     [
+      7.11,
+      0
+     ]
+    ],
+    "bmFear": [
+     [
+      0,
+      0
+     ],
+     [
+      5.0,
+      0
+     ],
+     [
+      5.1,
+      1
+     ]
+    ],
+    "bmDown": [
+     [
+      0,
+      0
+     ],
+     [
+      6.61,
+      0
+     ],
+     [
+      7.21,
+      1,
+      "in"
+     ]
+    ],
+    "bmA": [
+     [
+      0,
+      1
+     ],
+     [
+      7.61,
+      1
+     ],
+     [
+      8.21,
+      0
+     ]
+    ],
+    "padv": [
+     [
+      0,
+      0
+     ],
+     [
+      5.0,
+      0
+     ],
+     [
+      5.92,
+      1
+     ]
+    ],
+    "sl1": [
+     [
+      0,
+      0
+     ],
+     [
+      5.92,
+      0
+     ],
+     [
+      6.42,
+      1
+     ]
+    ],
+    "sl1P": [
+     -8.13,
+     -2.04,
+     -27.88
+    ],
+    "sl1K": 1,
+    "sl1f": 1,
+    "sl2": [
+     [
+      0,
+      0
+     ],
+     [
+      6.51,
+      0
+     ],
+     [
+      7.01,
+      1
+     ]
+    ],
+    "sl2P": [
+     -8.13,
+     -2.04,
+     -27.58
+    ],
+    "sl2K": 2,
+    "sl2f": -1,
+    "bkFear": [
+     [
+      0,
+      0.2
+     ],
+     [
+      4.5,
+      0.2
+     ],
+     [
+      4.8,
+      1
+     ]
+    ],
+    "dgLab": [
+     {
+      "x": -8.13382743026594,
+      "y": -2.0387871736797094,
+      "z": -26.683136781642908,
+      "text": "BATTLE MAGE",
+      "sub": "HERO \u00b7 NIGHT 7",
+      "subSize": 9,
+      "t0": 65.2,
+      "dx": 110,
+      "dy": 10,
+      "size": 24,
+      "col": "#ff7a6a"
+     },
+     {
+      "x": -8.878277412112833,
+      "y": -2.5417234022732336,
+      "z": -26.342360371098913,
+      "text": "KNIGHT",
+      "sub": "HERO \u00b7 NIGHT 7",
+      "subSize": 9,
+      "t0": 66.4,
+      "dx": 90,
+      "dy": -40,
+      "size": 24,
+      "col": "#8fb4ff"
+     }
+    ],
+    "dgPhase": [
+     [
+      0,
+      56.4012
+     ],
+     [
+      0.691,
+      57.0,
+      "linear"
+     ],
+     [
+      1.845,
+      58.0,
+      "linear"
+     ],
+     [
+      2.06,
+      58.1862,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": 22.1,
+    "fgy23": 24.4,
+    "fgs23": 50
+   },
+   "night": 0,
+   "noHud": false,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 860
+  },
+  {
+   "t0": 67.138,
+   "t1": 72.488,
+   "cam": [
+    [
+     0,
+     22.337,
+     24.637,
+     54
+    ],
+    [
+     5.35,
+     23.042,
+     25.342,
+     62,
+     "sine"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 0.9,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 0.8,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "pu": 117.0,
+    "pN": 7,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "arB": 1,
+    "parm": 1,
+    "pswk": 3,
+    "pgear": 1,
+    "lbB": 1,
+    "lbT": 1,
+    "mnP": [
+     -52.3,
+     -12.1,
+     -39.18
+    ],
+    "mnf": 1,
+    "mnRise": 1,
+    "mnEye": 1,
+    "mnSteam": 1,
+    "bmU": 113.6,
+    "bkU": 112.7,
+    "bkdir": 1,
+    "pwI": 0,
+    "pward": [
+     [
+      0,
+      0.0
+     ],
+     [
+      1.1,
+      0
+     ],
+     [
+      1.15,
+      1
+     ],
+     [
+      3.04,
+      0.2
+     ],
+     [
+      3.44,
+      0
+     ]
+    ],
+    "mgBolt": [
+     [
+      0,
+      0.0
+     ],
+     [
+      0.82,
+      0
+     ],
+     [
+      1.1,
+      1
+     ]
+    ],
+    "mgT": [
+     -4.83,
+     -1.4,
+     -29.35
+    ],
+    "mgRic": [
+     [
+      0,
+      0.0
+     ],
+     [
+      2.44,
+      0
+     ],
+     [
+      2.94,
+      0.5
+     ],
+     [
+      3.34,
+      1
+     ]
+    ],
+    "mgR": [
+     -8.13,
+     -2.04,
+     -27.88
+    ],
+    "bmAtk": [
+     [
+      0,
+      0.0
+     ],
+     [
+      0.52,
+      0
+     ],
+     [
+      0.82,
+      0.6
+     ],
+     [
+      2.74,
+      0.6
+     ],
+     [
+      2.94,
+      0
+     ]
+    ],
+    "bmHurt": [
+     [
+      0,
+      0.0
+     ],
+     [
+      2.89,
+      0
+     ],
+     [
+      2.99,
+      0.3
+     ],
+     [
+      3.86,
+      0.3
+     ],
+     [
+      4.16,
+      0.8
+     ],
+     [
+      5.05,
+      0
+     ]
+    ],
+    "bmFear": [
+     [
+      0,
+      0.0
+     ],
+     [
+      2.94,
+      0
+     ],
+     [
+      3.04,
+      1
+     ]
+    ],
+    "bmDown": [
+     [
+      0,
+      0.0
+     ],
+     [
+      4.55,
+      0
+     ],
+     [
+      5.15,
+      1,
+      "in"
+     ]
+    ],
+    "bmA": [
+     [
+      0,
+      1.0
+     ],
+     [
+      5.55,
+      1
+     ],
+     [
+      6.15,
+      0
+     ]
+    ],
+    "padv": [
+     [
+      0,
+      0.0
+     ],
+     [
+      2.94,
+      0
+     ],
+     [
+      3.86,
+      1
+     ]
+    ],
+    "sl1": [
+     [
+      0,
+      0.0
+     ],
+     [
+      3.86,
+      0
+     ],
+     [
+      4.36,
+      1
+     ]
+    ],
+    "sl1P": [
+     -8.13,
+     -2.04,
+     -27.88
+    ],
+    "sl1K": 1,
+    "sl1f": 1,
+    "sl2": [
+     [
+      0,
+      0.0
+     ],
+     [
+      4.45,
+      0
+     ],
+     [
+      4.95,
+      1
+     ]
+    ],
+    "sl2P": [
+     -8.13,
+     -2.04,
+     -27.58
+    ],
+    "sl2K": 2,
+    "sl2f": -1,
+    "bkFear": [
+     [
+      0,
+      0.2
+     ],
+     [
+      2.44,
+      0.2
+     ],
+     [
+      2.74,
+      1
+     ]
+    ],
+    "dgPhase": [
+     [
+      0,
+      58.1863
+     ],
+     [
+      0.939,
+      59.0,
+      "linear"
+     ],
+     [
+      2.093,
+      60.0,
+      "linear"
+     ],
+     [
+      3.247,
+      61.0,
+      "linear"
+     ],
+     [
+      4.4,
+      62.0,
+      "linear"
+     ],
+     [
+      5.35,
+      62.8231,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": 22.337,
+    "fgy23": 24.637,
+    "fgs23": 54
+   },
+   "night": 0,
+   "noHud": false,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 860,
+   "shakes": [
+    [
+     1.1,
+     8
+    ]
+   ]
+  },
+  {
+   "t0": 72.488,
+   "t1": 73.848,
+   "cam": [
+    [
+     0,
+     24.229,
+     26.529,
+     56
+    ],
+    [
+     1.36,
+     26.55,
+     26.35,
+     48,
+     "sine"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 0.9,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 0.8,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "pu": 117.0,
+    "pN": 7,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "arB": 1,
+    "parm": 1,
+    "pswk": 3,
+    "pgear": 1,
+    "lbB": 1,
+    "lbT": 1,
+    "mnP": [
+     -52.3,
+     -12.1,
+     -39.18
+    ],
+    "mnf": 1,
+    "mnRise": 1,
+    "mnEye": 1,
+    "mnSteam": 1,
+    "bmU": 113.6,
+    "bkU": [
+     [
+      0,
+      112.7
+     ],
+     [
+      1.66,
+      121.7
+     ]
+    ],
+    "bkdir": 1,
+    "bmA": 0,
+    "padv": 0,
+    "bkDr": 2.4,
+    "bkRun": 1,
+    "bkFear": 1,
+    "pf": [
+     [
+      0,
+      1
+     ],
+     [
+      0.69,
+      1
+     ],
+     [
+      0.74,
+      -1
+     ]
+    ],
+    "dgPhase": [
+     [
+      0,
+      62.8232
+     ],
+     [
+      0.204,
+      63.0,
+      "linear"
+     ],
+     [
+      1.358,
+      64.0,
+      "linear"
+     ],
+     [
+      1.36,
+      64.0016,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": 24.229,
+    "fgy23": 26.529,
+    "fgs23": 56
+   },
+   "night": 0,
+   "noHud": false,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 860
+  },
+  {
+   "t0": 73.848,
+   "t1": 75.478,
+   "cam": [
+    [
+     0,
+     2.875,
+     34.375,
+     38
+    ],
+    [
+     1.63,
+     -3.625,
+     34.375,
+     38,
+     "sine"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 0.9,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 0.9,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "pu": 117.0,
+    "pN": 7,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "arB": 1,
+    "parm": 1,
+    "pswk": 3,
+    "pgear": 1,
+    "lbB": 1,
+    "lbT": 1,
+    "mnP": [
+     -52.3,
+     -12.1,
+     -39.18
+    ],
+    "mnf": 1,
+    "mnRise": 0,
+    "mnEye": 0,
+    "mnSteam": 0.4,
+    "bkdir": 1,
+    "bmA": 0,
+    "padv": 0,
+    "bkPath": [
+     -31.0,
+     -1.4,
+     -40.6,
+     -1.4,
+     -41.85,
+     -1.35
+    ],
+    "bkPU": [
+     [
+      0,
+      0
+     ],
+     [
+      1.63,
+      10.85099960031968,
+      "linear"
+     ]
+    ],
+    "bkTorch": 1,
+    "bkRun": 1,
+    "bkFear": 0.8,
+    "dgPhase": [
+     [
+      0,
+      64.0017
+     ],
+     [
+      1.152,
+      65.0,
+      "linear"
+     ],
+     [
+      1.63,
+      65.4141,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": 2.875,
+    "fgy23": 34.375,
+    "fgs23": 38
+   },
+   "night": 0,
+   "noHud": false,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 860
+  },
+  {
+   "t0": 75.478,
+   "t1": 76.238,
+   "cam": [
+    [
+     0,
+     -7.925,
+     33.675,
+     38
+    ],
+    [
+     0.76,
+     -8.62,
+     32.78,
+     40,
+     "sine"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 0.9,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 0.9,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "pu": 117.0,
+    "pN": 7,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "arB": 1,
+    "parm": 1,
+    "pswk": 3,
+    "pgear": 1,
+    "lbB": 1,
+    "lbT": 1,
+    "mnP": [
+     -52.3,
+     -12.1,
+     -39.18
+    ],
+    "mnf": 1,
+    "mnRise": 0,
+    "mnEye": 0,
+    "mnSteam": 0.4,
+    "bkdir": 1,
+    "bmA": 0,
+    "padv": 0,
+    "bkPath": [
+     -41.85,
+     -1.35,
+     -44.25,
+     -1.35,
+     -46.65,
+     -1.35,
+     -46.65,
+     -3.75
+    ],
+    "bkPU": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.76,
+      7.2,
+      "linear"
+     ]
+    ],
+    "bkTorch": 1,
+    "bkRun": 1,
+    "bkFear": 0.6,
+    "dgPhase": [
+     [
+      0,
+      65.4142
+     ],
+     [
+      0.676,
+      66.0,
+      "linear"
+     ],
+     [
+      0.76,
+      66.0727,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": -7.925,
+    "fgy23": 33.675,
+    "fgs23": 38
+   },
+   "night": 0,
+   "noHud": false,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 880
+  },
+  {
+   "t0": 76.238,
+   "t1": 76.968,
+   "cam": [
+    [
+     0,
+     -7.625,
+     32.075,
+     42
+    ],
+    [
+     0.73,
+     -7.238,
+     31.562,
+     44,
+     "sine"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 0.9,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 0.9,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "pu": 117.0,
+    "pN": 7,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "arB": 1,
+    "parm": 1,
+    "pswk": 3,
+    "pgear": 1,
+    "lbB": 1,
+    "lbT": 1,
+    "mnP": [
+     -52.3,
+     -12.1,
+     -39.18
+    ],
+    "mnf": 1,
+    "mnRise": 0,
+    "mnEye": 0,
+    "mnSteam": 0.4,
+    "bkdir": 1,
+    "bmA": 0,
+    "padv": 0,
+    "bkPath": [
+     -46.65,
+     -3.75,
+     -44.25,
+     -3.75,
+     -41.85,
+     -3.75,
+     -41.85,
+     -6.15
+    ],
+    "bkPU": [
+     [
+      0,
+      0.0
+     ],
+     [
+      0.63,
+      7.2,
+      "linear"
+     ]
+    ],
+    "bkTorch": 1,
+    "bkRun": [
+     [
+      0,
+      1
+     ],
+     [
+      0.43,
+      1
+     ],
+     [
+      0.63,
+      0
+     ]
+    ],
+    "bkFear": 1,
+    "dgPhase": [
+     [
+      0,
+      66.0728
+     ],
+     [
+      0.73,
+      66.7053,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": -7.625,
+    "fgy23": 32.075,
+    "fgs23": 42
+   },
+   "night": 0,
+   "noHud": false,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 880
+  },
+  {
+   "t0": 76.968,
+   "t1": 77.898,
+   "cam": [
+    [
+     0,
+     -8.42,
+     29.78,
+     40
+    ],
+    [
+     0.93,
+     -8.925,
+     28.675,
+     42,
+     "sine"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 0.9,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 0.9,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "pu": 117.0,
+    "pN": 7,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "arB": 1,
+    "parm": 1,
+    "pswk": 3,
+    "pgear": 1,
+    "lbB": 1,
+    "lbT": 1,
+    "mnP": [
+     -52.3,
+     -12.1,
+     -39.18
+    ],
+    "mnf": 1,
+    "mnRise": 0,
+    "mnEye": 0,
+    "mnSteam": 0.4,
+    "bkdir": 1,
+    "bmA": 0,
+    "padv": 0,
+    "bkPath": [
+     -41.85,
+     -6.15,
+     -41.85,
+     -8.55,
+     -44.25,
+     -8.55,
+     -44.25,
+     -10.95
+    ],
+    "bkPU": [
+     [
+      0,
+      0.0
+     ],
+     [
+      1.23,
+      7.2,
+      "linear"
+     ]
+    ],
+    "bkTorch": 1,
+    "bkRun": 1,
+    "bkFear": 1,
+    "dgPhase": [
+     [
+      0,
+      66.7054
+     ],
+     [
+      0.34,
+      67.0,
+      "linear"
+     ],
+     [
+      0.93,
+      67.5112,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": -8.42,
+    "fgy23": 29.78,
+    "fgs23": 40
+   },
+   "night": 0,
+   "noHud": false,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 880
+  },
+  {
+   "t0": 77.898,
+   "t1": 79.178,
+   "cam": [
+    [
+     0,
+     -17.647,
+     21.853,
+     44
+    ],
+    [
+     1.28,
+     -17.473,
+     22.027,
+     47,
+     "sine"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 0.9,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 0.8,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "pu": 117.0,
+    "pN": 7,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "arB": 1,
+    "parm": 1,
+    "pswk": 3,
+    "pgear": 1,
+    "lbB": 1,
+    "lbT": 1,
+    "mnP": [
+     -52.3,
+     -12.1,
+     -39.18
+    ],
+    "mnf": 1,
+    "mnRise": [
+     [
+      0,
+      0.4
+     ],
+     [
+      0.5,
+      1,
+      "back"
+     ]
+    ],
+    "mnEye": 1,
+    "mnSteam": 1,
+    "bkdir": 1,
+    "bmA": 0,
+    "padv": 0,
+    "bkPath": [
+     -41.85,
+     -6.15,
+     -41.85,
+     -8.55,
+     -44.25,
+     -8.55,
+     -44.25,
+     -10.95
+    ],
+    "bkPU": 7.2,
+    "bkTorch": 1,
+    "bkFear": 1,
+    "mnPath": [
+     -52.3,
+     -12.1,
+     -53.85,
+     -10.95,
+     -56.25,
+     -10.95
+    ],
+    "mnU": [
+     [
+      0,
+      0
+     ],
+     [
+      0.6,
+      0
+     ],
+     [
+      1.28,
+      1.6
+     ]
+    ],
+    "mnWalk": [
+     [
+      0,
+      0
+     ],
+     [
+      0.6,
+      0
+     ],
+     [
+      0.8,
+      1
+     ]
+    ],
+    "lbRed": [
+     [
+      0,
+      0.5
+     ],
+     [
+      0.56,
+      0.6
+     ],
+     [
+      0.66,
+      1.0
+     ],
+     [
+      1.21,
+      1.0
+     ],
+     [
+      1.41,
+      0.6
+     ]
+    ],
+    "lbCarve": [
+     [
+      0,
+      0
+     ],
+     [
+      0.66,
+      0
+     ],
+     [
+      0.71,
+      1
+     ],
+     [
+      1.21,
+      1
+     ],
+     [
+      1.31,
+      0
+     ]
+    ],
+    "dgLk": 0.8,
+    "dgPhase": [
+     [
+      0,
+      67.5113
+     ],
+     [
+      0.564,
+      68.0,
+      "linear"
+     ],
+     [
+      1.28,
+      68.6209,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": -17.647,
+    "fgy23": 21.853,
+    "fgs23": 44
+   },
+   "night": 0,
+   "noHud": false,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 880
+  },
+  {
+   "t0": 79.178,
+   "t1": 80.678,
+   "cam": [
+    [
+     0,
+     -15.249,
+     38.751,
+     28
+    ],
+    [
+     1.5,
+     -15.11,
+     38.89,
+     31,
+     "sine"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 0.9,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 0.7,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "pu": 117.0,
+    "pN": 7,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "arB": 1,
+    "parm": 1,
+    "pswk": 3,
+    "pgear": 1,
+    "lbB": 1,
+    "lbT": 1,
+    "mnP": [
+     -52.3,
+     -12.1,
+     -39.18
+    ],
+    "mnf": [
+     [
+      0,
+      1
+     ],
+     [
+      1.3,
+      1
+     ]
+    ],
+    "mnRise": 1,
+    "mnEye": 1,
+    "mnSteam": 1,
+    "bkdir": 1,
+    "bmA": 0,
+    "padv": 0,
+    "bkPath": [
+     -58.65,
+     -3.75,
+     -58.65,
+     -0.95,
+     -59.55,
+     -0.95
+    ],
+    "bkPU": [
+     [
+      0,
+      0.0
+     ],
+     [
+      1.1,
+      3.3,
+      "out"
+     ]
+    ],
+    "bkf": [
+     [
+      0,
+      -1
+     ],
+     [
+      1.15,
+      -1
+     ],
+     [
+      1.2,
+      1
+     ],
+     [
+      1.35,
+      -1
+     ]
+    ],
+    "bkRun": [
+     [
+      0,
+      1
+     ],
+     [
+      1.0,
+      1
+     ],
+     [
+      1.2,
+      0
+     ]
+    ],
+    "bkFear": 1,
+    "bkTorch": 1,
+    "mnPath": [
+     -61.05,
+     -8.55,
+     -61.05,
+     -6.15,
+     -61.05,
+     -3.75,
+     -61.05,
+     -1.0
+    ],
+    "mnU": [
+     [
+      0,
+      0
+     ],
+     [
+      1.35,
+      7.2
+     ]
+    ],
+    "mnRun": [
+     [
+      0,
+      1
+     ],
+     [
+      1.2,
+      1
+     ],
+     [
+      1.4,
+      0
+     ]
+    ],
+    "dgPhase": [
+     [
+      0,
+      68.621
+     ],
+     [
+      0.437,
+      69.0,
+      "linear"
+     ],
+     [
+      1.5,
+      69.9211,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": -15.249,
+    "fgy23": 38.751,
+    "fgs23": 28
+   },
+   "night": 0,
+   "noHud": false,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 900
+  },
+  {
+   "t0": 80.678,
+   "t1": 82.228,
+   "cam": [
+    [
+     0,
+     -15.11,
+     38.89,
+     31
+    ],
+    [
+     1.55,
+     -19.905,
+     36.495,
+     52,
+     "inout"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 0.9,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 0.7,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "pu": 117.0,
+    "pN": 7,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "arB": 1,
+    "parm": 1,
+    "pswk": 3,
+    "pgear": 1,
+    "lbB": 1,
+    "lbT": 1,
+    "mnP": [
+     -52.3,
+     -12.1,
+     -39.18
+    ],
+    "mnf": 1,
+    "mnRise": 1,
+    "mnEye": 1,
+    "mnSteam": 1,
+    "bkdir": 1,
+    "bmA": 0,
+    "padv": 0,
+    "bkPath": [
+     -59.55,
+     -0.95,
+     -56.5,
+     -0.95
+    ],
+    "bkPU": [
+     [
+      0,
+      0
+     ],
+     [
+      0.8,
+      2.95,
+      "out"
+     ]
+    ],
+    "bkf": -1,
+    "bkFear": 1,
+    "bkTorch": 1,
+    "mnPath": [
+     -61.05,
+     -1.0,
+     -58.35,
+     -1.0
+    ],
+    "mnU": [
+     [
+      0,
+      0
+     ],
+     [
+      0.6,
+      2.1,
+      "out"
+     ]
+    ],
+    "mnWalk": [
+     [
+      0,
+      1
+     ],
+     [
+      0.6,
+      1
+     ],
+     [
+      0.7,
+      0
+     ]
+    ],
+    "mnRoar": [
+     [
+      0,
+      0
+     ],
+     [
+      0.25,
+      1,
+      "out"
+     ],
+     [
+      0.6,
+      0.6
+     ]
+    ],
+    "mnSwing": [
+     [
+      0,
+      0
+     ],
+     [
+      0.6,
+      0
+     ],
+     [
+      1.15,
+      0.35,
+      "out"
+     ],
+     [
+      1.55,
+      0.7,
+      "in"
+     ]
+    ],
+    "dgPhase": [
+     [
+      0,
+      69.9211
+     ],
+     [
+      0.091,
+      70.0,
+      "linear"
+     ],
+     [
+      1.245,
+      71.0,
+      "linear"
+     ],
+     [
+      1.55,
+      71.2642,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": -15.11,
+    "fgy23": 38.89,
+    "fgs23": 31
+   },
+   "night": 0,
+   "noHud": false,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 900,
+   "shakes": [
+    [
+     0.3,
+     8
+    ]
+   ]
+  },
+  {
+   "t0": 82.228,
+   "t1": 83.918,
+   "cam": [
+    [
+     0,
+     -19.92,
+     36.48,
+     50
+    ],
+    [
+     1.69,
+     -14.996,
+     39.004,
+     34,
+     "inout"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 0.9,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 0.6,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "pu": 117.0,
+    "pN": 7,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "arB": 1,
+    "parm": 1,
+    "pswk": 3,
+    "pgear": 1,
+    "lbB": 1,
+    "lbT": [
+     [
+      0,
+      1
+     ],
+     [
+      1.69,
+      0.35
+     ]
+    ],
+    "mnP": [
+     -58.35,
+     -1.0,
+     -39.18
+    ],
+    "mnf": 1,
+    "mnRise": 1,
+    "mnEye": 1,
+    "mnSteam": 1,
+    "bmU": 113.6,
+    "bkU": 112.7,
+    "bkdir": 1,
+    "bmA": 0,
+    "padv": 0,
+    "bkA": 0,
+    "mnSwing": 0.75,
+    "tdP": [
+     -56.35,
+     -0.45,
+     -39.18
+    ],
+    "tdK": [
+     [
+      0,
+      1
+     ],
+     [
+      1.2,
+      0.6
+     ],
+     [
+      1.49,
+      0.0
+     ]
+    ],
+    "dgLk": 0.7,
+    "dgPhase": [
+     [
+      0,
+      71.2643
+     ],
+     [
+      0.849,
+      72.0,
+      "linear"
+     ],
+     [
+      1.69,
+      72.7287,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": -19.92,
+    "fgy23": 36.48,
+    "fgs23": 50
+   },
+   "night": 0,
+   "noHud": false,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 900
+  },
+  {
+   "t0": 83.918,
+   "t1": 91.438,
+   "cam": [
+    [
+     0,
+     -17.227,
+     23.773,
+     13.5
+    ],
+    [
+     7.52,
+     -17.82,
+     23.18,
+     12.5,
+     "sine"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 0.9,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 1.2,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "pu": 117.0,
+    "pN": 7,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "arB": 1,
+    "parm": 1,
+    "pswk": 3,
+    "pgear": 1,
+    "lbB": 1,
+    "lbT": 0.5,
+    "mnP": [
+     -52.3,
+     -12.1,
+     -39.18
+    ],
+    "mnf": 1,
+    "mnRise": 1,
+    "mnEye": 1,
+    "mnSteam": 1,
+    "bmU": 113.6,
+    "bkU": 112.7,
+    "bkdir": 1,
+    "bmA": 0,
+    "padv": 0,
+    "tdP": [
+     -56.35,
+     -0.45,
+     -39.18
+    ],
+    "tdK": 0,
+    "dgLk": 0.9,
+    "dgPhase": [
+     [
+      0,
+      72.7288
+     ],
+     [
+      0.313,
+      73.0,
+      "linear"
+     ],
+     [
+      1.467,
+      74.0,
+      "linear"
+     ],
+     [
+      2.62,
+      75.0,
+      "linear"
+     ],
+     [
+      3.774,
+      76.0,
+      "linear"
+     ],
+     [
+      4.928,
+      77.0,
+      "linear"
+     ],
+     [
+      6.082,
+      78.0,
+      "linear"
+     ],
+     [
+      7.236,
+      79.0,
+      "linear"
+     ],
+     [
+      7.52,
+      79.246,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": -17.227,
+    "fgy23": 23.773,
+    "fgs23": 13.5
+   },
+   "night": 0,
+   "noHud": false,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 820,
+   "wide": true
+  },
+  {
+   "t0": 91.438,
+   "t1": 100.548,
+   "cam": [
+    [
+     0,
+     -4.694,
+     42.206,
+     54
+    ],
+    [
+     9.11,
+     -4.287,
+     42.613,
+     60,
+     "sine"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 0.9,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 0.5,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "pu": 117.0,
+    "pN": 7,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "arB": 1,
+    "parm": 1,
+    "pswk": 3,
+    "pgear": 1,
+    "lbB": 1,
+    "lbT": 0.5,
+    "mnP": [
+     -52.3,
+     -12.1,
+     -39.18
+    ],
+    "mnf": 1,
+    "mnRise": 1,
+    "mnEye": 1,
+    "mnSteam": 1,
+    "bmU": 113.6,
+    "bkU": 112.7,
+    "bkdir": 1,
+    "bmA": 0,
+    "padv": 0,
+    "tdP": [
+     -56.35,
+     -0.45,
+     -39.18
+    ],
+    "tdK": 0,
+    "zx": -47.6,
+    "zy": -0.9,
+    "zz": -48.58,
+    "zf": -1,
+    "zmouth": 2,
+    "zears": 1,
+    "zglow": 1,
+    "zwig": 1,
+    "zAura": 1,
+    "zpop": [
+     [
+      1.37,
+      1
+     ],
+     [
+      2.37,
+      1
+     ],
+     [
+      2.42,
+      0.92
+     ],
+     [
+      2.67,
+      1.08,
+      "back"
+     ],
+     [
+      2.97,
+      1,
+      "sine"
+     ]
+    ],
+    "pkA": [
+     [
+      0,
+      0
+     ],
+     [
+      3.24,
+      0
+     ],
+     [
+      4.19,
+      1,
+      "out"
+     ]
+    ],
+    "pkS": 290,
+    "pkY": 580,
+    "pkGap": 0.25,
+    "pkSel": [
+     [
+      0,
+      0
+     ],
+     [
+      3.32,
+      0
+     ],
+     [
+      3.47,
+      -1
+     ],
+     [
+      4.45,
+      -1
+     ],
+     [
+      4.6,
+      1
+     ],
+     [
+      5.83,
+      1
+     ],
+     [
+      6.03,
+      0
+     ]
+    ],
+    "dgPhase": [
+     [
+      0,
+      79.2461
+     ],
+     [
+      0.87,
+      80.0,
+      "linear"
+     ],
+     [
+      2.024,
+      81.0,
+      "linear"
+     ],
+     [
+      3.177,
+      82.0,
+      "linear"
+     ],
+     [
+      4.331,
+      83.0,
+      "linear"
+     ],
+     [
+      5.485,
+      84.0,
+      "linear"
+     ],
+     [
+      6.639,
+      85.0,
+      "linear"
+     ],
+     [
+      7.793,
+      86.0,
+      "linear"
+     ],
+     [
+      8.947,
+      87.0,
+      "linear"
+     ],
+     [
+      9.11,
+      87.1413,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": -4.694,
+    "fgy23": 42.206,
+    "fgs23": 54
+   },
+   "night": 0,
+   "noHud": false,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 880
+  },
+  {
+   "t0": 100.548,
+   "t1": 105.11,
+   "cam": [
+    [
+     0,
+     -4.287,
+     42.613,
+     60
+    ],
+    [
+     4.562,
+     -4.058,
+     42.843,
+     64,
+     "sine"
+    ]
+   ],
+   "set": {
+    "dg": 1,
+    "dgAmb": 1,
+    "dgTorch": 0.9,
+    "dgTorchS": 1,
+    "dgHeart": 1,
+    "dgVeins": 0,
+    "dgZB": -100,
+    "sk": 1,
+    "skHide": 1,
+    "dgShield": 1,
+    "tilt23": 0.5,
+    "dgDoor": 1,
+    "dgStair": 1,
+    "dgVault": 1,
+    "dgVGold": 1,
+    "dgVTop": 1,
+    "dgGold": 0,
+    "dgEngr": 0.5,
+    "dgCoin1": 1,
+    "dgPit": 1,
+    "slN": 3,
+    "pitJunk": 1,
+    "pitBones": 0,
+    "dgArrow": 1,
+    "peye": 1,
+    "nu": 125.97157490420005,
+    "ndir": -1,
+    "sumP": [
+     -1.876228680477274,
+     -7.799842928733886,
+     -33.30248571660664
+    ],
+    "sumDraw": 1,
+    "kshP": [
+     -7.418586616583174,
+     -1.7528207789892294,
+     -61.0
+    ],
+    "urnP": [
+     -15.95,
+     -2.6,
+     -83.0
+    ],
+    "urnEmpty": 1,
+    "gcP": [
+     -6.6,
+     -6.4,
+     0.0
+    ],
+    "gcDraw": 1,
+    "gcA": 0.5,
+    "w1x": -7.95,
+    "w1y": -1.0000000000000002,
+    "w1z": -61.0,
+    "wDown1": 1,
+    "w2x": -6.0,
+    "w2y": -3.85,
+    "w2z": -61.0,
+    "wDown2": 1,
+    "hamP": [
+     -6.65,
+     -2.45,
+     -61.0
+    ],
+    "hamA": 1,
+    "egP": [
+     -45.9,
+     -1.6,
+     -48.58
+    ],
+    "egCrater": 0,
+    "egTilt": 0.05,
+    "egSmoke": 0,
+    "egGlow": 0.9,
+    "egHalo": 0.4,
+    "egCrack": 0.5,
+    "egEye": 0,
+    "kS": 1.2,
+    "kSleep": 1,
+    "kExc": 0,
+    "kFly": 0,
+    "kx": -45.9,
+    "ky": -1.6,
+    "kz": -47.03,
+    "hMoved": 1,
+    "hP": [
+     -49.6,
+     -3.3,
+     -44.88
+    ],
+    "tnWall": 1,
+    "tnWU": 144.5,
+    "dgX0": -67,
+    "egNest": 1,
+    "gx": -53.3,
+    "gy": -2.3,
+    "gz": -48.58,
+    "gf": 1,
+    "gAwake": 1,
+    "gCarve": 1,
+    "gUp": 2,
+    "pu": 117.0,
+    "pN": 7,
+    "pGap": 1.1,
+    "pdir": -1,
+    "pwalk": 0,
+    "prise": 1,
+    "arB": 1,
+    "parm": 1,
+    "pswk": 3,
+    "pgear": 1,
+    "lbB": 1,
+    "lbT": 0.5,
+    "mnP": [
+     -52.3,
+     -12.1,
+     -39.18
+    ],
+    "mnf": 1,
+    "mnRise": 1,
+    "mnEye": 1,
+    "mnSteam": 1,
+    "bmU": 113.6,
+    "bkU": 112.7,
+    "bkdir": 1,
+    "bmA": 0,
+    "padv": 0,
+    "tdP": [
+     -56.35,
+     -0.45,
+     -39.18
+    ],
+    "tdK": 0,
+    "zx": -47.6,
+    "zy": -0.9,
+    "zz": -48.58,
+    "zf": -1,
+    "zmouth": 2,
+    "zears": 1,
+    "zAura": 1,
+    "pkA": 1,
+    "pkS": 290,
+    "pkY": 580,
+    "pkGap": 0.25,
+    "pkSel": 0,
+    "dgPhase": [
+     [
+      0,
+      87.1414
+     ],
+     [
+      0.99,
+      88.0,
+      "linear"
+     ],
+     [
+      2.144,
+      89.0,
+      "linear"
+     ],
+     [
+      3.298,
+      90.0,
+      "linear"
+     ],
+     [
+      4.452,
+      91.0,
+      "linear"
+     ],
+     [
+      4.562,
+      91.0952,
+      "linear"
+     ]
+    ],
+    "fg23": "dust",
+    "fgn23": 0.6,
+    "fgx23": -4.287,
+    "fgy23": 42.613,
+    "fgs23": 60
+   },
+   "night": 0,
+   "noHud": false,
+   "logz": true,
+   "px": true,
+   "drift": 2.0,
+   "push": 0.0,
+   "cy": 880
+  }
+ ],
+ "captions": [
+  {
+   "t0": 0.11,
+   "t1": 1.45,
+   "text": "THIS IS *ZERO*.",
+   "y": 830
+  },
+  {
+   "t0": 1.45,
+   "t1": 2.05,
+   "text": "A *GOBLIN*",
+   "y": 780
+  },
+  {
+   "t0": 2.05,
+   "t1": 3.39,
+   "text": "BUILDING HIS\nOWN *DUNGEON*...",
+   "y": 780
+  },
+  {
+   "t0": 3.39,
+   "t1": 4.53,
+   "text": "AND *YOU* DECIDE",
+   "y": 790
+  },
+  {
+   "t0": 4.53,
+   "t1": 5.81,
+   "text": "WHAT GOES *INSIDE*!",
+   "y": 790
+  },
+  {
+   "t0": 5.81,
+   "t1": 6.31,
+   "text": "EVERY DAY,",
+   "y": 860
+  },
+  {
+   "t0": 6.31,
+   "t1": 7.27,
+   "text": "YOUR TOP COMMENTS",
+   "y": 860
+  },
+  {
+   "t0": 7.27,
+   "t1": 8.71,
+   "text": "BECOME PART\nOF THE WORLD.",
+   "y": 820
+  },
+  {
+   "t0": 8.71,
+   "t1": 9.57,
+   "text": "AND TODAY...",
+   "y": 800
+  },
+  {
+   "t0": 9.57,
+   "t1": 10.3,
+   "text": "YOU GAVE HIM",
+   "y": 800
+  },
+  {
+   "t0": 10.3,
+   "t1": 11.59,
+   "text": "A !MINOTAUR!.",
+   "y": 860
+  },
+  {
+   "t0": 11.59,
+   "t1": 12.6,
+   "text": "YOU *VOTED*.",
+   "y": 860
+  },
+  {
+   "t0": 12.6,
+   "t1": 13.63,
+   "text": "ON *INSTAGRAM*,",
+   "y": 860
+  },
+  {
+   "t0": 13.63,
+   "t1": 14.44,
+   "text": "GEDITS WANTED",
+   "y": 860
+  },
+  {
+   "t0": 14.44,
+   "t1": 16.05,
+   "text": "A MAGICAL\n*ARMORY*:",
+   "y": 860
+  },
+  {
+   "t0": 16.05,
+   "t1": 17.78,
+   "text": "ARMOR THAT\n*BLOCKS MAGIC*,",
+   "y": 860
+  },
+  {
+   "t0": 17.78,
+   "t1": 18.59,
+   "text": "AND SWORDS OF",
+   "y": 860
+  },
+  {
+   "t0": 18.59,
+   "t1": 20.18,
+   "text": "!POISON!\nAND !SHADOW!.",
+   "y": 860
+  },
+  {
+   "t0": 20.18,
+   "t1": 21.66,
+   "text": "*159* OF YOU",
+   "y": 860
+  },
+  {
+   "t0": 21.66,
+   "t1": 22.44,
+   "text": "AGREED.",
+   "y": 860
+  },
+  {
+   "t0": 22.44,
+   "t1": 23.56,
+   "text": "AND ON *TIKTOK*,",
+   "y": 860
+  },
+  {
+   "t0": 23.56,
+   "t1": 24.2,
+   "text": "ED WANTED",
+   "y": 860
+  },
+  {
+   "t0": 24.2,
+   "t1": 25.29,
+   "text": "A *LABYRINTH*...",
+   "y": 860
+  },
+  {
+   "t0": 25.29,
+   "t1": 26.83,
+   "text": "WHERE HEROES\nGET *LOST*,",
+   "y": 860
+  },
+  {
+   "t0": 26.83,
+   "t1": 28.28,
+   "text": "AND !HUNTED DOWN!.",
+   "y": 860
+  },
+  {
+   "t0": 28.28,
+   "t1": 30.54,
+   "text": "SO ZERO BUILT\nTHE *ARMORY*.",
+   "y": 840
+  },
+  {
+   "t0": 30.54,
+   "t1": 31.43,
+   "text": "EVERY *SKELETON*",
+   "y": 860
+  },
+  {
+   "t0": 31.43,
+   "t1": 31.97,
+   "text": "GOT ARMOR",
+   "y": 860
+  },
+  {
+   "t0": 31.97,
+   "t1": 33.71,
+   "text": "THAT MAGIC\n*CAN'T TOUCH*...",
+   "y": 860
+  },
+  {
+   "t0": 33.71,
+   "t1": 35.21,
+   "text": "AND A NEW *SWORD*.",
+   "y": 860
+  },
+  {
+   "t0": 35.21,
+   "t1": 37.01,
+   "text": "ONE DRIPS\nWITH !POISON!.",
+   "y": 860
+  },
+  {
+   "t0": 37.01,
+   "t1": 37.97,
+   "text": "THE OTHER\nIS MADE",
+   "y": 860
+  },
+  {
+   "t0": 37.97,
+   "t1": 39.51,
+   "text": "OF PURE !SHADOW!.",
+   "y": 860
+  },
+  {
+   "t0": 39.99,
+   "t1": 42.44,
+   "text": "THEN ZERO DUG\nTHE *LABYRINTH*.",
+   "y": 860
+  },
+  {
+   "t0": 42.44,
+   "t1": 44.13,
+   "text": "WALL\nAFTER WALL.",
+   "y": 860
+  },
+  {
+   "t0": 44.13,
+   "t1": 45.29,
+   "text": "ONE WAY *IN*...",
+   "y": 860
+  },
+  {
+   "t0": 45.29,
+   "t1": 46.32,
+   "text": "!NO WAY OUT!.",
+   "y": 860
+  },
+  {
+   "t0": 46.32,
+   "t1": 47.4,
+   "text": "AND IN\nTHE MIDDLE...",
+   "y": 860
+  },
+  {
+   "t0": 47.4,
+   "t1": 48.88,
+   "text": "SOMETHING\n!WOKE UP!.",
+   "y": 860
+  },
+  {
+   "t0": 48.88,
+   "t1": 50.64,
+   "text": "THE !MINOTAUR!.",
+   "y": 880
+  },
+  {
+   "t0": 51.3,
+   "t1": 52.96,
+   "text": "AND THE COMMUNITY\n*SHOWED UP*!",
+   "y": 860
+  },
+  {
+   "t0": 52.96,
+   "t1": 54.89,
+   "text": "*140* OF YOU\nJOINED,",
+   "y": 860
+  },
+  {
+   "t0": 54.89,
+   "t1": 57.11,
+   "text": "AND ZERO'S BAR\nIS *FULL*.",
+   "y": 860
+  },
+  {
+   "t0": 57.11,
+   "t1": 58.94,
+   "text": "*1,000 XP*!",
+   "y": 860
+  },
+  {
+   "t0": 58.94,
+   "t1": 60.73,
+   "text": "PLUS, YOUR\n*103 SHARES*",
+   "y": 860
+  },
+  {
+   "t0": 60.73,
+   "t1": 62.46,
+   "text": "RAISED ONE\nMORE *SKELETON*.",
+   "y": 860
+  },
+  {
+   "t0": 62.56,
+   "t1": 63.64,
+   "text": "AT !MIDNIGHT!,",
+   "y": 820
+  },
+  {
+   "t0": 63.64,
+   "t1": 65.12,
+   "text": "TWO HEROES\nCAME.",
+   "y": 820
+  },
+  {
+   "t0": 65.12,
+   "t1": 66.27,
+   "text": "A *BATTLE MAGE*...",
+   "y": 860
+  },
+  {
+   "t0": 66.27,
+   "t1": 67.18,
+   "text": "AND A *KNIGHT*.",
+   "y": 860
+  },
+  {
+   "t0": 67.18,
+   "t1": 68.41,
+   "text": "THE MAGE THREW\n!LIGHTNING!",
+   "y": 860
+  },
+  {
+   "t0": 68.41,
+   "t1": 69.56,
+   "text": "AT THE\n*SKELETONS*.",
+   "y": 860
+  },
+  {
+   "t0": 69.56,
+   "t1": 70.93,
+   "text": "IT *BOUNCED*\nRIGHT OFF.",
+   "y": 860
+  },
+  {
+   "t0": 70.93,
+   "t1": 72.51,
+   "text": "THE SWORDS\nDID THE *REST*.",
+   "y": 860
+  },
+  {
+   "t0": 72.51,
+   "t1": 73.89,
+   "text": "THE KNIGHT *RAN*.",
+   "y": 860
+  },
+  {
+   "t0": 73.89,
+   "t1": 75.52,
+   "text": "STRAIGHT INTO\nTHE *LABYRINTH*.",
+   "y": 860
+  },
+  {
+   "t0": 75.52,
+   "t1": 76.25,
+   "text": "LEFT...",
+   "y": 880
+  },
+  {
+   "t0": 76.25,
+   "t1": 76.98,
+   "text": "RIGHT...",
+   "y": 880
+  },
+  {
+   "t0": 76.98,
+   "t1": 77.94,
+   "text": "LEFT AGAIN...",
+   "y": 880
+  },
+  {
+   "t0": 77.94,
+   "t1": 78.57,
+   "text": "THEN HE HEARD",
+   "y": 880
+  },
+  {
+   "t0": 78.57,
+   "t1": 79.98,
+   "text": "THE !HOOVES!.",
+   "y": 880
+  },
+  {
+   "t0": 83.94,
+   "t1": 85.18,
+   "text": "SEVEN NIGHTS.",
+   "y": 820
+  },
+  {
+   "t0": 85.18,
+   "t1": 86.48,
+   "text": "*13 HEROES*.",
+   "y": 820
+  },
+  {
+   "t0": 86.48,
+   "t1": 87.46,
+   "text": "NOT A\nSINGLE ONE",
+   "y": 820
+  },
+  {
+   "t0": 87.46,
+   "t1": 88.33,
+   "text": "MADE IT !OUT!.",
+   "y": 820
+  },
+  {
+   "t0": 88.33,
+   "t1": 89.44,
+   "text": "*93 DAYS*",
+   "y": 820
+  },
+  {
+   "t0": 89.44,
+   "t1": 91.46,
+   "text": "UNTIL THE\n!LEGENDARY HERO!.",
+   "y": 820
+  },
+  {
+   "t0": 91.46,
+   "t1": 92.53,
+   "text": "AND NOW...",
+   "y": 880
+  },
+  {
+   "t0": 92.53,
+   "t1": 94.77,
+   "text": "ZERO IS READY\nTO *EVOLVE*!",
+   "y": 880
+  },
+  {
+   "t0": 94.77,
+   "t1": 95.66,
+   "text": "*HOBGOBLIN*...",
+   "y": 880
+  },
+  {
+   "t0": 95.66,
+   "t1": 97.11,
+   "text": "OR\n*GOBLIN SHAMAN*?",
+   "y": 880
+  },
+  {
+   "t0": 97.11,
+   "t1": 97.97,
+   "text": "*YOU* CHOOSE!",
+   "y": 880
+  },
+  {
+   "t0": 97.97,
+   "t1": 99.04,
+   "text": "COMMENT\nYOUR *PICK*.",
+   "y": 880
+  },
+  {
+   "t0": 99.04,
+   "t1": 100.59,
+   "text": "THE MOST LIKED\nCOMMENT *WINS*...",
+   "y": 880
+  },
+  {
+   "t0": 100.59,
+   "t1": 101.53,
+   "text": "AND TOMORROW...",
+   "y": 880
+  },
+  {
+   "t0": 101.53,
+   "t1": 103.66,
+   "text": "ZERO\n*TRANSFORMS*!",
+   "y": 880
+  }
+ ],
+ "cards": [
+  {
+   "type": "pill",
+   "t0": 0.05,
+   "t1": 3.25,
+   "y": 215,
+   "text": "INFINITE DUNGEON",
+   "sub": "DAY 7",
+   "border": "#ffd43b",
+   "color": "#ffd43b"
+  },
+  {
+   "type": "pill",
+   "t0": 10.49,
+   "t1": 11.53,
+   "y": 215,
+   "text": "THE MINOTAUR",
+   "sub": "NEW MONSTER",
+   "border": "#ff4a3a",
+   "color": "#ff6a4a"
+  },
+  {
+   "type": "mlc",
+   "t0": 11.67,
+   "t1": 12.54,
+   "y": 230,
+   "text": "A MAGICAL ARMORY",
+   "head": "MOST LIKED ON INSTAGRAM"
+  },
+  {
+   "type": "comment",
+   "t0": 12.56,
+   "t1": 22.28,
+   "y": 228,
+   "user": "gedits710",
+   "text": "Add a magical armory so that the skeletons can have armor, that protects them against magic And swords that use dark magic ( something like poison or shadow )",
+   "likes": 159,
+   "plat": "INSTAGRAM",
+   "platCol": "#ff7ac0"
+  },
+  {
+   "type": "comment",
+   "t0": 22.38,
+   "t1": 28.14,
+   "y": 228,
+   "user": "ED",
+   "text": "Make a labyrinth room with a Minotaur so people get lost and get hunted down with no escape \ud83d\udc40",
+   "likes": 5,
+   "plat": "TIKTOK",
+   "platCol": "#5ef2ff"
+  },
+  {
+   "type": "pill",
+   "t0": 45.49,
+   "t1": 46.18,
+   "y": 250,
+   "text": "THE HEART",
+   "sub": "AFTER THE LABYRINTH",
+   "border": "#ff4a5a",
+   "color": "#ff6a78"
+  },
+  {
+   "type": "count",
+   "t0": 52.95,
+   "t1": 55.33,
+   "y": 260,
+   "n": 140,
+   "from": 0,
+   "dur": 1.0,
+   "sub": "NEW FOLLOWERS",
+   "color": "#8fd45a"
+  },
+  {
+   "type": "evo",
+   "t0": 55.38,
+   "t1": 58.8,
+   "y": 280,
+   "head": "ZERO \u00b7 GOBLIN",
+   "sub": "EVERY 1,000 NEW FOLLOWERS",
+   "stamp": "BAR FULL!",
+   "at1": 0.98,
+   "count": "1,000 / 1,000 XP",
+   "frac": 1.0
+  },
+  {
+   "type": "count",
+   "t0": 59.57,
+   "t1": 61.34,
+   "y": 260,
+   "n": 103,
+   "from": 0,
+   "dur": 0.9,
+   "sub": "SHARES OF DAY 6",
+   "color": "#ffd43b"
+  },
+  {
+   "type": "evo",
+   "t0": 61.44,
+   "t1": 62.34,
+   "y": 280,
+   "head": "NEXT SKELETON",
+   "sub": "94 SHARES TO GO",
+   "count": "6 / 100 SHARES",
+   "frac": 0.06
+  },
+  {
+   "type": "pill",
+   "t0": 85.68,
+   "t1": 88.27,
+   "y": 250,
+   "text": "13 HEROES",
+   "sub": "NONE CAME OUT",
+   "border": "#ff4a3a",
+   "color": "#ff6a4a"
+  },
+  {
+   "type": "herobox",
+   "t0": 88.32,
+   "t1": 91.34,
+   "y": 300,
+   "from": 94,
+   "to": 93,
+   "flipAt": 0.39,
+   "label": "THE LEGENDARY HERO",
+   "unit": "DAYS LEFT"
+  },
+  {
+   "type": "pill",
+   "t0": 94.78,
+   "t1": 100.45,
+   "x": 135,
+   "y": 640,
+   "s": 0.62,
+   "text": "HOBGOBLIN",
+   "sub": "FORM A",
+   "border": "#ffb040",
+   "color": "#ffc860"
+  },
+  {
+   "type": "pill",
+   "t0": 95.91,
+   "t1": 100.45,
+   "x": 405,
+   "y": 640,
+   "s": 0.62,
+   "text": "GOBLIN SHAMAN",
+   "sub": "FORM B",
+   "border": "#a07cff",
+   "color": "#c8a8ff"
+  },
+  {
+   "type": "vote",
+   "t0": 97.12,
+   "t1": 100.45,
+   "y": 210,
+   "l1": "ZERO EVOLVES",
+   "l2": "*YOU CHOOSE*",
+   "pill": "COMMENT YOUR PICK"
+  },
+  {
+   "type": "endcard",
+   "t0": 100.75,
+   "t1": 105.61,
+   "y": 330,
+   "word": "DUNGEON",
+   "text": "DAY 8",
+   "pill": "FOLLOW FOR DAY 8"
+  }
+ ],
+ "flashes": [
+  [
+   5.85,
+   0.2
+  ],
+  [
+   10.39,
+   0.4
+  ],
+  [
+   30.35,
+   0.25
+  ],
+  [
+   46.06,
+   0.3
+  ],
+  [
+   49.23,
+   0.3
+  ],
+  [
+   56.36,
+   0.35
+  ],
+  [
+   68.24,
+   0.5
+  ],
+  [
+   70.03,
+   0.35
+  ],
+  [
+   82.23,
+   0.9
+  ],
+  [
+   100.75,
+   0.6
+  ]
+ ],
+ "fadeOut": 0.2,
+ "audio": {
+  "music": {
+   "bpm": 88,
+   "key": "D",
+   "sections": [
+    [
+     0,
+     "ambient"
+    ],
+    [
+     100.55,
+     "ambient"
+    ]
+   ]
+  },
+  "cave": [
+   [
+    11.57,
+    51.28
+   ],
+   [
+    64.0,
+    91.44
+   ]
+  ],
+  "sfx": [
+   [
+    0,
+    "coins"
+   ],
+   [
+    0,
+    "impact"
+   ],
+   [
+    0.61,
+    "pop"
+   ],
+   [
+    1.41,
+    "whoosh"
+   ],
+   [
+    1.71,
+    "wind"
+   ],
+   [
+    3.35,
+    "whoosh"
+   ],
+   [
+    3.55,
+    "pops"
+   ],
+   [
+    5.77,
+    "whoosh"
+   ],
+   [
+    5.85,
+    "impact"
+   ],
+   [
+    5.9,
+    "pop"
+   ],
+   [
+    6.57,
+    "whoosh"
+   ],
+   [
+    6.65,
+    "zap"
+   ],
+   [
+    6.7,
+    "pop"
+   ],
+   [
+    7.52,
+    "whoosh"
+   ],
+   [
+    7.6,
+    "pop"
+   ],
+   [
+    7.7,
+    "fire"
+   ],
+   [
+    8.67,
+    "whoosh"
+   ],
+   [
+    9.61,
+    "snort"
+   ],
+   [
+    10.1,
+    "hoof"
+   ],
+   [
+    10.34,
+    "bellow"
+   ],
+   [
+    10.39,
+    "impact"
+   ],
+   [
+    11.57,
+    "whoosh"
+   ],
+   [
+    11.87,
+    "pop"
+   ],
+   [
+    12.64,
+    "pop"
+   ],
+   [
+    18.63,
+    "shing"
+   ],
+   [
+    21.08,
+    "chime"
+   ],
+   [
+    22.4,
+    "pop"
+   ],
+   [
+    24.29,
+    "drip"
+   ],
+   [
+    27.01,
+    "growl_low"
+   ],
+   [
+    28.26,
+    "whoosh"
+   ],
+   [
+    28.46,
+    "anvil"
+   ],
+   [
+    28.88,
+    "stone"
+   ],
+   [
+    29.3,
+    "anvil"
+   ],
+   [
+    29.71,
+    "stone"
+   ],
+   [
+    30.13,
+    "anvil"
+   ],
+   [
+    30.35,
+    "chime"
+   ],
+   [
+    30.4,
+    "ward"
+   ],
+   [
+    30.91,
+    "ward"
+   ],
+   [
+    31.1,
+    "pop"
+   ],
+   [
+    31.29,
+    "pop"
+   ],
+   [
+    31.48,
+    "pop"
+   ],
+   [
+    31.67,
+    "pop"
+   ],
+   [
+    31.86,
+    "ward"
+   ],
+   [
+    35.17,
+    "whoosh"
+   ],
+   [
+    35.51,
+    "drip"
+   ],
+   [
+    36.19,
+    "drip"
+   ],
+   [
+    36.97,
+    "whoosh"
+   ],
+   [
+    38.13,
+    "slash"
+   ],
+   [
+    39.49,
+    "whoosh"
+   ],
+   [
+    39.59,
+    "stone"
+   ],
+   [
+    41.34,
+    "impact"
+   ],
+   [
+    43.08,
+    "stone"
+   ],
+   [
+    44.17,
+    "stone"
+   ],
+   [
+    44.54,
+    "ignite"
+   ],
+   [
+    45.54,
+    "riser"
+   ],
+   [
+    46.06,
+    "impact"
+   ],
+   [
+    46.11,
+    "heart"
+   ],
+   [
+    46.28,
+    "hush"
+   ],
+   [
+    48.07,
+    "snort"
+   ],
+   [
+    48.32,
+    "growl_low"
+   ],
+   [
+    48.82,
+    "stone"
+   ],
+   [
+    49.12,
+    "hoof"
+   ],
+   [
+    49.18,
+    "bellow"
+   ],
+   [
+    51.28,
+    "whoosh"
+   ],
+   [
+    53.0,
+    "pops"
+   ],
+   [
+    54.93,
+    "chime"
+   ],
+   [
+    56.36,
+    "evolve"
+   ],
+   [
+    56.41,
+    "impact"
+   ],
+   [
+    59.62,
+    "pops"
+   ],
+   [
+    60.94,
+    "bones"
+   ],
+   [
+    61.54,
+    "ward"
+   ],
+   [
+    61.84,
+    "pop"
+   ],
+   [
+    62.44,
+    "wind"
+   ],
+   [
+    62.64,
+    "bell"
+   ],
+   [
+    63.99,
+    "steps"
+   ],
+   [
+    65.08,
+    "whoosh"
+   ],
+   [
+    65.23,
+    "zap"
+   ],
+   [
+    66.43,
+    "shing"
+   ],
+   [
+    67.96,
+    "thunder"
+   ],
+   [
+    68.24,
+    "ward"
+   ],
+   [
+    69.58,
+    "zap"
+   ],
+   [
+    70.03,
+    "thunder"
+   ],
+   [
+    71.0,
+    "slash"
+   ],
+   [
+    71.59,
+    "slash"
+   ],
+   [
+    72.29,
+    "thud"
+   ],
+   [
+    72.49,
+    "steps"
+   ],
+   [
+    72.91,
+    "steps"
+   ],
+   [
+    73.85,
+    "steps"
+   ],
+   [
+    74.67,
+    "steps"
+   ],
+   [
+    76.24,
+    "steps"
+   ],
+   [
+    76.77,
+    "thud"
+   ],
+   [
+    76.97,
+    "steps"
+   ],
+   [
+    77.67,
+    "steps"
+   ],
+   [
+    77.9,
+    "snort"
+   ],
+   [
+    78.81,
+    "hoof"
+   ],
+   [
+    79.18,
+    "hoof"
+   ],
+   [
+    79.23,
+    "hoof"
+   ],
+   [
+    79.53,
+    "hoof"
+   ],
+   [
+    79.65,
+    "hoof"
+   ],
+   [
+    79.88,
+    "hoof"
+   ],
+   [
+    80.07,
+    "hoof"
+   ],
+   [
+    80.23,
+    "hoof"
+   ],
+   [
+    80.48,
+    "snort"
+   ],
+   [
+    80.68,
+    "bellow"
+   ],
+   [
+    81.28,
+    "riser"
+   ],
+   [
+    82.08,
+    "whoosh"
+   ],
+   [
+    82.23,
+    "boom"
+   ],
+   [
+    82.25,
+    "cut"
+   ],
+   [
+    82.83,
+    "hush"
+   ],
+   [
+    83.13,
+    "heart"
+   ],
+   [
+    83.92,
+    "hush"
+   ],
+   [
+    83.92,
+    "whoosh"
+   ],
+   [
+    85.73,
+    "pop"
+   ],
+   [
+    88.71,
+    "impact"
+   ],
+   [
+    88.76,
+    "heart"
+   ],
+   [
+    91.44,
+    "riser"
+   ],
+   [
+    92.31,
+    "heart"
+   ],
+   [
+    93.46,
+    "heart"
+   ],
+   [
+    94.61,
+    "heart"
+   ],
+   [
+    94.73,
+    "evolve"
+   ],
+   [
+    94.81,
+    "impact"
+   ],
+   [
+    95.77,
+    "heart"
+   ],
+   [
+    95.94,
+    "impact"
+   ],
+   [
+    96.92,
+    "heart"
+   ],
+   [
+    97.07,
+    "pops"
+   ],
+   [
+    98.01,
+    "pop"
+   ],
+   [
+    98.08,
+    "heart"
+   ],
+   [
+    99.23,
+    "heart"
+   ],
+   [
+    100.39,
+    "heart"
+   ],
+   [
+    100.75,
+    "boom"
+   ],
+   [
+    100.75,
+    "impact"
+   ],
+   [
+    101.54,
+    "heart"
+   ],
+   [
+    102.69,
+    "heart"
+   ],
+   [
+    103.85,
+    "heart"
+   ],
+   [
+    105.08,
+    "cut"
+   ]
+  ],
+  "voice": [
+   [
+    "voice/tight-01.wav",
+    0.15
+   ],
+   [
+    "voice/tight-02.wav",
+    11.63
+   ],
+   [
+    "voice/tight-03.wav",
+    28.32
+   ],
+   [
+    "voice/tight-04.wav",
+    39.548
+   ],
+   [
+    "voice/tight-05.wav",
+    51.338
+   ],
+   [
+    "voice/tight-06.wav",
+    62.498
+   ],
+   [
+    "voice/tight-07.wav",
+    72.548
+   ],
+   [
+    "voice/tight-08.wav",
+    83.978
+   ],
+   [
+    "voice/tight-09.wav",
+    91.498
+   ]
+  ]
+ }
+}

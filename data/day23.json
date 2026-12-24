@@ -1,0 +1,181 @@
+{
+ "day": 23,
+ "subscribers": 23090,
+ "subscribers_real": 22990,
+ "subscribers_new": 0,
+ "villagers_before": 20931,
+ "villagers": 0,
+ "houses_before": 22495,
+ "houses": 0,
+ "dragonDays_before": 77,
+ "dragonDays": 0,
+ "rules": 5,
+ "houses_outside": 0,
+ "gate": [
+  0,
+  2340
+ ],
+ "knock": [
+  0,
+  2400
+ ],
+ "cross": [
+  0,
+  3500
+ ],
+ "forest": [
+  0,
+  3900
+ ],
+ "archers": [
+  [
+   403.2,
+   2286.7
+  ],
+  [
+   375.2,
+   2291.5
+  ],
+  [
+   347.2,
+   2295.9
+  ],
+  [
+   319.1,
+   2300.0
+  ],
+  [
+   291.0,
+   2303.7
+  ],
+  [
+   262.9,
+   2307.1
+  ],
+  [
+   234.7,
+   2310.1
+  ],
+  [
+   206.4,
+   2312.8
+  ],
+  [
+   178.1,
+   2315.2
+  ],
+  [
+   149.8,
+   2317.2
+  ],
+  [
+   121.5,
+   2318.8
+  ],
+  [
+   93.2,
+   2320.1
+  ],
+  [
+   -77.0,
+   2320.7
+  ],
+  [
+   -105.3,
+   2319.6
+  ],
+  [
+   -133.7,
+   2318.1
+  ],
+  [
+   -162.0,
+   2316.3
+  ],
+  [
+   -190.3,
+   2314.2
+  ],
+  [
+   -218.5,
+   2311.7
+  ],
+  [
+   -246.7,
+   2308.9
+  ],
+  [
+   -274.9,
+   2305.7
+  ],
+  [
+   -303.1,
+   2302.1
+  ],
+  [
+   -331.2,
+   2298.3
+  ],
+  [
+   -359.2,
+   2294.0
+  ],
+  [
+   -387.2,
+   2289.5
+  ]
+ ],
+ "flower": [
+  36,
+  -22
+ ],
+ "rangers_camp": [
+  -260,
+  2620
+ ],
+ "hourglass": [
+  70,
+  40
+ ],
+ "newhouse": [
+  -800,
+  -17800
+ ],
+ "story": "GAME OVER: the goblin was a traitor and broke the hourglass, the dome fell, the Dragon King came 77 days early and burned everything. Everyone died, even the founder. Then the real world: a man wakes up in a small apartment with a VR headset. Vote: RESTART or NEW GAME (story chosen by the producer).",
+ "dead": 20931,
+ "credits": {
+  "comment": "@digby_ker25",
+  "likes": 23,
+  "goblin": "@digby_ker25",
+  "role": "THE TRAITOR",
+  "text": "Day 1 of asking to be a goblin who survived and joined the humans",
+  "reply": "@digby_ker25 and I will be the strongest goblin and be the commander of a new devision"
+ },
+ "clear": [
+  [
+   0,
+   3500,
+   200
+  ],
+  [
+   0,
+   3200,
+   140
+  ],
+  [
+   0,
+   2900,
+   140
+  ],
+  [
+   0,
+   2600,
+   170
+  ],
+  [
+   0,
+   2560,
+   230
+  ]
+ ]
+}

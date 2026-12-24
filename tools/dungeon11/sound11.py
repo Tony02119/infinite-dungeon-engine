@@ -1,0 +1,269 @@
+"""Infinite Dungeon · Day 11 soundtrack (Day 11: audio.music.style == "groove" uses tools/dungeon11/groove11.py, a continuous lo-fi groove under the whole episode). Day 9 soundtrack (copy of the Infinite Wood sound.py with webtoon sfx and per-scene ambience, 3 Dec 2026).
+
+python3 -I tools/sound.py episodes/day5/episode.json out/day5/mix.wav [takes_dir]
+
+Three buses at 48 kHz stereo:
+  music   original, chords per section (hook, build, battle, sad, silence, end), pad + bass + toms + heartbeat
+  ambience night forest: wind, crickets, distant owl
+  sfx     synthesized one-shots placed on episode "audio.sfx" times
+Voice: episode "audio.voice" = [[file, t0], ...] (ElevenLabs takes, MP3/WAV). Background ducks under the voice.
+Prints voice-to-background margin per voice block (target > 8 dB) because the mix is checked by numbers, not by ear.
+"""
+import json, os, subprocess, sys
+import numpy as np
+from scipy import signal
+
+SR = 48000
+rng = np.random.default_rng(4)
+
+
+def t_(d):
+    return np.arange(int(d * SR)) / SR
+
+
+def env(n, a=0.005, r=0.2, sustain=None):
+    e = np.ones(n)
+    na = max(1, min(n, int(a * SR))); e[:na] = np.linspace(0, 1, na)
+    if sustain is None:
+        e *= np.exp(-np.arange(n) / SR / max(r, 1e-3))
+    else:
+        nr = max(1, min(n, int(r * SR))); e[-nr:] *= np.linspace(1, 0, nr)
+    return e
+
+
+def lp(x, f, o=2):
+    return signal.sosfilt(signal.butter(o, f, 'low', fs=SR, output='sos'), x)
+
+
+def hp(x, f, o=2):
+    return signal.sosfilt(signal.butter(o, f, 'high', fs=SR, output='sos'), x)
+
+
+def bp(x, f0, f1, o=2):
+    return signal.sosfilt(signal.butter(o, [f0, f1], 'band', fs=SR, output='sos'), x)
+
+
+def noise(d):
+    return rng.standard_normal(int(d * SR))
+
+
+# ------------------------------------------------------------------ one-shots
+def sfx(name):
+    if name == 'impact':
+        d = 1.6; t = t_(d); f = 50 * np.exp(-t * 3) + 32
+        x = np.sin(2 * np.pi * np.cumsum(f) / SR) * env(len(t), 0.002, 0.5) * 1.0 + lp(noise(d), 900) * env(len(t), 0.001, 0.12) * 0.8
+        return x
+    if name == 'boom':
+        d = 2.2; t = t_(d); x = lp(noise(d), 160, 4) * env(len(t), 0.003, 0.7) * 3.0 + np.sin(2 * np.pi * 38 * t) * env(len(t), 0.002, 0.6) * 0.6
+        return x
+    if name == 'whoosh':
+        d = 0.7; t = t_(d); n = noise(d); e = np.sin(np.pi * np.clip(t / d, 0, 1)) ** 2
+        return bp(n, 400, 3000) * e * 0.35
+    if name == 'pop':
+        d = 0.25; t = t_(d); return np.sin(2 * np.pi * (900 - 500 * t / d) * t) * env(len(t), 0.002, 0.05) * 0.5
+    if name == 'tick':
+        d = 0.08; t = t_(d); return (np.sin(2 * np.pi * 2400 * t) * env(len(t), 0.0005, 0.01)) * 0.6
+    if name == 'bell':
+        d = 4.0; t = t_(d); x = sum(a * np.sin(2 * np.pi * f * t) * np.exp(-t * dcy) for f, a, dcy in [(392, 0.6, 0.9), (784, 0.25, 1.5), (1176, 0.12, 2.2), (523.3, 0.15, 1.2)])
+        return x * env(len(t), 0.002, 99) * 0.6
+    if name == 'zap':
+        d = 0.45; t = t_(d); f = 1800 * np.exp(-t * 7) + 300
+        x = np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * 0.25 + bp(noise(d), 2000, 7000) * 0.3
+        return lp(x, 6000) * env(len(t), 0.002, 0.12)
+    if name == 'clash':
+        d = 1.2; t = t_(d); x = sum(np.sin(2 * np.pi * f * t + rng.random() * 6) for f in [1730, 2410, 3170, 4020]) * 0.18
+        return (x + hp(noise(d), 3000) * 0.4) * env(len(t), 0.001, 0.18)
+    if name in ('growl', 'growl_low'):
+        d = 1.8; t = t_(d); base = 70 if name == 'growl' else 42
+        f = base * (1 + 0.08 * np.sin(2 * np.pi * 7 * t)); saw = 2 * ((np.cumsum(f) / SR) % 1) - 1
+        x = lp(saw * (0.6 + 0.4 * np.abs(np.sin(2 * np.pi * 11 * t))), 700) + lp(noise(d), 300) * 0.3
+        return x * env(len(t), 0.15, 0.6, sustain=True) * 0.7
+    if name == 'march':
+        d = 2.4; x = np.zeros(int(d * SR))
+        for k in range(10):
+            s0 = int(k * 0.24 * SR); n = int(0.12 * SR); x[s0:s0 + n] += lp(noise(0.12), 500) * env(n, 0.002, 0.03) * 0.8
+        return x
+    if name == 'hush':
+        d = 2.0; t = t_(d); return lp(noise(d), 300) * env(len(t), 0.4, 1.2, sustain=True) * 0.25
+    if name == 'cut':
+        return np.zeros(10)
+    if name == 'ding':
+        d = 1.6; t = t_(d); x = sum(a * np.sin(2 * np.pi * f * t) * np.exp(-t * k) for f, a, k in [(1318.5, 0.5, 3), (2637, 0.15, 5), (1975.5, 0.35, 3.5)])
+        x[int(0.12 * SR):] += (np.sin(2 * np.pi * 1975.5 * t[:len(t) - int(0.12 * SR)]) * np.exp(-t[:len(t) - int(0.12 * SR)] * 3) * 0.45)
+        return x * env(len(t), 0.002, 99) * 0.7
+    if name == 'notif':
+        d = 0.6; x = np.zeros(int(d * SR))
+        for k, f in enumerate((880, 1320)):
+            tt = t_(0.14); s0 = int(k * 0.16 * SR); x[s0:s0 + len(tt)] += np.sign(np.sin(2 * np.pi * f * tt)) * env(len(tt), 0.002, 0.08) * 0.18
+        return lp(x, 5000)
+    if name == 'click':
+        d = 0.06; t = t_(d); return (hp(noise(d), 2000) * 0.5 + np.sin(2 * np.pi * 1800 * t) * 0.4) * env(len(t), 0.0005, 0.012)
+    if name == 'glitch':
+        d = 0.5; x = np.zeros(int(d * SR))
+        for k in range(9):
+            s0 = int(rng.random() * (d - 0.06) * SR); n = int((0.01 + 0.04 * rng.random()) * SR); tt = np.arange(n) / SR
+            x[s0:s0 + n] += (np.sign(np.sin(2 * np.pi * (200 + 2000 * rng.random()) * tt)) * 0.3 + rng.standard_normal(n) * 0.3)
+        return lp(x, 8000) * 0.8
+    if name == 'coins':
+        d = 1.4; x = np.zeros(int(d * SR))
+        for k in range(26):
+            s0 = int((rng.random() ** 1.6) * (d - 0.2) * SR); tt = t_(0.12); f = 3000 + 3500 * rng.random()
+            x[s0:s0 + len(tt)] += (np.sin(2 * np.pi * f * tt) + 0.6 * np.sin(2 * np.pi * f * 1.47 * tt)) * env(len(tt), 0.0005, 0.03) * (0.12 + 0.12 * rng.random())
+        return x
+    if name == 'rewind':
+        d = 0.95; t = t_(d); f = 300 + 2600 * (t / d) ** 2
+        x = np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.15 + bp(noise(d), 1500, 6000) * 0.25 * (0.6 + 0.4 * np.sin(2 * np.pi * 24 * t))
+        return x * np.sin(np.pi * np.clip(t / d, 0, 1)) ** 0.5
+    if name in ('riser', 'riser_s'):
+        d = 2.6 if name == 'riser' else 0.6; t = t_(d); u = t / d
+        x = bp(noise(d), 600, 7000) * u ** 2 * 0.35 + np.sin(2 * np.pi * np.cumsum(200 + 900 * u ** 2) / SR) * u ** 2 * 0.12
+        return x
+    if name == 'sparkle':
+        d = 1.2; x = np.zeros(int(d * SR))
+        for k, f in enumerate((2093, 2637, 3136, 4186)):
+            tt = t_(0.9); s0 = int(k * 0.06 * SR); x[s0:s0 + len(tt)] += np.sin(2 * np.pi * f * tt) * np.exp(-tt * 5) * 0.12
+        return x
+    if name == 'powerdown':
+        d = 0.9; t = t_(d); f = 900 * np.exp(-t * 4) + 40
+        return (np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.35 + lp(noise(d), 600) * 0.15) * env(len(t), 0.005, 0.5)
+    raise ValueError(name)
+
+
+# ------------------------------------------------------------------ music
+NOTE = {'C': 0, 'C#': 1, 'D': 2, 'D#': 3, 'E': 4, 'F': 5, 'F#': 6, 'G': 7, 'G#': 8, 'A': 9, 'A#': 10, 'B': 11}
+PROG = {   # chord roots (semitones from key) and minor/major per section
+    'hook': [(0, 'm'), (0, 'm')], 'build': [(0, 'm'), (8, 'M'), (3, 'M'), (10, 'M')], 'battle': [(0, 'm'), (10, 'M'), (8, 'M'), (7, 'M')],
+    'sad': [(8, 'M'), (3, 'M'), (10, 'M'), (0, 'm')], 'silence': [(0, 'm')], 'end': [(0, 'm'), (8, 'M'), (10, 'M'), (7, 'M')],
+}
+LEVEL = {'hook': 0.7, 'build': 0.55, 'battle': 0.9, 'sad': 0.45, 'silence': 0.06, 'end': 0.75}
+
+
+def music(spec, dur):
+    bpm, key = spec.get('bpm', 84), NOTE[spec.get('key', 'D')]
+    beat, bar = 60 / bpm, 4 * 60 / bpm
+    out = np.zeros((int(dur * SR) + SR, 2))
+    secs = spec['sections'] + [[dur, None]]
+    for (s0, name), (s1, _) in zip(secs, secs[1:]):
+        if name is None:
+            continue
+        prog, lvl = PROG[name], LEVEL[name]
+        nb = int(np.ceil((s1 - s0) / bar))
+        for b in range(nb):
+            tb = s0 + b * bar
+            if tb >= s1:
+                break
+            root, q = prog[b % len(prog)]
+            f0 = 110 * 2 ** ((key + root - 9) / 12)
+            third = 3 if q == 'm' else 4
+            L = min(bar, s1 - tb); t = t_(L); n = len(t)
+            pad = sum(np.sin(2 * np.pi * f0 * 2 * 2 ** (iv / 12) * t * (1 + dt)) for iv in (0, third, 7, 12) for dt in (-0.002, 0.002)) / 8
+            pad = lp(pad, 1800) * env(n, 0.25, min(0.4, L / 3), sustain=True)
+            bass = np.sin(2 * np.pi * f0 / 2 * t) * env(n, 0.01, min(0.3, L / 3), sustain=True) * 0.55
+            seg = pad * 0.5 + bass
+            if name in ('battle', 'build', 'end', 'hook'):           # toms on the beat, denser in battle
+                per = beat / (2 if name == 'battle' else 1)
+                for k in range(int(L / per)):
+                    s = int(k * per * SR); m = int(0.25 * SR); tt = t_(0.25)
+                    tom = np.sin(2 * np.pi * (95 * np.exp(-tt * 9) + 55) * tt) * env(m, 0.002, 0.12) * (0.8 if k % 4 == 0 else 0.45)
+                    seg[s:s + m] += tom[:len(seg[s:s + m])]
+            if name == 'sad' or name == 'silence':                   # heartbeat under the quiet
+                for k in range(int(L / 0.9)):
+                    for off, a in ((0, 0.5), (0.18, 0.35)):
+                        s = int((k * 0.9 + off) * SR); m = int(0.15 * SR); tt = t_(0.15)
+                        hb = np.sin(2 * np.pi * 48 * tt) * env(m, 0.003, 0.05) * a
+                        seg[s:s + m] += hb[:len(seg[s:s + m])]
+            i0 = int(tb * SR)
+            out[i0:i0 + n, 0] += seg * lvl * (1 + 0.1 * np.sin(b))
+            out[i0:i0 + n, 1] += seg * lvl * (1 - 0.1 * np.sin(b))
+    return out[:int(dur * SR)]
+
+
+def amb_seg(kind, d):
+    n = int(d * SR); t = np.arange(n) / SR
+    if kind == 'resto':      # murmur of a full room + a few glasses and forks
+        x = bp(rng.standard_normal(n), 250, 1800) * (0.55 + 0.45 * lp(np.abs(rng.standard_normal(n)), 3)) * 0.12
+        for k in range(int(d * 1.2)):
+            s0 = int(rng.random() * max(1, n - SR // 4)); tt = np.arange(int(0.2 * SR)) / SR; f = 2500 + 2500 * rng.random()
+            x[s0:s0 + len(tt)] += np.sin(2 * np.pi * f * tt) * np.exp(-tt * 25) * 0.04
+        return x
+    if kind == 'rain':
+        return (hp(rng.standard_normal(n), 1200) * 0.06 + lp(rng.standard_normal(n), 500) * 0.05)
+    if kind == 'city':       # morning traffic, far cars passing, a few birds
+        x = lp(rng.standard_normal(n), 300) * 0.07
+        for k in range(int(d * 0.35)):
+            c0 = rng.random() * d; env = np.exp(-((t - c0) / 1.2) ** 2); x += bp(rng.standard_normal(n), 80, 900) * env * 0.09
+        for k in range(int(d * 0.6)):
+            s0 = int(rng.random() * max(1, n - SR // 3)); tt = np.arange(int(0.12 * SR)) / SR; f0 = 3200 + 1800 * rng.random()
+            x[s0:s0 + len(tt)] += np.sin(2 * np.pi * (f0 + 900 * np.sin(2 * np.pi * 18 * tt)) * tt) * np.exp(-tt * 22) * 0.02
+        return x
+    if kind == 'room':
+        return lp(rng.standard_normal(n), 180) * 0.06 + np.sin(2 * np.pi * 50 * t) * 0.003
+    if kind == 'dungeon':
+        x = lp(rng.standard_normal(n), 400) * (0.5 + 0.5 * np.sin(2 * np.pi * 0.07 * t) ** 2) * 0.22
+        for k in range(int(d * 0.8)):
+            s0 = int(rng.random() * max(1, n - SR // 4)); tt = np.arange(int(0.15 * SR)) / SR
+            x[s0:s0 + len(tt)] += np.sin(2 * np.pi * (1200 + 900 * np.exp(-tt * 30)) * tt) * np.exp(-tt * 30) * 0.05
+        return x
+    return np.zeros(n)
+
+
+def ambience(dur, secs=None):
+    n = int(dur * SR); out = np.zeros(n)
+    secs = (secs or [[0, 'none']]) + [[dur, None]]
+    for (a, kind), (b, _) in zip(secs, secs[1:]):
+        if kind is None or b <= a:
+            continue
+        i0, i1 = int(a * SR), min(n, int(b * SR)); seg = amb_seg(kind, (i1 - i0) / SR)[:i1 - i0]
+        f = min(len(seg), int(0.08 * SR)); seg[:f] *= np.linspace(0, 1, f); seg[-f:] *= np.linspace(1, 0, f); out[i0:i0 + len(seg)] += seg
+    return np.stack([out, np.roll(out, 400) * 0.95], 1)
+
+
+def load_audio(path):
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', path, '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-'], capture_output=True, check=True).stdout
+    return np.frombuffer(raw, np.float32).astype(np.float64)
+
+
+def rms_db(x):
+    return 20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9)
+
+
+def main(ep_path, out_wav, takes_dir=None):
+    ep = json.load(open(ep_path)); dur = ep['duration']; A = ep.get('audio', {})
+    n = int(dur * SR)
+    G = A.get('music', {}).get('style') == 'groove'
+    if G:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from groove11 import groove
+        mus = groove(A['music'], dur); MG, MD = A['music'].get('gain', 0.35), A['music'].get('duck', 0.62)
+    else:
+        mus = music(A['music'], dur) if 'music' in A else np.zeros((n, 2)); MG, MD = 0.15, 0.85
+    amb = ambience(dur, A.get('amb'))
+    fx = np.zeros((n + 4 * SR, 2))
+    for i, it in enumerate(A.get('sfx', [])):
+        t0, name = it[0], it[1]; s = sfx(name) * (it[2] if len(it) > 2 else 1.0); i0 = int(t0 * SR); pan = 0.5 + 0.25 * np.sin(i * 2.4)
+        fx[i0:i0 + len(s), 0] += s * (1 - pan) * 0.7; fx[i0:i0 + len(s), 1] += s * pan * 0.7
+    fx = fx[:n]
+    voice = np.zeros(n); blocks = []
+    base = takes_dir or os.path.dirname(ep_path)
+    for f, t0 in A.get('voice', []):
+        v = load_audio(os.path.join(base, f)); g = 10 ** (0.5 * (-23 - rms_db(v[np.abs(v) > 1e-3] if np.any(np.abs(v) > 1e-3) else v)) / 20)
+        v = v * g; v = v + 0.45 * bp(v, 2000, 5000); i0 = int(t0 * SR); v = v[:max(0, n - i0)]
+        voice[i0:i0 + len(v)] += v; blocks.append((t0, t0 + len(v) / SR))
+    # ducking: 40 ms RMS envelope of the voice, smoothed at 4 Hz
+    if blocks:
+        w = int(0.04 * SR); e = np.sqrt(np.convolve(voice ** 2, np.ones(w) / w, 'same')); e = lp(e, 4, 1); e = np.clip(e / (e.max() + 1e-9) * 6, 0, 1)
+    else:
+        e = np.zeros(n)
+    mix = mus * (1 - MD * e)[:, None] * MG + amb * (1 - 0.6 * e)[:, None] + fx * (1 - 0.55 * e)[:, None] + voice[:, None] * 1.0
+    # first 10 ms fade-in, hard 4 ms cut at the very end
+    k = int(0.01 * SR); mix[:k] *= np.linspace(0, 1, k)[:, None]; k = int(0.004 * SR); mix[-k:] *= np.linspace(1, 0, k)[:, None]
+    mix /= max(1e-9, np.abs(mix).max() / 0.89)
+    for (a, b) in blocks:
+        i0, i1 = int(a * SR), int(b * SR)
+        print(f'voice {a:6.2f}-{b:6.2f}s  voice {rms_db(voice[i0:i1]):6.1f} dB  bg {rms_db((mus[i0:i1] * MG * (1 - MD * e[i0:i1, None]) + amb[i0:i1] * (1 - 0.6 * e[i0:i1, None]) + fx[i0:i1] * (1 - 0.55 * e[i0:i1, None])).mean(1)):6.1f} dB')
+    pcm = (np.clip(mix, -1, 1) * 32767).astype('<i2')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 's16le', '-ar', str(SR), '-ac', '2', '-i', '-', out_wav], input=pcm.tobytes(), check=True)
+    print('mix', out_wav, f'{dur:.2f}s')
+
+
+if __name__ == '__main__':
+    main(*sys.argv[1:])

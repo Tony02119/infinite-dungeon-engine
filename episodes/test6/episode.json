@@ -1,0 +1,22 @@
+{"duration": 12, "fps": 30, "night": 0, "data": {"close": "../data/c6.json", "day5": "../data/day5.json", "day6": "../data/day6.json"},
+ "set": {"wallStone": 1, "founderStone": 1, "forgeStone": 1, "kitchenStone": 1, "campStone": 1},
+ "shots": [
+  {"t0":0,"t1":1,"cam":[[0,-20,800,1.5]],"drift":0,"set":{"cathedral":0.3}},
+  {"t0":1,"t1":2,"cam":[[0,-20,800,1.5]],"drift":0,"set":{"cathedral":0.55}},
+  {"t0":2,"t1":3,"cam":[[0,-20,800,1.5]],"drift":0,"set":{"cathedral":0.72}},
+  {"t0":3,"t1":4,"cam":[[0,-20,820,1.5]],"drift":0,"night":0.7,"set":{"cathedral":1, "bells":[3.3]}},
+  {"t0":4,"t1":5,"cam":[[0,-2090,180,1.6]],"drift":0,"night":0.65,"set":{"crushN":50},
+   "crowds":[{"kind":"troll","shape":"block","n":4,"x":-2140,"y":150,"w":90,"h":60,"smash":true,"moving":true},{"kind":"goblin","shape":"block","n":40,"x":-2200,"y":260,"w":120,"h":60,"torch":true,"moving":true}]},
+  {"t0":5,"t1":6,"cam":[[0,-1330,0,1.25]],"drift":0,"night":0.65,
+   "crowds":[{"kind":"knight","shape":"arc","n":120,"cx":-1248,"cy":0,"r":40,"a0":2.5,"a1":3.78,"rows":4,"gap":8},{"kind":"troll","shape":"block","n":3,"x":-1460,"y":10,"w":40,"h":120,"moving":true,"smash":true},{"kind":"goblin","shape":"block","n":60,"x":-1380,"y":0,"w":60,"h":160,"torch":true,"moving":true}],
+   "fx":[{"type":"arrows","t0":0,"dur":1.0,"count":30,"every":0.03,"fly":0.6,"from":[[-1228,-235,92],[-1228,235,92]],"to":[-1400,0],"spread":70},{"type":"lightning","t0":0.3,"dur":1,"count":3,"every":0.2,"x0":-1460,"y0":10,"spread":40}]},
+  {"t0":6,"t1":7,"cam":[[0,-2050,-10,1.5]],"drift":0,
+   "crowds":[{"kind":"cart","shape":"column","n":8,"width":1,"spacing":26,"path":[[-3100,150],[-2800,0],[-2400,-4],[-1763,-8],[-1262,0]],"p":0.42,"moving":true},{"kind":"villager","shape":"column","n":60,"width":3,"spacing":8,"path":[[-3100,150],[-2800,0],[-2400,-4],[-1763,-8],[-1262,0]],"p":0.3,"moving":true}]},
+  {"t0":7,"t1":8,"cam":[[0,-20,880,1.6]],"drift":0,"night":0.7,"set":{"cathedral":1},
+   "crowds":[{"kind":"wounded","shape":"block","n":24,"x":-20,"y":890,"w":80,"h":30,"glow":0.9,"moving":true},{"kind":"wounded","shape":"block","n":10,"x":-20,"y":930,"w":80,"h":16,"glow":0,"moving":true}],
+   "fx":[{"type":"heal","t0":0,"dur":1,"x0":-20,"y0":890,"r":90},{"type":"wave","t0":0,"dur":1,"x0":-20,"y0":760,"r":700}]},
+  {"t0":8,"t1":9,"cam":[[0,-1286,64,3]],"drift":0,"night":0.6},
+  {"t0":9,"t1":10,"cam":[[0,-20,780,2.4]],"drift":0,"night":0.7,"set":{"cathedral":1,"roofSpy":true}},
+  {"t0":10,"t1":11,"cam":[[0,-20,760,0.9]],"drift":0,"set":{"cathedral":1}},
+  {"t0":11,"t1":12,"cam":[[0,-2000,0,0.5]],"drift":0,"set":{"built6":700}}
+ ]}

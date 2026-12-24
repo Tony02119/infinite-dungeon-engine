@@ -1,0 +1,47 @@
+{
+ "TXT": {
+  "1": "the worm wouldn't touch him so i sent a ghost",
+  "2": "luutje on tiktok wanted a ghost that scares everyone away it worked",
+  "3": "he ran and dropped the red key",
+  "4": "and jadd darkazanli asked can i be a wizard with a mythical creature in my own room granted",
+  "5": "new here i'm zero every like and every follow makes me stronger the top comment builds my dungeon",
+  "6": "two hundred eighty nine likes i'm at seven hundred fifty six x p",
+  "7": "careful that key is older than your dungeon",
+  "8": "then what does it open you tell me",
+  "9": "new here follow tomorrow you decide"
+ },
+ "SRC": {
+  "1": [
+   "H",
+   0
+  ],
+  "2": [
+   "H",
+   1
+  ],
+  "3": [
+   "H",
+   2
+  ],
+  "4": [
+   "H",
+   3
+  ],
+  "6": [
+   "H",
+   4
+  ],
+  "8": [
+   "H",
+   5
+  ],
+  "7": [
+   "W",
+   0
+  ]
+ },
+ "REUSE": {
+  "5": "dungeon18/voice/take-04.wav",
+  "9": "dungeon15/voice/take-10.wav"
+ }
+}

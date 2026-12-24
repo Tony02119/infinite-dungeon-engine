@@ -1,0 +1,56 @@
+{
+ "TXT": {
+  "1": "a stranger asked to join my dungeon so i let him in right over a pool of acid",
+  "2": "new here i'm zero you build my dungeon one follower one x p one top comment one build",
+  "3": "three days nothing then today seventeen of you showed up",
+  "4": "max piet one finally got first place forty six likes",
+  "5": "his plan a portal at my door step through and you land on a trap door over a pool of acid",
+  "6": "every trap needs a test",
+  "7": "you want to join me come in",
+  "8": "nice trap that empty armor at your door it's mine",
+  "9": "my hand is on the lever what do i do with him",
+  "10": "new here follow tomorrow you decide"
+ },
+ "SRC": {
+  "1": [
+   "H",
+   0
+  ],
+  "2": [
+   "H",
+   1
+  ],
+  "3": [
+   "H",
+   2
+  ],
+  "4": [
+   "H",
+   3
+  ],
+  "5": [
+   "H",
+   4
+  ],
+  "6": [
+   "H",
+   5
+  ],
+  "7": [
+   "H",
+   6
+  ],
+  "9": [
+   "H",
+   7
+  ],
+  "8": [
+   "S",
+   0
+  ],
+  "10": [
+   "H",
+   8
+  ]
+ }
+}

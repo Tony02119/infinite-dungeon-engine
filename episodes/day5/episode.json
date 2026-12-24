@@ -1,0 +1,3569 @@
+{
+ "name": "Infinite Wood \u00b7 Day 5 \u00b7 Two bars, a wall of stone, and a shadow",
+ "duration": 97.3,
+ "fps": 30,
+ "night": 0,
+ "vignette": 0.5,
+ "data": {
+  "close": "../data/c5.json",
+  "day5": "../data/day5.json"
+ },
+ "set": {
+  "bar_west": 1,
+  "bar_east": 1,
+  "built5": 1600,
+  "wallStone": 1,
+  "founderStone": 1,
+  "forgeStone": 1,
+  "kitchenStone": 1,
+  "campStone": 1,
+  "clouds": 0.6
+ },
+ "title": {
+  "t0": 0.0,
+  "out": 1.34,
+  "text": "DAY 5",
+  "y": 300
+ },
+ "hud": {
+  "from": 1.38,
+  "to": 84.96,
+  "day": 5,
+  "clock": [
+   [
+    1.44,
+    "5:42 AM"
+   ],
+   [
+    14.76,
+    "9:10 AM"
+   ],
+   [
+    32.33,
+    "1:05 PM"
+   ],
+   [
+    43.74,
+    "6:40 PM"
+   ],
+   [
+    49.39,
+    "7:55 PM"
+   ],
+   [
+    62.16,
+    "9:30 PM"
+   ],
+   [
+    70.29,
+    "11:10 PM"
+   ],
+   [
+    85.02,
+    "11:52 PM"
+   ]
+  ],
+  "villagers": [
+   [
+    0,
+    14591
+   ],
+   [
+    9.11,
+    14591
+   ],
+   [
+    10.709999999999999,
+    16191
+   ]
+  ],
+  "houses": [
+   [
+    0,
+    14805
+   ],
+   [
+    9.11,
+    14805
+   ],
+   [
+    10.709999999999999,
+    16405
+   ]
+  ],
+  "dragon": [
+   [
+    0,
+    96
+   ],
+   [
+    83.49,
+    96
+   ],
+   [
+    83.58999999999999,
+    95
+   ]
+  ],
+  "dragonPulse": [
+   83.59
+  ],
+  "rules": [
+   [
+    0,
+    5
+   ]
+  ],
+  "deltas": [
+   {
+    "t0": 9.21,
+    "text": "+1,600",
+    "color": "#ffd43b"
+   },
+   {
+    "t0": 82.08,
+    "text": "+1 ?",
+    "color": "#ef5a4a"
+   }
+  ]
+ },
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 1.38,
+   "cam": [
+    [
+     0,
+     0,
+     -40,
+     0.42
+    ],
+    [
+     1.38,
+     0,
+     -40,
+     0.5
+    ]
+   ],
+   "set": {
+    "bar_west": 0,
+    "bar_east": 0,
+    "built5": 0,
+    "wallStone": 0,
+    "founderStone": 0,
+    "forgeStone": 0,
+    "kitchenStone": 0,
+    "campStone": 0,
+    "clouds": 0.6,
+    "nightTint": [
+     0.95,
+     0.7,
+     0.62
+    ]
+   },
+   "night": 0.3
+  },
+  {
+   "t0": 1.38,
+   "t1": 3.73,
+   "cam": [
+    [
+     0,
+     0,
+     -60,
+     0.165
+    ],
+    [
+     2.35,
+     0,
+     -60,
+     0.2
+    ]
+   ],
+   "set": {
+    "bar_west": 0,
+    "bar_east": 0,
+    "built5": 0,
+    "wallStone": 0,
+    "founderStone": 0,
+    "forgeStone": 0,
+    "kitchenStone": 0,
+    "campStone": 0,
+    "clouds": 0.9,
+    "nightTint": [
+     0.95,
+     0.7,
+     0.62
+    ]
+   },
+   "wide": true,
+   "night": 0.3,
+   "fx": [
+    {
+     "type": "birds",
+     "t0": 0.0,
+     "dur": 3.0,
+     "x0": -900,
+     "y0": 600,
+     "x1": 200,
+     "y1": -400,
+     "h": 260,
+     "n": 9,
+     "s": 4
+    }
+   ]
+  },
+  {
+   "t0": 3.73,
+   "t1": 5.81,
+   "cam": [
+    [
+     0,
+     36,
+     -40,
+     2.3
+    ],
+    [
+     2.08,
+     36,
+     -40,
+     2.6
+    ]
+   ],
+   "set": {
+    "bar_west": 0,
+    "bar_east": 0,
+    "built5": 0,
+    "wallStone": 0,
+    "founderStone": 0,
+    "forgeStone": 0,
+    "kitchenStone": 0,
+    "campStone": 0,
+    "clouds": 0.6,
+    "nightTint": [
+     0.95,
+     0.7,
+     0.62
+    ]
+   },
+   "night": 0.55
+  },
+  {
+   "t0": 5.81,
+   "t1": 7.94,
+   "cam": [
+    [
+     0,
+     -470,
+     909,
+     3.5
+    ],
+    [
+     0.89,
+     -470.0,
+     909.0,
+     3.6671361502347417,
+     "linear"
+    ],
+    [
+     1.03,
+     -470.0,
+     909.0,
+     4.107192488262911,
+     "out"
+    ],
+    [
+     2.13,
+     -470,
+     909,
+     4.368
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "cut_west": 1,
+    "windows": 1,
+    "cheers": [
+     6.7
+    ]
+   },
+   "night": 0.72,
+   "drift": 1
+  },
+  {
+   "t0": 7.94,
+   "t1": 11.96,
+   "cam": [
+    [
+     0,
+     1990,
+     120,
+     0.95
+    ],
+    [
+     4.02,
+     1990,
+     120,
+     1.12
+    ]
+   ],
+   "set": {
+    "bar_west": 0,
+    "bar_east": 0,
+    "built5": [
+     [
+      1.17,
+      0
+     ],
+     [
+      5.9,
+      1600,
+      "linear"
+     ]
+    ],
+    "wallStone": 0,
+    "founderStone": 0,
+    "forgeStone": 0,
+    "kitchenStone": 0,
+    "campStone": 0,
+    "clouds": 0.6
+   },
+   "night": 0.06
+  },
+  {
+   "t0": 11.96,
+   "t1": 14.7,
+   "cam": [
+    [
+     0,
+     2068,
+     60,
+     2.4
+    ],
+    [
+     2.74,
+     2068,
+     60,
+     1.5
+    ]
+   ],
+   "set": {
+    "bar_west": 0,
+    "bar_east": 0,
+    "built5": [
+     [
+      0.06,
+      1336
+     ],
+     [
+      2.48,
+      1380,
+      "linear"
+     ]
+    ],
+    "wallStone": 0,
+    "founderStone": 0,
+    "forgeStone": 0,
+    "kitchenStone": 0,
+    "campStone": 0,
+    "clouds": 0.6
+   },
+   "night": 0.06
+  },
+  {
+   "t0": 14.7,
+   "t1": 18.36,
+   "cam": [
+    [
+     0,
+     0,
+     850,
+     0.52
+    ],
+    [
+     3.66,
+     0,
+     880,
+     0.6
+    ]
+   ],
+   "set": {
+    "bar_west": 0,
+    "bar_east": 0,
+    "built5": 1600,
+    "wallStone": 0,
+    "founderStone": 0,
+    "forgeStone": 0,
+    "kitchenStone": 0,
+    "campStone": 0,
+    "clouds": 0.6
+   },
+   "night": 0.05
+  },
+  {
+   "t0": 18.36,
+   "t1": 22.0,
+   "cam": [
+    [
+     0,
+     -120,
+     900,
+     0.85
+    ],
+    [
+     3.64,
+     -60,
+     900,
+     0.95
+    ]
+   ],
+   "set": {
+    "bar_west": 0,
+    "bar_east": 0,
+    "built5": 1600,
+    "wallStone": 0,
+    "founderStone": 0,
+    "forgeStone": 0,
+    "kitchenStone": 0,
+    "campStone": 0,
+    "clouds": 0.6
+   },
+   "night": 0.05
+  },
+  {
+   "t0": 22.0,
+   "t1": 22.83,
+   "cam": [
+    [
+     0,
+     -470,
+     925,
+     1.7
+    ],
+    [
+     0.83,
+     -470,
+     925,
+     1.85
+    ]
+   ],
+   "set": {
+    "bar_west": 0,
+    "bar_east": 0,
+    "built5": 1600,
+    "wallStone": 0,
+    "founderStone": 0,
+    "forgeStone": 0,
+    "kitchenStone": 0,
+    "campStone": 0,
+    "clouds": 0.6
+   },
+   "night": 0.05,
+   "labels": [
+    {
+     "x": -470,
+     "y": 905,
+     "h": 30,
+     "text": "COLIN",
+     "size": 16,
+     "t0": 0.15,
+     "sub": "@WALCZAKCOLIN"
+    }
+   ]
+  },
+  {
+   "t0": 22.83,
+   "t1": 23.8,
+   "cam": [
+    [
+     0,
+     480,
+     905,
+     1.7
+    ],
+    [
+     0.97,
+     480,
+     905,
+     1.85
+    ]
+   ],
+   "set": {
+    "bar_west": 0,
+    "bar_east": 0,
+    "built5": 1600,
+    "wallStone": 0,
+    "founderStone": 0,
+    "forgeStone": 0,
+    "kitchenStone": 0,
+    "campStone": 0,
+    "clouds": 0.6
+   },
+   "night": 0.05,
+   "labels": [
+    {
+     "x": 480,
+     "y": 885,
+     "h": 30,
+     "text": "TOBIAS",
+     "size": 16,
+     "t0": 0.15,
+     "sub": "@TOBIAS_RS123"
+    }
+   ]
+  },
+  {
+   "t0": 23.8,
+   "t1": 25.77,
+   "cam": [
+    [
+     0,
+     0,
+     880,
+     0.5
+    ],
+    [
+     0.06,
+     0.0,
+     880.0,
+     0.5024365482233503,
+     "linear"
+    ],
+    [
+     0.2,
+     0.0,
+     880.0,
+     0.5627289340101523,
+     "out"
+    ],
+    [
+     1.97,
+     0,
+     880,
+     0.6496000000000001
+    ]
+   ],
+   "set": {
+    "bar_west": 0,
+    "bar_east": 0,
+    "built5": 1600,
+    "wallStone": 0,
+    "founderStone": 0,
+    "forgeStone": 0,
+    "kitchenStone": 0,
+    "campStone": 0,
+    "clouds": 0.6
+   },
+   "night": 0.05,
+   "labels": [
+    {
+     "x": -470,
+     "y": 905,
+     "h": 30,
+     "text": "HIRED",
+     "size": 13,
+     "t0": 0.15,
+     "sub": "@WALCZAKCOLIN"
+    },
+    {
+     "x": 480,
+     "y": 885,
+     "h": 30,
+     "text": "HIRED",
+     "size": 13,
+     "t0": 0.15,
+     "sub": "@TOBIAS_RS123"
+    }
+   ]
+  },
+  {
+   "t0": 25.77,
+   "t1": 28.16,
+   "cam": [
+    [
+     0,
+     -150,
+     700,
+     1.0
+    ],
+    [
+     2.39,
+     -380,
+     860,
+     1.1
+    ]
+   ],
+   "set": {
+    "bar_west": 0,
+    "bar_east": 0,
+    "built5": 1600,
+    "wallStone": 0,
+    "founderStone": 0,
+    "forgeStone": 0,
+    "kitchenStone": 0,
+    "campStone": 0,
+    "clouds": 0.6,
+    "nightTint": [
+     1.0,
+     0.88,
+     0.74
+    ]
+   },
+   "night": 0.12
+  },
+  {
+   "t0": 28.16,
+   "t1": 29.71,
+   "cam": [
+    [
+     0,
+     -470,
+     935,
+     2.1
+    ],
+    [
+     1.4,
+     -470.0,
+     935.0,
+     2.3258064516129036,
+     "linear"
+    ],
+    [
+     1.54,
+     -470.0,
+     935.0,
+     2.6049032258064524,
+     "out"
+    ],
+    [
+     1.55,
+     -470,
+     935,
+     2.6320000000000006
+    ]
+   ],
+   "set": {
+    "bar_west": [
+     [
+      0,
+      0.02
+     ],
+     [
+      1.59,
+      1,
+      "linear"
+     ]
+    ],
+    "bar_east": 0,
+    "built5": 1600,
+    "wallStone": 0,
+    "founderStone": 0,
+    "forgeStone": 0,
+    "kitchenStone": 0,
+    "campStone": 0,
+    "clouds": 0.6,
+    "nightTint": [
+     1.0,
+     0.88,
+     0.74
+    ]
+   },
+   "night": 0.1,
+   "shakes": [
+    [
+     1.5899999999999999,
+     6
+    ]
+   ],
+   "crowds": [
+    {
+     "kind": "villager",
+     "shape": "points",
+     "n": 7,
+     "pts": [
+      [
+       -522,
+       956
+      ],
+      [
+       -504,
+       962
+      ],
+      [
+       -486,
+       956
+      ],
+      [
+       -466,
+       962
+      ],
+      [
+       -448,
+       956
+      ],
+      [
+       -430,
+       962
+      ],
+      [
+       -414,
+       956
+      ]
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "dust",
+     "t0": 0.0,
+     "dur": 1.4,
+     "x0": -470,
+     "y0": 935,
+     "r": 80,
+     "seed": 3
+    }
+   ],
+   "labels": [
+    {
+     "x": -470,
+     "y": 868,
+     "h": 74,
+     "text": "THE BAR",
+     "size": 14,
+     "t0": 1.63,
+     "sub": "@WALCZAKCOLIN"
+    }
+   ]
+  },
+  {
+   "t0": 29.71,
+   "t1": 30.32,
+   "cam": [
+    [
+     0,
+     480,
+     915,
+     2.2
+    ],
+    [
+     0.61,
+     480,
+     915,
+     2.25
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 0,
+    "built5": 1600,
+    "wallStone": 0,
+    "founderStone": 0,
+    "forgeStone": 0,
+    "kitchenStone": 0,
+    "campStone": 0,
+    "clouds": 0.6,
+    "nightTint": [
+     1.0,
+     0.88,
+     0.74
+    ]
+   },
+   "night": 0.1
+  },
+  {
+   "t0": 30.32,
+   "t1": 32.27,
+   "cam": [
+    [
+     0,
+     480,
+     915,
+     2.3
+    ],
+    [
+     1.95,
+     0,
+     890,
+     0.55
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": [
+     [
+      0,
+      0.02
+     ],
+     [
+      0.61,
+      1,
+      "linear"
+     ]
+    ],
+    "built5": 1600,
+    "wallStone": 0,
+    "founderStone": 0,
+    "forgeStone": 0,
+    "kitchenStone": 0,
+    "campStone": 0,
+    "clouds": 0.6,
+    "nightTint": [
+     1.0,
+     0.88,
+     0.74
+    ]
+   },
+   "night": 0.1,
+   "shakes": [
+    [
+     0.6099999999999994,
+     7
+    ]
+   ],
+   "crowds": [
+    {
+     "kind": "villager",
+     "shape": "points",
+     "n": 7,
+     "pts": [
+      [
+       428,
+       936
+      ],
+      [
+       446,
+       942
+      ],
+      [
+       464,
+       936
+      ],
+      [
+       484,
+       942
+      ],
+      [
+       502,
+       936
+      ],
+      [
+       520,
+       942
+      ],
+      [
+       536,
+       936
+      ]
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "dust",
+     "t0": 0.0,
+     "dur": 1.0,
+     "x0": 480,
+     "y0": 915,
+     "r": 80,
+     "seed": 4
+    },
+    {
+     "type": "sparkle",
+     "t0": 0.61,
+     "dur": 0.6,
+     "x0": 480,
+     "y0": 885,
+     "r": 70,
+     "h": 50,
+     "n": 22
+    }
+   ],
+   "labels": [
+    {
+     "x": 480,
+     "y": 848,
+     "h": 74,
+     "text": "THE BAR",
+     "size": 14,
+     "t0": 0.65,
+     "sub": "@TOBIAS_RS123"
+    },
+    {
+     "x": -470,
+     "y": 868,
+     "h": 74,
+     "text": "THE BAR",
+     "size": 14,
+     "t0": 0.95,
+     "sub": "@WALCZAKCOLIN"
+    }
+   ]
+  },
+  {
+   "t0": 32.27,
+   "t1": 36.57,
+   "cam": [
+    [
+     0,
+     0,
+     12,
+     1.9
+    ],
+    [
+     3.33,
+     0.0,
+     12.0,
+     2.2097674418604654,
+     "linear"
+    ],
+    [
+     3.47,
+     0.0,
+     12.0,
+     2.4749395348837213,
+     "out"
+    ],
+    [
+     4.3,
+     0,
+     12,
+     2.576
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 0,
+    "founderStone": [
+     [
+      2.12,
+      0
+     ],
+     [
+      3.33,
+      1,
+      "linear"
+     ]
+    ],
+    "forgeStone": 0,
+    "kitchenStone": 0,
+    "campStone": 0,
+    "clouds": 0.6,
+    "nightTint": [
+     1.0,
+     0.88,
+     0.74
+    ]
+   },
+   "night": 0.1,
+   "shakes": [
+    [
+     3.3300000000000054,
+     5
+    ]
+   ],
+   "labels": [
+    {
+     "x": 0,
+     "y": -10,
+     "h": 62,
+     "text": "THE FOUNDER'S HOUSE",
+     "size": 14,
+     "t0": 2.06
+    }
+   ]
+  },
+  {
+   "t0": 36.57,
+   "t1": 38.79,
+   "cam": [
+    [
+     0,
+     150,
+     195,
+     2.4
+    ],
+    [
+     1.21,
+     150.0,
+     195.0,
+     2.509009009009009,
+     "linear"
+    ],
+    [
+     1.35,
+     150.0,
+     195.0,
+     2.8100900900900903,
+     "out"
+    ],
+    [
+     2.22,
+     150,
+     195,
+     2.9120000000000004
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 0,
+    "founderStone": 1,
+    "forgeStone": [
+     [
+      0.06,
+      0
+     ],
+     [
+      1.21,
+      1,
+      "linear"
+     ]
+    ],
+    "kitchenStone": 0,
+    "campStone": 0,
+    "clouds": 0.6,
+    "nightTint": [
+     1.0,
+     0.88,
+     0.74
+    ]
+   },
+   "night": 0.12,
+   "shakes": [
+    [
+     1.2100000000000009,
+     5
+    ]
+   ],
+   "labels": [
+    {
+     "x": 150,
+     "y": 160,
+     "h": 78,
+     "text": "THE FORGE",
+     "size": 14,
+     "t0": 0.05,
+     "sub": "@TEDDY_LTR"
+    }
+   ]
+  },
+  {
+   "t0": 38.79,
+   "t1": 39.96,
+   "cam": [
+    [
+     0,
+     -125,
+     222,
+     2.4
+    ],
+    [
+     0.88,
+     -125.0,
+     222.0,
+     2.5880341880341886,
+     "linear"
+    ],
+    [
+     1.02,
+     -125.0,
+     222.0,
+     2.8985982905982914,
+     "out"
+    ],
+    [
+     1.17,
+     -125,
+     222,
+     2.968
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 0,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": [
+     [
+      0,
+      0
+     ],
+     [
+      0.88,
+      1,
+      "linear"
+     ]
+    ],
+    "campStone": 0,
+    "clouds": 0.6,
+    "nightTint": [
+     1.0,
+     0.88,
+     0.74
+    ]
+   },
+   "night": 0.14,
+   "shakes": [
+    [
+     0.8800000000000026,
+     4
+    ]
+   ],
+   "labels": [
+    {
+     "x": -125,
+     "y": 182,
+     "h": 62,
+     "text": "THE KITCHEN",
+     "size": 14,
+     "t0": 0.05,
+     "sub": "@FEKETE._.BENCE"
+    }
+   ]
+  },
+  {
+   "t0": 39.96,
+   "t1": 41.19,
+   "cam": [
+    [
+     0,
+     -300,
+     92,
+     1.65
+    ],
+    [
+     0.92,
+     -300.0,
+     92.0,
+     1.8369918699186996,
+     "linear"
+    ],
+    [
+     1.06,
+     -300.0,
+     92.0,
+     2.057430894308944,
+     "out"
+    ],
+    [
+     1.23,
+     -300,
+     92,
+     2.128
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 0,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": [
+     [
+      0,
+      0
+     ],
+     [
+      0.92,
+      1,
+      "linear"
+     ]
+    ],
+    "clouds": 0.6,
+    "nightTint": [
+     1.0,
+     0.88,
+     0.74
+    ]
+   },
+   "night": 0.16,
+   "shakes": [
+    [
+     0.9200000000000017,
+     4
+    ]
+   ],
+   "labels": [
+    {
+     "x": -300,
+     "y": 22,
+     "h": 50,
+     "text": "THE TRAINING CAMP",
+     "size": 14,
+     "t0": 0.05,
+     "sub": "@PINTO__913"
+    }
+   ]
+  },
+  {
+   "t0": 41.19,
+   "t1": 42.02,
+   "cam": [
+    [
+     0,
+     0,
+     10,
+     2.6
+    ],
+    [
+     0.14,
+     0.0,
+     10.0,
+     2.9120000000000004,
+     "out"
+    ],
+    [
+     0.83,
+     0,
+     10,
+     2.6790400000000005
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 0,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "nightTint": [
+     1.0,
+     0.88,
+     0.74
+    ]
+   },
+   "night": 0.16,
+   "shakes": [
+    [
+     0,
+     6
+    ]
+   ]
+  },
+  {
+   "t0": 42.02,
+   "t1": 42.85,
+   "cam": [
+    [
+     0,
+     150,
+     190,
+     3.0
+    ],
+    [
+     0.14,
+     150.0,
+     190.0,
+     3.3600000000000003,
+     "out"
+    ],
+    [
+     0.83,
+     150,
+     190,
+     3.0912000000000006
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 0,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "nightTint": [
+     1.0,
+     0.88,
+     0.74
+    ]
+   },
+   "night": 0.18,
+   "shakes": [
+    [
+     0,
+     6
+    ]
+   ]
+  },
+  {
+   "t0": 42.85,
+   "t1": 43.68,
+   "cam": [
+    [
+     0,
+     -125,
+     215,
+     3.0
+    ],
+    [
+     0.14,
+     -125.0,
+     215.0,
+     3.3600000000000003,
+     "out"
+    ],
+    [
+     0.83,
+     -125,
+     215,
+     3.0912000000000006
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 0,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "nightTint": [
+     1.0,
+     0.88,
+     0.74
+    ]
+   },
+   "night": 0.2,
+   "shakes": [
+    [
+     0,
+     6
+    ]
+   ]
+  },
+  {
+   "t0": 43.68,
+   "t1": 45.09,
+   "cam": [
+    [
+     0,
+     470,
+     955,
+     1.85
+    ],
+    [
+     1.41,
+     476,
+     947,
+     2.05
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 0,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "nightTint": [
+     1.0,
+     0.72,
+     0.5
+    ],
+    "windows": 1
+   },
+   "night": 0.32,
+   "crowds": [
+    {
+     "kind": "villager",
+     "shape": "column",
+     "n": 30,
+     "width": 2,
+     "spacing": 8,
+     "path": [
+      [
+       300,
+       1040
+      ],
+      [
+       400,
+       1000
+      ],
+      [
+       480,
+       990
+      ],
+      [
+       480,
+       927
+      ]
+     ],
+     "moving": true,
+     "keys": [
+      [
+       0,
+       {
+        "p": 0.45
+       }
+      ],
+      [
+       2.0,
+       {
+        "p": 0.85
+       },
+       "linear"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 45.09,
+   "t1": 46.4,
+   "cam": [
+    [
+     0,
+     0,
+     -1175,
+     1.2
+    ],
+    [
+     1.31,
+     0,
+     -1175,
+     1.35
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 0,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "nightTint": [
+     1.0,
+     0.72,
+     0.5
+    ]
+   },
+   "night": 0.36,
+   "labels": [
+    {
+     "x": 0,
+     "y": -1248,
+     "h": 120,
+     "text": "JIMMY'S WALL",
+     "size": 15,
+     "t0": 0.05,
+     "sub": "@JIMMY_LTR"
+    }
+   ]
+  },
+  {
+   "t0": 46.4,
+   "t1": 48.23,
+   "cam": [
+    [
+     0,
+     -700,
+     -820,
+     0.6
+    ],
+    [
+     1.83,
+     -640,
+     -860,
+     0.66
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 0,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "nightTint": [
+     1.0,
+     0.72,
+     0.5
+    ]
+   },
+   "night": 0.38
+  },
+  {
+   "t0": 48.23,
+   "t1": 49.33,
+   "cam": [
+    [
+     0,
+     -880,
+     -880,
+     2.4
+    ],
+    [
+     1.1,
+     -880,
+     -880,
+     2.9
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 0,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "nightTint": [
+     1.0,
+     0.72,
+     0.5
+    ]
+   },
+   "night": 0.4
+  },
+  {
+   "t0": 49.33,
+   "t1": 50.98,
+   "cam": [
+    [
+     0,
+     0,
+     -1192,
+     1.3
+    ],
+    [
+     0.06,
+     0.0,
+     -1192.0,
+     1.310909090909091,
+     "linear"
+    ],
+    [
+     0.2,
+     0.0,
+     -1192.0,
+     1.468218181818182,
+     "out"
+    ],
+    [
+     1.65,
+     0,
+     -1192,
+     1.7920000000000003
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": [
+     [
+      0.1,
+      0.0
+     ],
+     [
+      1.65,
+      0.14,
+      "linear"
+     ]
+    ],
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "nightTint": [
+     1.0,
+     0.72,
+     0.5
+    ]
+   },
+   "night": 0.38,
+   "spectacle": true,
+   "shake": 9
+  },
+  {
+   "t0": 50.98,
+   "t1": 52.49,
+   "cam": [
+    [
+     0,
+     -840.0116152116544,
+     -840.0116152116545,
+     1.3
+    ],
+    [
+     0.06,
+     -840.0116152116544,
+     -840.0116152116545,
+     1.3079470198675498,
+     "linear"
+    ],
+    [
+     0.2,
+     -840.0116152116544,
+     -840.0116152116545,
+     1.4649006622516558,
+     "out"
+    ],
+    [
+     1.51,
+     -840.0116152116544,
+     -840.0116152116545,
+     1.6800000000000002
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": [
+     [
+      0,
+      0.2
+     ],
+     [
+      1.51,
+      0.34,
+      "linear"
+     ]
+    ],
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "nightTint": [
+     1.0,
+     0.72,
+     0.5
+    ]
+   },
+   "night": 0.4,
+   "shakes": [
+    [
+     0.06,
+     6
+    ]
+   ]
+  },
+  {
+   "t0": 52.49,
+   "t1": 54.02,
+   "cam": [
+    [
+     0,
+     -1166.7957223789003,
+     -312.6419715435148,
+     2.0
+    ],
+    [
+     0.06,
+     -1166.7957223789003,
+     -312.6419715435148,
+     2.011764705882353,
+     "linear"
+    ],
+    [
+     0.2,
+     -1166.7957223789003,
+     -312.6419715435148,
+     2.2531764705882353,
+     "out"
+    ],
+    [
+     1.53,
+     -1166.7957223789003,
+     -312.6419715435148,
+     2.576
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": [
+     [
+      0,
+      0.5
+     ],
+     [
+      1.53,
+      0.64,
+      "linear"
+     ]
+    ],
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "nightTint": [
+     1.0,
+     0.72,
+     0.5
+    ]
+   },
+   "night": 0.42,
+   "shakes": [
+    [
+     0.06,
+     6
+    ]
+   ]
+  },
+  {
+   "t0": 54.02,
+   "t1": 55.55,
+   "cam": [
+    [
+     0,
+     0,
+     -40,
+     0.21
+    ],
+    [
+     1.53,
+     0,
+     -40,
+     0.25
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": [
+     [
+      0,
+      0.64
+     ],
+     [
+      1.51,
+      0.88,
+      "linear"
+     ]
+    ],
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "nightTint": [
+     1.0,
+     0.72,
+     0.5
+    ]
+   },
+   "night": 0.44,
+   "shakes": [
+    [
+     0,
+     3
+    ]
+   ]
+  },
+  {
+   "t0": 55.55,
+   "t1": 56.97,
+   "cam": [
+    [
+     0,
+     0,
+     1185,
+     1.3
+    ],
+    [
+     0.73,
+     0.0,
+     1185.0,
+     1.377112676056338,
+     "linear"
+    ],
+    [
+     0.87,
+     0.0,
+     1185.0,
+     1.5423661971830986,
+     "out"
+    ],
+    [
+     1.42,
+     0,
+     1185,
+     1.624
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": [
+     [
+      0.0,
+      0.88
+     ],
+     [
+      0.73,
+      1.0,
+      "linear"
+     ]
+    ],
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "nightTint": [
+     1.0,
+     0.72,
+     0.5
+    ]
+   },
+   "night": 0.48,
+   "shakes": [
+    [
+     0.73,
+     10
+    ]
+   ]
+  },
+  {
+   "t0": 56.97,
+   "t1": 60.76,
+   "cam": [
+    [
+     0,
+     0,
+     980,
+     0.6
+    ],
+    [
+     3.79,
+     0,
+     980,
+     0.7
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "nightTint": [
+     1.0,
+     0.72,
+     0.5
+    ],
+    "windows": 0.6
+   },
+   "night": 0.5
+  },
+  {
+   "t0": 60.76,
+   "t1": 62.1,
+   "cam": [
+    [
+     0,
+     -560,
+     1110,
+     2.3
+    ],
+    [
+     1.34,
+     -560,
+     1110,
+     2.6
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "windows": 0.6
+   },
+   "night": 0.55
+  },
+  {
+   "t0": 62.1,
+   "t1": 63.37,
+   "cam": [
+    [
+     0,
+     0,
+     300,
+     0.24
+    ],
+    [
+     1.27,
+     0,
+     300,
+     0.27
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "windows": 0.6
+   },
+   "night": 0.66
+  },
+  {
+   "t0": 63.37,
+   "t1": 64.68,
+   "cam": [
+    [
+     0,
+     480,
+     909,
+     2.2
+    ],
+    [
+     1.31,
+     480,
+     899,
+     2.8
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "windows": 1,
+    "cut_east": [
+     [
+      0.06,
+      0
+     ],
+     [
+      1.27,
+      1,
+      "linear"
+     ]
+    ]
+   },
+   "night": 0.72
+  },
+  {
+   "t0": 64.68,
+   "t1": 66.25,
+   "cam": [
+    [
+     0,
+     -488,
+     893,
+     4.6
+    ],
+    [
+     1.57,
+     -488,
+     893,
+     5.0
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "windows": 1,
+    "cut_west": 1
+   },
+   "night": 0.72,
+   "drift": 1.2,
+   "labels": [
+    {
+     "x": -490,
+     "y": 881,
+     "h": 24,
+     "text": "COLIN",
+     "size": 16,
+     "t0": 0.05,
+     "sub": "@WALCZAKCOLIN"
+    }
+   ]
+  },
+  {
+   "t0": 66.25,
+   "t1": 67.8,
+   "cam": [
+    [
+     0,
+     496,
+     873,
+     4.6
+    ],
+    [
+     1.55,
+     496,
+     873,
+     5.0
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "windows": 1,
+    "cut_east": 1
+   },
+   "night": 0.72,
+   "drift": 1.2,
+   "labels": [
+    {
+     "x": 498,
+     "y": 861,
+     "h": 24,
+     "text": "TOBIAS",
+     "size": 16,
+     "t0": 0.05,
+     "sub": "@TOBIAS_RS123"
+    }
+   ]
+  },
+  {
+   "t0": 67.8,
+   "t1": 70.19,
+   "cam": [
+    [
+     0,
+     480,
+     895,
+     3.5
+    ],
+    [
+     0.1,
+     480.0,
+     895.0,
+     3.51673640167364,
+     "linear"
+    ],
+    [
+     0.24,
+     480.0,
+     895.0,
+     3.9387447698744773,
+     "out"
+    ],
+    [
+     2.39,
+     480,
+     895,
+     4.368
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "windows": 1,
+    "cut_east": 1,
+    "cheers": [
+     67.91
+    ]
+   },
+   "night": 0.72,
+   "drift": 1.2,
+   "shakes": [
+    [
+     0.1,
+     5
+    ]
+   ]
+  },
+  {
+   "t0": 70.19,
+   "t1": 71.86,
+   "cam": [
+    [
+     0,
+     -470,
+     935,
+     1.25
+    ],
+    [
+     1.67,
+     -470,
+     935,
+     1.1
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "windows": 1
+   },
+   "night": 0.74
+  },
+  {
+   "t0": 71.86,
+   "t1": 73.27,
+   "cam": [
+    [
+     0,
+     700,
+     300,
+     0.85
+    ],
+    [
+     1.41,
+     900,
+     260,
+     0.9
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "windows": 0.25
+   },
+   "night": 0.78
+  },
+  {
+   "t0": 73.27,
+   "t1": 74.68,
+   "cam": [
+    [
+     0,
+     1212.9608384522105,
+     487.5720161719607,
+     1.5
+    ],
+    [
+     1.41,
+     1212.9608384522105,
+     487.5720161719607,
+     1.7
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "windows": 0.25,
+    "spy": [
+     [
+      0.06,
+      {
+       "a": 0.3927,
+       "u": 0.0,
+       "eyes": true
+      }
+     ],
+     [
+      1.41,
+      {
+       "a": 0.3927,
+       "u": 0.2,
+       "eyes": true
+      },
+      "linear"
+     ]
+    ]
+   },
+   "night": 0.8
+  },
+  {
+   "t0": 74.68,
+   "t1": 76.19,
+   "cam": [
+    [
+     0,
+     1168.9608384522105,
+     479.5720161719607,
+     3.6
+    ],
+    [
+     1.51,
+     1168.9608384522105,
+     479.5720161719607,
+     3.9
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "windows": 0.25,
+    "spy": [
+     [
+      0,
+      {
+       "a": 0.3927,
+       "u": 0.2,
+       "eyes": true
+      }
+     ],
+     [
+      1.51,
+      {
+       "a": 0.3927,
+       "u": 0.6,
+       "eyes": true
+      },
+      "linear"
+     ]
+    ]
+   },
+   "night": 0.78,
+   "drift": 1
+  },
+  {
+   "t0": 76.19,
+   "t1": 77.32,
+   "cam": [
+    [
+     0,
+     1156.9608384522105,
+     475.5720161719607,
+     3.8
+    ],
+    [
+     1.13,
+     1156.9608384522105,
+     475.5720161719607,
+     4.0
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "windows": 0.25,
+    "spy": [
+     [
+      0,
+      {
+       "a": 0.3927,
+       "u": 0.6,
+       "eyes": true
+      }
+     ],
+     [
+      1.13,
+      {
+       "a": 0.3927,
+       "u": 0.74,
+       "eyes": true
+      },
+      "linear"
+     ]
+    ]
+   },
+   "night": 0.78,
+   "drift": 1
+  },
+  {
+   "t0": 77.32,
+   "t1": 78.19,
+   "cam": [
+    [
+     0,
+     1125.2444524768719,
+     466.09151320100796,
+     3.2
+    ],
+    [
+     0.87,
+     1088.2892711764205,
+     450.7841759064044,
+     3.0
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "windows": 0.25,
+    "spy": [
+     [
+      0,
+      {
+       "a": 0.3927,
+       "u": 0.72,
+       "eyes": true
+      }
+     ],
+     [
+      0.9,
+      {
+       "a": 0.3927,
+       "u": 0.96,
+       "eyes": true
+      },
+      "linear"
+     ]
+    ]
+   },
+   "night": 0.8,
+   "drift": 1
+  },
+  {
+   "t0": 78.19,
+   "t1": 78.76,
+   "cam": [
+    [
+     0,
+     130,
+     2190,
+     3.0
+    ],
+    [
+     0.57,
+     130,
+     2190,
+     3.1
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6
+   },
+   "night": 0.7,
+   "drift": 1
+  },
+  {
+   "t0": 78.76,
+   "t1": 81.97,
+   "cam": [
+    [
+     0,
+     0,
+     150,
+     0.2
+    ],
+    [
+     3.21,
+     0,
+     150,
+     0.22
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "windows": 0.4
+   },
+   "night": 0.72
+  },
+  {
+   "t0": 81.97,
+   "t1": 83.08,
+   "cam": [
+    [
+     0,
+     1012.9608384522105,
+     457.5720161719607,
+     1.8
+    ],
+    [
+     0.06,
+     1012.9608384522105,
+     457.5720161719607,
+     1.8216216216216217,
+     "linear"
+    ],
+    [
+     0.2,
+     1012.9608384522105,
+     457.5720161719607,
+     2.0402162162162165,
+     "out"
+    ],
+    [
+     1.11,
+     1012.9608384522105,
+     457.5720161719607,
+     2.4640000000000004
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "windows": 0.2
+   },
+   "night": 0.82
+  },
+  {
+   "t0": 83.08,
+   "t1": 84.96,
+   "cam": [
+    [
+     0,
+     0,
+     150,
+     0.21
+    ],
+    [
+     1.88,
+     0,
+     150,
+     0.24
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "windows": 0.4
+   },
+   "night": 0.72
+  },
+  {
+   "t0": 84.96,
+   "t1": 90.47,
+   "cam": [
+    [
+     0,
+     0,
+     150,
+     0.2
+    ],
+    [
+     5.51,
+     0,
+     150,
+     0.235
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "windows": 0.35
+   },
+   "night": 0.6,
+   "noHud": true
+  },
+  {
+   "t0": 90.47,
+   "t1": 93.38,
+   "cam": [
+    [
+     0,
+     0,
+     -120,
+     0.26
+    ],
+    [
+     2.91,
+     0,
+     -120,
+     0.24
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "windows": 0.35
+   },
+   "night": 0.62,
+   "noHud": true
+  },
+  {
+   "t0": 93.38,
+   "t1": 95.8,
+   "cam": [
+    [
+     0,
+     1002.9608384522105,
+     453.5720161719607,
+     2.2
+    ],
+    [
+     2.42,
+     1002.9608384522105,
+     453.5720161719607,
+     2.5
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "windows": 0.2
+   },
+   "night": 0.84,
+   "noHud": true
+  },
+  {
+   "t0": 95.8,
+   "t1": 97.3,
+   "cam": [
+    [
+     0,
+     0,
+     150,
+     0.235
+    ],
+    [
+     1.5,
+     0,
+     150,
+     0.25
+    ]
+   ],
+   "set": {
+    "bar_west": 1,
+    "bar_east": 1,
+    "built5": 1600,
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.6,
+    "windows": 0.35
+   },
+   "night": 0.65,
+   "noHud": true
+  }
+ ],
+ "captions": [
+  {
+   "t0": 0.15,
+   "t1": 1.4,
+   "text": "DAY 5."
+  },
+  {
+   "t0": 1.4,
+   "t1": 3.75,
+   "text": "*17,000* OF YOU!"
+  },
+  {
+   "t0": 3.75,
+   "t1": 4.82,
+   "text": "YESTERDAY..."
+  },
+  {
+   "t0": 4.82,
+   "t1": 5.83,
+   "text": "WE !BLED!."
+  },
+  {
+   "t0": 5.83,
+   "t1": 6.66,
+   "text": "TONIGHT..."
+  },
+  {
+   "t0": 6.66,
+   "t1": 7.96,
+   "text": "WE *PARTY*!"
+  },
+  {
+   "t0": 8.0,
+   "t1": 9.07,
+   "text": "THIS MORNING?"
+  },
+  {
+   "t0": 9.07,
+   "t1": 11.98,
+   "text": "*1,600* NEW VILLAGERS!"
+  },
+  {
+   "t0": 11.98,
+   "t1": 13.38,
+   "text": "A BRAND NEW *RING*..."
+  },
+  {
+   "t0": 13.38,
+   "t1": 14.72,
+   "text": "AROUND THE VILLAGE!"
+  },
+  {
+   "t0": 14.76,
+   "t1": 16.35,
+   "text": "MOST LIKED COMMENT."
+  },
+  {
+   "t0": 16.35,
+   "t1": 18.38,
+   "text": "*242* LIKES."
+  },
+  {
+   "t0": 18.38,
+   "t1": 20.01,
+   "text": "\"CAN WE MAKE\n*A BAR*..."
+  },
+  {
+   "t0": 20.01,
+   "t1": 22.02,
+   "text": "AND I AM\nTHE *BARTENDER*?\""
+  },
+  {
+   "t0": 22.02,
+   "t1": 22.85,
+   "text": "*COLIN*."
+  },
+  {
+   "t0": 22.85,
+   "t1": 23.82,
+   "text": "*TOBIAS*."
+  },
+  {
+   "t0": 23.82,
+   "t1": 25.79,
+   "text": "YOU'RE *HIRED*!"
+  },
+  {
+   "t0": 25.83,
+   "t1": 28.18,
+   "text": "WHERE THE GOBLINS\n!BURNED! OUR HOMES..."
+  },
+  {
+   "t0": 28.18,
+   "t1": 29.73,
+   "text": "WE BUILD\n*A BAR*!"
+  },
+  {
+   "t0": 29.73,
+   "t1": 30.34,
+   "text": "NO."
+  },
+  {
+   "t0": 30.34,
+   "t1": 32.06,
+   "text": "*TWO* BARS!"
+  },
+  {
+   "t0": 32.33,
+   "t1": 33.18,
+   "text": "THEN..."
+  },
+  {
+   "t0": 33.18,
+   "t1": 34.35,
+   "text": "NO MORE\n*WOOD*."
+  },
+  {
+   "t0": 34.35,
+   "t1": 35.56,
+   "text": "THE FOUNDER'S HOUSE?"
+  },
+  {
+   "t0": 35.56,
+   "t1": 36.59,
+   "text": "*STONE*!"
+  },
+  {
+   "t0": 36.59,
+   "t1": 37.74,
+   "text": "TEDDY'S FORGE?"
+  },
+  {
+   "t0": 37.74,
+   "t1": 38.81,
+   "text": "*STONE*!"
+  },
+  {
+   "t0": 38.81,
+   "t1": 39.98,
+   "text": "BENCE'S KITCHEN!"
+  },
+  {
+   "t0": 39.98,
+   "t1": 41.19,
+   "text": "PINTO'S CAMP!"
+  },
+  {
+   "t0": 41.19,
+   "t1": 42.03,
+   "text": "*STONE*,"
+  },
+  {
+   "t0": 42.03,
+   "t1": 42.86,
+   "text": "*STONE*,"
+  },
+  {
+   "t0": 42.86,
+   "t1": 43.7,
+   "text": "*STONE*!"
+  },
+  {
+   "t0": 43.74,
+   "t1": 45.11,
+   "text": "AND AT\n*SUNSET*..."
+  },
+  {
+   "t0": 45.11,
+   "t1": 46.42,
+   "text": "JIMMY'S *WALL*."
+  },
+  {
+   "t0": 46.42,
+   "t1": 48.25,
+   "text": "THE WALL THAT\n*SAVED* US."
+  },
+  {
+   "t0": 48.25,
+   "t1": 49.35,
+   "text": "MADE OF\n*WOOD*."
+  },
+  {
+   "t0": 49.39,
+   "t1": 51.0,
+   "text": "NOT ANYMORE!"
+  },
+  {
+   "t0": 51.0,
+   "t1": 52.51,
+   "text": "GATE AFTER *GATE*!"
+  },
+  {
+   "t0": 52.51,
+   "t1": 54.04,
+   "text": "TOWER AFTER *TOWER*!"
+  },
+  {
+   "t0": 54.04,
+   "t1": 56.16,
+   "text": "ALL THE\nWAY *AROUND*!"
+  },
+  {
+   "t0": 57.03,
+   "t1": 60.78,
+   "text": "*16,191* OF US..."
+  },
+  {
+   "t0": 60.78,
+   "t1": 62.12,
+   "text": "BEHIND *STONE*."
+  },
+  {
+   "t0": 62.16,
+   "t1": 63.39,
+   "text": "NIGHT FALLS."
+  },
+  {
+   "t0": 63.39,
+   "t1": 64.7,
+   "text": "THE BARS\n*OPEN*."
+  },
+  {
+   "t0": 64.7,
+   "t1": 66.27,
+   "text": "*COLIN* POURS!"
+  },
+  {
+   "t0": 66.27,
+   "t1": 67.82,
+   "text": "*TOBIAS* POURS!"
+  },
+  {
+   "t0": 67.82,
+   "t1": 70.02,
+   "text": "TO *DAY 5*!"
+  },
+  {
+   "t0": 70.29,
+   "t1": 71.88,
+   "text": "EVERYONE'S SINGING..."
+  },
+  {
+   "t0": 71.88,
+   "t1": 73.29,
+   "text": "NOBODY'S !WATCHING!."
+  },
+  {
+   "t0": 73.29,
+   "t1": 74.7,
+   "text": "ON THE\nEAST WALL..."
+  },
+  {
+   "t0": 74.7,
+   "t1": 76.21,
+   "text": "A !SHADOW! CLIMBS."
+  },
+  {
+   "t0": 76.21,
+   "t1": 77.34,
+   "text": "OVER THE TOP..."
+  },
+  {
+   "t0": 77.34,
+   "t1": 78.72,
+   "text": "AND !IN!."
+  },
+  {
+   "t0": 78.78,
+   "t1": 81.99,
+   "text": "*16,191* OF US."
+  },
+  {
+   "t0": 81.99,
+   "t1": 83.1,
+   "text": "!PLUS ONE!."
+  },
+  {
+   "t0": 83.1,
+   "t1": 84.98,
+   "text": "*95* DAYS LEFT."
+  },
+  {
+   "t0": 85.02,
+   "t1": 86.21,
+   "text": "SAME RULES!"
+  },
+  {
+   "t0": 86.21,
+   "t1": 87.24,
+   "text": "ONE SUB..."
+  },
+  {
+   "t0": 87.24,
+   "t1": 88.33,
+   "text": "ONE *HOUSE*."
+  },
+  {
+   "t0": 88.33,
+   "t1": 89.4,
+   "text": "TOP COMMENT..."
+  },
+  {
+   "t0": 89.4,
+   "t1": 90.49,
+   "text": "WE *BUILD* IT."
+  },
+  {
+   "t0": 90.49,
+   "t1": 91.22,
+   "text": "SO..."
+  },
+  {
+   "t0": 91.22,
+   "t1": 92.19,
+   "text": "WHAT'S NEXT?"
+  },
+  {
+   "t0": 92.19,
+   "t1": 93.4,
+   "text": "YOU *DECIDE*!"
+  },
+  {
+   "t0": 93.4,
+   "t1": 94.89,
+   "text": "DAY 6 STARTS..."
+  },
+  {
+   "t0": 94.89,
+   "t1": 95.7,
+   "text": "!NOW!!"
+  }
+ ],
+ "cards": [
+  {
+   "type": "mlc",
+   "t0": 1.69,
+   "t1": 3.73,
+   "y": 285,
+   "text": "A BAR"
+  },
+  {
+   "type": "stats",
+   "t0": 9.01,
+   "t1": 12.02,
+   "y": 300,
+   "count": 1600,
+   "line1": "16,191 VILLAGERS",
+   "line2": "+1,600 HOUSES TODAY",
+   "pill": "TOP COMMENT: A BAR",
+   "roll": 1.2
+  },
+  {
+   "type": "comment",
+   "t0": 14.9,
+   "t1": 21.96,
+   "y": 330,
+   "user": "walczakcolin & @tobias_rs123",
+   "likes": 242,
+   "text": "Can we make a bar and I am the bartender",
+   "typing": 3.29,
+   "typeAt": 18.42
+  },
+  {
+   "type": "rules",
+   "t0": 85.01,
+   "t1": 90.47,
+   "y": 300,
+   "s2": "MOST-LIKED COMMENT WINS \u00b7 DAY 6"
+  },
+  {
+   "type": "vote",
+   "t0": 90.47,
+   "t1": 95.75,
+   "y": 330
+  },
+  {
+   "type": "endcard",
+   "t0": 95.8,
+   "t1": 97.8,
+   "y": 330,
+   "text": "DAY 6",
+   "pill": "FOLLOW FOR DAY 6"
+  }
+ ],
+ "flashes": [
+  [
+   6.7,
+   0.35
+  ],
+  [
+   29.75,
+   0.35
+  ],
+  [
+   30.93,
+   0.5
+  ],
+  [
+   35.6,
+   0.35
+  ],
+  [
+   37.78,
+   0.35
+  ],
+  [
+   41.19,
+   0.3
+  ],
+  [
+   42.02,
+   0.3
+  ],
+  [
+   42.85,
+   0.3
+  ],
+  49.43,
+  56.28,
+  [
+   67.91,
+   0.3
+  ],
+  94.93
+ ],
+ "fadeOut": 0.2,
+ "audio": {
+  "music": {
+   "bpm": 102,
+   "key": "D",
+   "sections": [
+    [
+     0,
+     "hook"
+    ],
+    [
+     7.94,
+     "rise"
+    ],
+    [
+     49.33,
+     "battle"
+    ],
+    [
+     56.68,
+     "end"
+    ],
+    [
+     62.1,
+     "tavern"
+    ],
+    [
+     71.92,
+     "silence"
+    ],
+    [
+     84.96,
+     "end"
+    ]
+   ]
+  },
+  "sfx": [
+   [
+    0.0,
+    "impact"
+   ],
+   [
+    1.38,
+    "whoosh"
+   ],
+   [
+    1.69,
+    "pop"
+   ],
+   [
+    3.73,
+    "whoosh"
+   ],
+   [
+    4.86,
+    "bell"
+   ],
+   [
+    5.81,
+    "whoosh"
+   ],
+   [
+    5.87,
+    "crowd"
+   ],
+   [
+    6.7,
+    "cheers"
+   ],
+   [
+    6.7,
+    "clink"
+   ],
+   [
+    6.7,
+    "impact"
+   ],
+   [
+    7.94,
+    "whoosh"
+   ],
+   [
+    7.94,
+    "whoosh"
+   ],
+   [
+    9.11,
+    "pop"
+   ],
+   [
+    9.41,
+    "pops"
+   ],
+   [
+    10.71,
+    "pops"
+   ],
+   [
+    11.96,
+    "whoosh"
+   ],
+   [
+    12.02,
+    "pops"
+   ],
+   [
+    14.34,
+    "chime"
+   ],
+   [
+    14.7,
+    "whoosh"
+   ],
+   [
+    14.7,
+    "whoosh"
+   ],
+   [
+    14.9,
+    "pop"
+   ],
+   [
+    22.0,
+    "whoosh"
+   ],
+   [
+    22.83,
+    "whoosh"
+   ],
+   [
+    23.86,
+    "impact"
+   ],
+   [
+    23.91,
+    "chime"
+   ],
+   [
+    25.77,
+    "whoosh"
+   ],
+   [
+    25.77,
+    "whoosh"
+   ],
+   [
+    28.22,
+    "hammer"
+   ],
+   [
+    28.62,
+    "stone"
+   ],
+   [
+    29.71,
+    "tick"
+   ],
+   [
+    29.75,
+    "impact"
+   ],
+   [
+    29.8,
+    "chime"
+   ],
+   [
+    30.32,
+    "whoosh"
+   ],
+   [
+    30.48,
+    "stone"
+   ],
+   [
+    30.93,
+    "boom"
+   ],
+   [
+    30.98,
+    "chime"
+   ],
+   [
+    31.13,
+    "crowd"
+   ],
+   [
+    32.27,
+    "whoosh"
+   ],
+   [
+    32.27,
+    "whoosh"
+   ],
+   [
+    34.39,
+    "stone"
+   ],
+   [
+    35.6,
+    "impact"
+   ],
+   [
+    35.62,
+    "chime"
+   ],
+   [
+    36.63,
+    "stone"
+   ],
+   [
+    37.78,
+    "impact"
+   ],
+   [
+    37.8,
+    "chime"
+   ],
+   [
+    38.85,
+    "stone"
+   ],
+   [
+    39.67,
+    "impact"
+   ],
+   [
+    40.02,
+    "stone"
+   ],
+   [
+    40.88,
+    "impact"
+   ],
+   [
+    41.19,
+    "impact"
+   ],
+   [
+    41.21,
+    "stone"
+   ],
+   [
+    42.02,
+    "impact"
+   ],
+   [
+    42.04,
+    "stone"
+   ],
+   [
+    42.85,
+    "impact"
+   ],
+   [
+    42.87,
+    "stone"
+   ],
+   [
+    43.68,
+    "whoosh"
+   ],
+   [
+    43.68,
+    "whoosh"
+   ],
+   [
+    43.74,
+    "crowd"
+   ],
+   [
+    45.09,
+    "whoosh"
+   ],
+   [
+    47.69,
+    "riser"
+   ],
+   [
+    49.43,
+    "boom"
+   ],
+   [
+    49.45,
+    "impact"
+   ],
+   [
+    49.48,
+    "stone"
+   ],
+   [
+    51.04,
+    "impact"
+   ],
+   [
+    51.04,
+    "stone"
+   ],
+   [
+    52.55,
+    "impact"
+   ],
+   [
+    52.55,
+    "stone"
+   ],
+   [
+    53.93,
+    "riser"
+   ],
+   [
+    54.08,
+    "stone"
+   ],
+   [
+    56.28,
+    "boom"
+   ],
+   [
+    56.3,
+    "impact"
+   ],
+   [
+    56.33,
+    "chime"
+   ],
+   [
+    56.97,
+    "whoosh"
+   ],
+   [
+    62.1,
+    "hush"
+   ],
+   [
+    62.1,
+    "whoosh"
+   ],
+   [
+    63.43,
+    "creak"
+   ],
+   [
+    63.63,
+    "crowd"
+   ],
+   [
+    64.74,
+    "crowd"
+   ],
+   [
+    64.74,
+    "pour"
+   ],
+   [
+    66.31,
+    "pour"
+   ],
+   [
+    67.91,
+    "cheers"
+   ],
+   [
+    67.91,
+    "clink"
+   ],
+   [
+    67.91,
+    "impact"
+   ],
+   [
+    68.91,
+    "crowd"
+   ],
+   [
+    70.23,
+    "whoosh"
+   ],
+   [
+    73.33,
+    "hush"
+   ],
+   [
+    74.74,
+    "creak"
+   ],
+   [
+    77.92,
+    "growl_low"
+   ],
+   [
+    82.03,
+    "impact"
+   ],
+   [
+    82.08,
+    "growl_low"
+   ],
+   [
+    83.49,
+    "tick"
+   ],
+   [
+    85.06,
+    "pop"
+   ],
+   [
+    90.53,
+    "impact"
+   ],
+   [
+    94.93,
+    "boom"
+   ],
+   [
+    95.8,
+    "impact"
+   ],
+   [
+    97.27,
+    "cut"
+   ]
+  ],
+  "voice": [
+   [
+    "voice/tight-01.wav",
+    0.15
+   ],
+   [
+    "voice/tight-02.wav",
+    8.0
+   ],
+   [
+    "voice/tight-03.wav",
+    14.76
+   ],
+   [
+    "voice/tight-04.wav",
+    25.83
+   ],
+   [
+    "voice/tight-05.wav",
+    32.33
+   ],
+   [
+    "voice/tight-06.wav",
+    43.74
+   ],
+   [
+    "voice/tight-07.wav",
+    49.39
+   ],
+   [
+    "voice/tight-08.wav",
+    57.03
+   ],
+   [
+    "voice/tight-09.wav",
+    62.16
+   ],
+   [
+    "voice/tight-10.wav",
+    70.29
+   ],
+   [
+    "voice/tight-11.wav",
+    85.02
+   ]
+  ]
+ }
+}

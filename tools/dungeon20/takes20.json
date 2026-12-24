@@ -1,0 +1,88 @@
+{
+ "TXT": {
+  "1": "the heroes came to kill me they killed each other instead",
+  "2": "jerv on instagram wanted a hidden bell in my hall that turns every hero who hears it against the others",
+  "3": "and jerv about my voice the ghost borrowed it i took it back",
+  "4": "jim the juggler on tiktok again a magic incubator to make an egg hatch faster",
+  "5": "one problem i didn't have an egg",
+  "6": "then the gold dragon moved",
+  "7": "new here i'm zero every like and every follow makes me stronger the top comment builds my dungeon",
+  "8": "a hundred and thirteen likes eight hundred sixty nine x p",
+  "9": "eleven fifty nine torches on the road six heroes and they all wanted one thing my red key",
+  "10": "my guards drew their swords the heroes cut right through them",
+  "11": "the ghost screamed they didn't even run",
+  "12": "so i opened the doors and i let them in",
+  "13": "then the bell rang",
+  "14": "nobody made it out not one",
+  "15": "and in the incubator the egg cracked",
+  "16": "what's inside you decide the most liked comment wins",
+  "17": "new here follow tomorrow you decide",
+  "18": "but the incubator didn't just speed up the egg it hatches in three days and the legendary hero hunts dragons so he's not coming in eighty days anymore he's coming in three"
+ },
+ "SRC": {
+  "1": [
+   "H",
+   0
+  ],
+  "2": [
+   "H",
+   1
+  ],
+  "3": [
+   "H",
+   2
+  ],
+  "4": [
+   "H",
+   3
+  ],
+  "5": [
+   "H",
+   4
+  ],
+  "6": [
+   "H",
+   5
+  ],
+  "8": [
+   "H",
+   6
+  ],
+  "9": [
+   "H",
+   7
+  ],
+  "10": [
+   "H",
+   8
+  ],
+  "11": [
+   "H",
+   9
+  ],
+  "12": [
+   "H",
+   10
+  ],
+  "13": [
+   "H",
+   11
+  ],
+  "14": [
+   "H",
+   12
+  ],
+  "15": [
+   "H",
+   13
+  ],
+  "16": [
+   "H",
+   14
+  ]
+ },
+ "REUSE": {
+  "7": "dungeon18/voice/take-04.wav",
+  "17": "dungeon15/voice/take-10.wav"
+ }
+}

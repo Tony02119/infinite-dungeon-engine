@@ -1,0 +1,51 @@
+{
+ "TXT": {
+  "1": "i logged back in this time i'm staying",
+  "2": "every room in this dungeon was built by a stranger in my comments",
+  "3": "i'm zero if that heart breaks it's over in eighty six days a legendary hero comes to break it",
+  "4": "three days zero new followers zero hasn't grown an inch",
+  "5": "but l v gray one had a plan a gate and guards who already know the way in",
+  "6": "you came here to kill me",
+  "7": "now you guard my door",
+  "8": "i'm not here to fight i'm here to join you",
+  "9": "every room in this dungeon was built by a stranger tonight a stranger knocked do i let him in yes or no new here follow tomorrow you decide"
+ },
+ "SRC": {
+  "1": [
+   "H",
+   0
+  ],
+  "2": [
+   "H",
+   1
+  ],
+  "3": [
+   "H",
+   2
+  ],
+  "4": [
+   "H",
+   3
+  ],
+  "5": [
+   "H",
+   4
+  ],
+  "6": [
+   "H",
+   5
+  ],
+  "7": [
+   "H",
+   6
+  ],
+  "9": [
+   "H",
+   7
+  ],
+  "8": [
+   "S",
+   0
+  ]
+ }
+}

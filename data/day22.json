@@ -1,0 +1,52 @@
+{
+ "day": 22,
+ "subscribers": 23090,
+ "subscribers_new": 0,
+ "villagers": 20931,
+ "houses": 22495,
+ "dead": 0,
+ "dragonDays": 78,
+ "rules": 5,
+ "houses_outside": 0,
+ "tower": [
+  3000,
+  -500
+ ],
+ "dome": {
+  "x": 0,
+  "y": 0,
+  "r": 3500,
+  "h": 2600
+ },
+ "frozen": [
+  [
+   60,
+   -1150,
+   70,
+   "arrow"
+  ],
+  [
+   -40,
+   -1210,
+   110,
+   "bird"
+  ],
+  [
+   140,
+   -1260,
+   130,
+   "bird"
+  ]
+ ],
+ "arrive": [
+  3000,
+  -110
+ ],
+ "credits": {
+  "comment": "@ali_aldarwish_15",
+  "likes": 28,
+  "sorcerer": "@ali_aldarwish_15",
+  "protege": "@shuvra65187",
+  "text": "Day 17 of asking Can I be the Supreme Sorcerer with time magic that creates a shield around the town to make sure no one can attack us."
+ }
+}

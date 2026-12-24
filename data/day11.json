@@ -1,0 +1,60 @@
+{
+ "day": 11,
+ "subscribers": 22000,
+ "subscribers_new": 700,
+ "villagers": 21191,
+ "houses": 21405,
+ "dead": 0,
+ "dragonDays": 89,
+ "rules": 5,
+ "arena": {
+  "x": -380.0,
+  "y": 735.0,
+  "rx": 95,
+  "ry": 60,
+  "tiers": 3,
+  "tier_w": 20,
+  "tier_h": 10,
+  "gates": {
+   "west": [
+    -540.0,
+    735.0
+   ],
+   "east": [
+    -220.0,
+    735.0
+   ]
+  },
+  "balcony": [
+   -380.0,
+   612.0
+  ],
+  "grate": [
+   -380.0,
+   787.0
+  ],
+  "palisade_r": [
+   185,
+   150
+  ],
+  "palisade": 0,
+  "clear": 200
+ },
+ "road": [],
+ "south_gate": [
+  0.0,
+  2340.0
+ ],
+ "cage": [
+  40168,
+  10
+ ],
+ "credits": {
+  "comment": "@004488bin",
+  "name": "Bin",
+  "likes": 156,
+  "text": "I want to make royal army of 1000 and be leader of that",
+  "second": "@crainee27",
+  "winners": 312
+ }
+}

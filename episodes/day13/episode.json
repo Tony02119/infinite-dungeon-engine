@@ -1,0 +1,3071 @@
+{
+ "name": "Infinite Wood \u00b7 Day 13 \u00b7 The School of Magic",
+ "duration": 70.7,
+ "fps": 30,
+ "night": 0,
+ "vignette": 0.3,
+ "data": {
+  "close": "../data/c13.json",
+  "day4": "../data/day4.json",
+  "day5": "../data/day5.json",
+  "day6": "../data/day6.json",
+  "day7": "../data/day7.json",
+  "day8": "../data/day8.json",
+  "day9": "../data/day9.json",
+  "day10": "../data/day10.json",
+  "day11": "../data/day11.json",
+  "day12": "../data/day12.json",
+  "day13": "../data/day13.json"
+ },
+ "set": {
+  "wallStone": 1,
+  "founderStone": 1,
+  "forgeStone": 1,
+  "kitchenStone": 1,
+  "campStone": 1,
+  "clouds": 0.5,
+  "cathedral": 1,
+  "rose": 1,
+  "crushN": 113,
+  "print3": 1,
+  "built7": 900,
+  "built8": 600,
+  "lib": 1,
+  "glass": 1,
+  "tower": 1,
+  "scope": -0.9,
+  "doors": 1,
+  "runes": 1,
+  "wall2": 1,
+  "ballistas": 1,
+  "built9": 400,
+  "built10": 2000,
+  "built11": 900,
+  "built12": 300,
+  "built13": 300,
+  "build13": 1.2,
+  "nightTint": [
+   1.0,
+   0.93,
+   0.8
+  ],
+  "wallDead": 1,
+  "candle12": 1
+ },
+ "hud": {
+  "from": 2.96,
+  "to": 66.73,
+  "day": 13,
+  "clock": [
+   [
+    3.02,
+    "7:40 AM"
+   ],
+   [
+    7.58,
+    "7:49 AM"
+   ],
+   [
+    7.61,
+    "8:05 AM"
+   ],
+   [
+    13.89,
+    "8:17 AM"
+   ],
+   [
+    13.92,
+    "8:20 AM"
+   ],
+   [
+    22.78,
+    "8:37 AM"
+   ],
+   [
+    22.81,
+    "9:00 AM"
+   ],
+   [
+    24.37,
+    "9:03 AM"
+   ],
+   [
+    24.4,
+    "10:10 AM"
+   ],
+   [
+    27.34,
+    "10:15 AM"
+   ],
+   [
+    27.37,
+    "1:00 PM"
+   ],
+   [
+    29.36,
+    "1:04 PM"
+   ],
+   [
+    29.39,
+    "4:10 PM"
+   ],
+   [
+    31.05,
+    "4:13 PM"
+   ],
+   [
+    31.08,
+    "5:30 PM"
+   ],
+   [
+    34.88,
+    "5:37 PM"
+   ],
+   [
+    34.91,
+    "6:00 PM"
+   ],
+   [
+    39.3,
+    "6:08 PM"
+   ],
+   [
+    39.33,
+    "6:20 PM"
+   ],
+   [
+    48.84,
+    "6:39 PM"
+   ],
+   [
+    48.87,
+    "6:45 PM"
+   ],
+   [
+    55.84,
+    "6:59 PM"
+   ],
+   [
+    55.87,
+    "7:30 PM"
+   ],
+   [
+    61.92,
+    "7:42 PM"
+   ],
+   [
+    61.95,
+    "9:00 PM"
+   ]
+  ],
+  "villagers": [
+   [
+    0,
+    21041
+   ],
+   [
+    7.91,
+    21041
+   ],
+   [
+    11.18,
+    21241
+   ]
+  ],
+  "houses": [
+   [
+    0,
+    21605
+   ],
+   [
+    7.91,
+    21605
+   ],
+   [
+    11.18,
+    21805
+   ]
+  ],
+  "dragon": [
+   [
+    0,
+    88
+   ],
+   [
+    65.53,
+    88
+   ],
+   [
+    65.63,
+    87
+   ]
+  ],
+  "dragonPulse": [
+   65.63
+  ],
+  "rules": [
+   [
+    0,
+    5
+   ]
+  ],
+  "deltas": [
+   {
+    "t0": 8.01,
+    "text": "+200",
+    "color": "#ffd43b"
+   }
+  ]
+ },
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 2.96,
+   "cam": [
+    [
+     0,
+     3000.0,
+     -600.0,
+     0.82
+    ],
+    [
+     2.96,
+     3000.0,
+     -580.0,
+     0.62
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "wall2": 1,
+    "ballistas": 1,
+    "built9": 400,
+    "built10": 2000,
+    "built11": 900,
+    "built12": 300,
+    "built13": 300,
+    "build13": 1.2,
+    "nightTint": [
+     1.0,
+     0.93,
+     0.8
+    ],
+    "wallDead": 1,
+    "candle12": 1,
+    "flare13": [
+     [
+      0,
+      1.0
+     ],
+     [
+      1.2,
+      0.2
+     ]
+    ]
+   },
+   "night": 0,
+   "crowds": [
+    {
+     "kind": "student",
+     "shape": "arc",
+     "n": 18,
+     "cx": 3000.0,
+     "cy": -480.0,
+     "r": 140,
+     "a0": 3.6,
+     "a1": 5.8
+    }
+   ],
+   "fx": [
+    {
+     "type": "lightning",
+     "t0": 0.0,
+     "dur": 1.2,
+     "x0": 3000.0,
+     "y0": -480.0,
+     "count": 2,
+     "every": 0.45,
+     "spread": 30
+    }
+   ]
+  },
+  {
+   "t0": 2.96,
+   "t1": 4.29,
+   "cam": [
+    [
+     0,
+     1900,
+     -320,
+     0.15
+    ],
+    [
+     1.33,
+     2000,
+     -320,
+     0.12
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "wall2": 1,
+    "ballistas": 1,
+    "built9": 400,
+    "built10": 2000,
+    "built11": 900,
+    "built12": 300,
+    "built13": 300,
+    "build13": 1.2,
+    "nightTint": [
+     1.0,
+     0.93,
+     0.8
+    ],
+    "wallDead": 1,
+    "candle12": 1
+   },
+   "night": 0
+  },
+  {
+   "t0": 4.29,
+   "t1": 5.26,
+   "cam": [
+    [
+     0,
+     3000.0,
+     -520.0,
+     0.9
+    ],
+    [
+     0.97,
+     3000.0,
+     -600.0,
+     1.25
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "wall2": 1,
+    "ballistas": 1,
+    "built9": 400,
+    "built10": 2000,
+    "built11": 900,
+    "built12": 300,
+    "built13": 300,
+    "build13": 1.2,
+    "nightTint": [
+     1.0,
+     0.93,
+     0.8
+    ],
+    "wallDead": 1,
+    "candle12": 1
+   },
+   "night": 0
+  },
+  {
+   "t0": 5.26,
+   "t1": 7.55,
+   "cam": [
+    [
+     0,
+     3000.0,
+     -1220.0,
+     2.0
+    ],
+    [
+     0.9,
+     3000.0,
+     -1220.0,
+     2.1965065502183405,
+     "linear"
+    ],
+    [
+     1.04,
+     3000.0,
+     -1220.0,
+     2.4600873362445417,
+     "out"
+    ],
+    [
+     2.29,
+     3000.0,
+     -1220.0,
+     2.8000000000000003
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "wall2": 1,
+    "ballistas": 1,
+    "built9": 400,
+    "built10": 2000,
+    "built11": 900,
+    "built12": 300,
+    "built13": 300,
+    "build13": 1.2,
+    "nightTint": [
+     1.0,
+     0.93,
+     0.8
+    ],
+    "wallDead": 1,
+    "candle12": 1,
+    "flare13": [
+     [
+      0.6,
+      0
+     ],
+     [
+      1.98,
+      1.2,
+      "linear"
+     ]
+    ]
+   },
+   "night": 0,
+   "fx": [
+    {
+     "type": "lightning",
+     "t0": 1.63,
+     "dur": 0.6,
+     "x0": 3020.0,
+     "y0": -830.0,
+     "count": 1,
+     "every": 1,
+     "spread": 1
+    }
+   ]
+  },
+  {
+   "t0": 7.55,
+   "t1": 11.45,
+   "cam": [
+    [
+     0,
+     -1896.5211501052231,
+     -1462.611543508242,
+     2.3
+    ],
+    [
+     0.05,
+     -1896.5211501052231,
+     -1462.611543508242,
+     2.305128205128205,
+     "linear"
+    ],
+    [
+     0.19,
+     -1896.5211501052231,
+     -1462.611543508242,
+     2.58174358974359,
+     "out"
+    ],
+    [
+     3.9,
+     -1896.5211501052231,
+     -1462.611543508242,
+     3.0240000000000005
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "wall2": 1,
+    "ballistas": 1,
+    "built9": 400,
+    "built10": 2000,
+    "built11": 900,
+    "built12": 300,
+    "built13": [
+     [
+      0.26,
+      0
+     ],
+     [
+      3.63,
+      200,
+      "linear"
+     ]
+    ],
+    "build13": 1.2,
+    "nightTint": [
+     1.0,
+     0.93,
+     0.8
+    ],
+    "wallDead": 1,
+    "candle12": 1
+   },
+   "night": 0,
+   "labels": [
+    {
+     "x": -1905.3,
+     "y": -1469.2,
+     "h": 16,
+     "text": "YOUR NAME",
+     "size": 16,
+     "t0": 1.0
+    },
+    {
+     "x": -1887.8,
+     "y": -1455.9,
+     "h": 16,
+     "text": "YOUR NAME",
+     "size": 16,
+     "t0": 1.1400000000000001
+    },
+    {
+     "x": -1894.0,
+     "y": -1483.8,
+     "h": 16,
+     "text": "YOUR NAME",
+     "size": 16,
+     "t0": 1.28
+    },
+    {
+     "x": -1876.5,
+     "y": -1470.5,
+     "h": 16,
+     "text": "YOUR NAME",
+     "size": 16,
+     "t0": 1.42
+    },
+    {
+     "x": -1899.1,
+     "y": -1441.2,
+     "h": 16,
+     "text": "YOUR NAME",
+     "size": 16,
+     "t0": 1.56
+    }
+   ]
+  },
+  {
+   "t0": 11.45,
+   "t1": 13.86,
+   "cam": [
+    [
+     0,
+     2800.0,
+     -380.0,
+     0.42
+    ],
+    [
+     2.41,
+     3000.0,
+     -490.0,
+     0.55
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "wall2": 1,
+    "ballistas": 1,
+    "built9": 400,
+    "built10": 2000,
+    "built11": 900,
+    "built12": 300,
+    "built13": 300,
+    "build13": 0,
+    "nightTint": [
+     1.0,
+     0.93,
+     0.8
+    ],
+    "wallDead": 1,
+    "candle12": 1,
+    "forge13": 0
+   },
+   "night": 0
+  },
+  {
+   "t0": 13.86,
+   "t1": 21.92,
+   "cam": [
+    [
+     0,
+     3000.0,
+     -40,
+     1.6
+    ],
+    [
+     8.06,
+     3000.0,
+     -110,
+     1.75
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "wall2": 1,
+    "ballistas": 1,
+    "built9": 400,
+    "built10": 2000,
+    "built11": 900,
+    "built12": 300,
+    "built13": 300,
+    "build13": 0,
+    "nightTint": [
+     1.0,
+     0.93,
+     0.8
+    ],
+    "wallDead": 1,
+    "candle12": 1,
+    "forge13": 0
+   },
+   "night": 0,
+   "crowds": [
+    {
+     "kind": "dwarf",
+     "shape": "column",
+     "n": 60,
+     "width": 3,
+     "spacing": 9,
+     "path": [
+      [
+       3000.0,
+       200
+      ],
+      [
+       3000.0,
+       -259.20000000000005
+      ],
+      [
+       3000.0,
+       -420.0
+      ]
+     ],
+     "moving": true,
+     "keys": [
+      [
+       0,
+       {
+        "p": 0.2
+       }
+      ],
+      [
+       8.99,
+       {
+        "p": 1.0
+       },
+       "linear"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 21.92,
+   "t1": 22.75,
+   "cam": [
+    [
+     0,
+     3000.0,
+     -480.0,
+     0.55
+    ],
+    [
+     0.05,
+     3000.0,
+     -480.0,
+     0.5542168674698795,
+     "linear"
+    ],
+    [
+     0.19,
+     3000.0,
+     -480.0,
+     0.6207228915662651,
+     "out"
+    ],
+    [
+     0.83,
+     3000.0,
+     -480.0,
+     0.6944
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "wall2": 1,
+    "ballistas": 1,
+    "built9": 400,
+    "built10": 2000,
+    "built11": 900,
+    "built12": 300,
+    "built13": 300,
+    "build13": [
+     [
+      0,
+      0
+     ],
+     [
+      0.5,
+      0.12,
+      "linear"
+     ]
+    ],
+    "nightTint": [
+     1.0,
+     0.93,
+     0.8
+    ],
+    "wallDead": 1,
+    "candle12": 1,
+    "forge13": 1
+   },
+   "night": 0,
+   "crowds": [
+    {
+     "kind": "dwarf",
+     "shape": "block",
+     "n": 40,
+     "x": 3000.0,
+     "y": -380.0,
+     "w": 300,
+     "h": 70,
+     "moving": true
+    }
+   ]
+  },
+  {
+   "t0": 22.75,
+   "t1": 24.34,
+   "cam": [
+    [
+     0,
+     2350,
+     -420,
+     0.36
+    ],
+    [
+     1.59,
+     2700,
+     -480,
+     0.46
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "wall2": 1,
+    "ballistas": 1,
+    "built9": 400,
+    "built10": 2000,
+    "built11": 900,
+    "built12": 300,
+    "built13": 300,
+    "build13": [
+     [
+      0,
+      0.02
+     ],
+     [
+      1.65,
+      0.14,
+      "linear"
+     ]
+    ],
+    "nightTint": [
+     1.0,
+     0.93,
+     0.8
+    ],
+    "wallDead": 1,
+    "candle12": 1,
+    "forge13": 1
+   },
+   "night": 0
+  },
+  {
+   "t0": 24.34,
+   "t1": 27.31,
+   "cam": [
+    [
+     0,
+     2940.0,
+     -410.0,
+     1.5
+    ],
+    [
+     2.97,
+     3000.0,
+     -440.0,
+     1.8
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "wall2": 1,
+    "ballistas": 1,
+    "built9": 400,
+    "built10": 2000,
+    "built11": 900,
+    "built12": 300,
+    "built13": 300,
+    "build13": [
+     [
+      0,
+      0.14
+     ],
+     [
+      3.03,
+      0.4,
+      "linear"
+     ]
+    ],
+    "nightTint": [
+     1.0,
+     0.93,
+     0.8
+    ],
+    "wallDead": 1,
+    "candle12": 1,
+    "forge13": 1
+   },
+   "night": 0,
+   "crowds": [
+    {
+     "kind": "dwarf",
+     "shape": "block",
+     "n": 8,
+     "x": 2890.0,
+     "y": -314.0,
+     "w": 60,
+     "h": 18
+    },
+    {
+     "kind": "dwarf",
+     "shape": "block",
+     "n": 8,
+     "x": 3120.0,
+     "y": -324.0,
+     "w": 60,
+     "h": 18
+    },
+    {
+     "kind": "dwarf",
+     "shape": "block",
+     "n": 8,
+     "x": 3360.0,
+     "y": -814.0,
+     "w": 60,
+     "h": 18
+    },
+    {
+     "kind": "dwarf",
+     "shape": "block",
+     "n": 20,
+     "x": 3000.0,
+     "y": -520.0,
+     "w": 300,
+     "h": 80,
+     "moving": true
+    }
+   ]
+  },
+  {
+   "t0": 27.31,
+   "t1": 28.34,
+   "cam": [
+    [
+     0,
+     3000.0,
+     -760.0,
+     1.0
+    ],
+    [
+     1.03,
+     3000.0,
+     -760.0,
+     1.15
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "wall2": 1,
+    "ballistas": 1,
+    "built9": 400,
+    "built10": 2000,
+    "built11": 900,
+    "built12": 300,
+    "built13": 300,
+    "build13": [
+     [
+      0.0,
+      0.42
+     ],
+     [
+      0.99,
+      0.76,
+      "linear"
+     ]
+    ],
+    "nightTint": [
+     1.0,
+     0.93,
+     0.8
+    ],
+    "wallDead": 1,
+    "candle12": 1,
+    "forge13": 1
+   },
+   "night": 0
+  },
+  {
+   "t0": 28.34,
+   "t1": 29.33,
+   "cam": [
+    [
+     0,
+     3000.0,
+     -970.0,
+     1.25
+    ],
+    [
+     0.99,
+     3000.0,
+     -970.0,
+     1.4
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "wall2": 1,
+    "ballistas": 1,
+    "built9": 400,
+    "built10": 2000,
+    "built11": 900,
+    "built12": 300,
+    "built13": 300,
+    "build13": [
+     [
+      0,
+      0.76
+     ],
+     [
+      0.85,
+      0.94,
+      "linear"
+     ]
+    ],
+    "nightTint": [
+     1.0,
+     0.93,
+     0.8
+    ],
+    "wallDead": 1,
+    "candle12": 1,
+    "forge13": 1
+   },
+   "night": 0
+  },
+  {
+   "t0": 29.33,
+   "t1": 31.02,
+   "cam": [
+    [
+     0,
+     3000.0,
+     -845.0,
+     2.6
+    ],
+    [
+     0.8,
+     3000.0,
+     -845.0,
+     2.7893491124260357,
+     "linear"
+    ],
+    [
+     0.94,
+     3000.0,
+     -845.0,
+     3.1240710059171604,
+     "out"
+    ],
+    [
+     1.69,
+     3000.0,
+     -845.0,
+     3.3600000000000003
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "wall2": 1,
+    "ballistas": 1,
+    "built9": 400,
+    "built10": 2000,
+    "built11": 900,
+    "built12": 300,
+    "built13": 300,
+    "build13": [
+     [
+      0.0,
+      0.94
+     ],
+     [
+      1.22,
+      1.1,
+      "linear"
+     ]
+    ],
+    "nightTint": [
+     1.0,
+     0.93,
+     0.8
+    ],
+    "wallDead": 1,
+    "candle12": 1,
+    "forge13": 0
+   },
+   "night": 0
+  },
+  {
+   "t0": 31.02,
+   "t1": 34.85,
+   "cam": [
+    [
+     0,
+     3040.0,
+     110,
+     2.2
+    ],
+    [
+     3.83,
+     3000.0,
+     -189.20000000000005,
+     2.4
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "wall2": 1,
+    "ballistas": 1,
+    "built9": 400,
+    "built10": 2000,
+    "built11": 900,
+    "built12": 300,
+    "built13": 300,
+    "build13": 1.2,
+    "nightTint": [
+     1.0,
+     0.8,
+     0.58
+    ],
+    "wallDead": 1,
+    "candle12": 1
+   },
+   "night": 0.1,
+   "crowds": [
+    {
+     "kind": "oldwiz",
+     "shape": "column",
+     "n": 1,
+     "width": 1,
+     "spacing": 1,
+     "path": [
+      [
+       3040.0,
+       80
+      ],
+      [
+       3000.0,
+       -219.20000000000005
+      ]
+     ],
+     "moving": true,
+     "keys": [
+      [
+       0,
+       {
+        "p": 0.0
+       }
+      ],
+      [
+       3.84,
+       {
+        "p": 1.0
+       },
+       "linear"
+      ]
+     ]
+    },
+    {
+     "kind": "student",
+     "shape": "block",
+     "n": 14,
+     "x": 2966.0,
+     "y": -120,
+     "w": 14,
+     "h": 150
+    },
+    {
+     "kind": "student",
+     "shape": "block",
+     "n": 14,
+     "x": 3034.0,
+     "y": -120,
+     "w": 14,
+     "h": 150
+    }
+   ]
+  },
+  {
+   "t0": 34.85,
+   "t1": 39.27,
+   "cam": [
+    [
+     0,
+     3000.0,
+     -535.0,
+     2.9
+    ],
+    [
+     4.42,
+     3000.0,
+     -535.0,
+     3.2
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "wall2": 1,
+    "ballistas": 1,
+    "built9": 400,
+    "built10": 2000,
+    "built11": 900,
+    "built12": 300,
+    "built13": 300,
+    "build13": 1.2,
+    "nightTint": [
+     1.0,
+     0.8,
+     0.58
+    ],
+    "wallDead": 1,
+    "candle12": 1,
+    "fire13": [
+     [
+      1.46,
+      0
+     ],
+     [
+      2.21,
+      1,
+      "linear"
+     ]
+    ],
+    "ice13": [
+     [
+      2.34,
+      0
+     ],
+     [
+      3.09,
+      1,
+      "linear"
+     ]
+    ]
+   },
+   "night": 0.1,
+   "crowds": [
+    {
+     "kind": "oldwiz",
+     "shape": "points",
+     "pts": [
+      [
+       2953.0,
+       -486.0
+      ]
+     ],
+     "n": 1,
+     "raise": 1
+    },
+    {
+     "kind": "student",
+     "shape": "arc",
+     "n": 26,
+     "cx": 3000.0,
+     "cy": -530.0,
+     "r": 112,
+     "a0": 3.5,
+     "a1": 5.95
+    }
+   ],
+   "fx": [
+    {
+     "type": "lightning",
+     "t0": 3.22,
+     "dur": 1.4,
+     "x0": 3022.0,
+     "y0": -542.0,
+     "count": 4,
+     "every": 0.22,
+     "spread": 36
+    }
+   ]
+  },
+  {
+   "t0": 39.27,
+   "t1": 41.53,
+   "cam": [
+    [
+     0,
+     2600,
+     -2200,
+     0.11
+    ],
+    [
+     2.26,
+     4600,
+     -4300,
+     0.09
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "wall2": 1,
+    "ballistas": 1,
+    "built9": 400,
+    "built10": 2000,
+    "built11": 900,
+    "built12": 300,
+    "built13": 300,
+    "build13": 1.2,
+    "nightTint": [
+     0.98,
+     0.72,
+     0.6
+    ],
+    "wallDead": 1,
+    "candle12": 1
+   },
+   "night": 0.0
+  },
+  {
+   "t0": 41.53,
+   "t1": 44.38,
+   "cam": [
+    [
+     0,
+     4763.8,
+     -4763.8,
+     1.7
+    ],
+    [
+     2.85,
+     4813.8,
+     -4813.8,
+     1.9
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "wall2": 1,
+    "ballistas": 1,
+    "built9": 400,
+    "built10": 2000,
+    "built11": 900,
+    "built12": 300,
+    "built13": 300,
+    "build13": 1.2,
+    "nightTint": [
+     0.98,
+     0.72,
+     0.6
+    ],
+    "wallDead": 1,
+    "candle12": 1
+   },
+   "night": 0.15,
+   "crowds": [
+    {
+     "kind": "pguard",
+     "shape": "column",
+     "n": 12,
+     "width": 3,
+     "spacing": 10,
+     "path": [
+      [
+       4583.8,
+       -4583.8
+      ],
+      [
+       4843.8,
+       -4843.8
+      ],
+      [
+       5640.0,
+       -5640.0
+      ]
+     ],
+     "moving": true,
+     "keys": [
+      [
+       0,
+       {
+        "p": 0.06
+       }
+      ],
+      [
+       3.0,
+       {
+        "p": 0.16
+       },
+       "linear"
+      ]
+     ]
+    },
+    {
+     "kind": "elfc",
+     "shape": "block",
+     "n": 24,
+     "x": 4983.8,
+     "y": -4923.8,
+     "w": 160,
+     "h": 120
+    }
+   ]
+  },
+  {
+   "t0": 44.38,
+   "t1": 46.09,
+   "cam": [
+    [
+     0,
+     5940.0,
+     -5820.0,
+     0.5
+    ],
+    [
+     1.71,
+     5940.0,
+     -5980.0,
+     1.1
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "wall2": 1,
+    "ballistas": 1,
+    "built9": 400,
+    "built10": 2000,
+    "built11": 900,
+    "built12": 300,
+    "built13": 300,
+    "build13": 1.2,
+    "nightTint": [
+     0.98,
+     0.72,
+     0.6
+    ],
+    "wallDead": 1,
+    "candle12": 1
+   },
+   "night": 0.2
+  },
+  {
+   "t0": 46.09,
+   "t1": 47.26,
+   "cam": [
+    [
+     0,
+     50000.0,
+     -120.0,
+     1.2
+    ],
+    [
+     1.17,
+     50000.0,
+     -170.0,
+     1.4
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "wall2": 1,
+    "ballistas": 1,
+    "built9": 400,
+    "built10": 2000,
+    "built11": 900,
+    "built12": 300,
+    "built13": 300,
+    "build13": 1.2,
+    "nightTint": [
+     0.8,
+     0.95,
+     0.85
+    ],
+    "wallDead": 1,
+    "candle12": 1
+   },
+   "night": 0.0,
+   "crowds": [
+    {
+     "kind": "elfc",
+     "shape": "arc",
+     "n": 30,
+     "cx": 50000.0,
+     "cy": -40.0,
+     "r": 175,
+     "a0": 0.0,
+     "a1": 6.283185307179586
+    },
+    {
+     "kind": "elfc",
+     "shape": "arc",
+     "n": 22,
+     "cx": 50000.0,
+     "cy": -40.0,
+     "r": 128,
+     "a0": 0.25,
+     "a1": 6.033185307179586
+    }
+   ]
+  },
+  {
+   "t0": 47.26,
+   "t1": 48.81,
+   "cam": [
+    [
+     0,
+     49880.0,
+     -230.0,
+     2.2
+    ],
+    [
+     1.55,
+     49940.0,
+     -230.0,
+     2.6
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "wall2": 1,
+    "ballistas": 1,
+    "built9": 400,
+    "built10": 2000,
+    "built11": 900,
+    "built12": 300,
+    "built13": 300,
+    "build13": 1.2,
+    "nightTint": [
+     0.8,
+     0.95,
+     0.85
+    ],
+    "wallDead": 1,
+    "candle12": 1
+   },
+   "night": 0.0,
+   "crowds": [
+    {
+     "kind": "elfc",
+     "shape": "arc",
+     "n": 30,
+     "cx": 50000.0,
+     "cy": -40.0,
+     "r": 175,
+     "a0": 0.0,
+     "a1": 6.283185307179586
+    },
+    {
+     "kind": "elfc",
+     "shape": "arc",
+     "n": 22,
+     "cx": 50000.0,
+     "cy": -40.0,
+     "r": 128,
+     "a0": 0.25,
+     "a1": 6.033185307179586
+    }
+   ]
+  },
+  {
+   "t0": 48.81,
+   "t1": 51.3,
+   "cam": [
+    [
+     0,
+     50020.0,
+     150.0,
+     3.6
+    ],
+    [
+     2.49,
+     50020.0,
+     150.0,
+     4.0
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "wall2": 1,
+    "ballistas": 1,
+    "built9": 400,
+    "built10": 2000,
+    "built11": 900,
+    "built12": 300,
+    "built13": 300,
+    "build13": 1.2,
+    "nightTint": [
+     0.8,
+     0.95,
+     0.85
+    ],
+    "wallDead": 1,
+    "candle12": 1
+   },
+   "night": 0.0,
+   "crowds": [
+    {
+     "kind": "elfelder",
+     "shape": "points",
+     "pts": [
+      [
+       50000.0,
+       80.0
+      ]
+     ],
+     "n": 1
+    },
+    {
+     "kind": "pguard",
+     "shape": "block",
+     "n": 10,
+     "x": 50000.0,
+     "y": 165.0,
+     "w": 110,
+     "h": 34
+    },
+    {
+     "kind": "zemo",
+     "shape": "points",
+     "pts": [
+      [
+       50070.0,
+       150.0
+      ]
+     ],
+     "n": 1
+    },
+    {
+     "kind": "elfc",
+     "shape": "arc",
+     "n": 30,
+     "cx": 50000.0,
+     "cy": -40.0,
+     "r": 175,
+     "a0": 0.0,
+     "a1": 6.283185307179586
+    }
+   ],
+   "labels": [
+    {
+     "x": 50070.0,
+     "y": 150.0,
+     "h": 30,
+     "text": "ZEMO",
+     "size": 14,
+     "t0": 0.4
+    }
+   ]
+  },
+  {
+   "t0": 51.3,
+   "t1": 52.45,
+   "cam": [
+    [
+     0,
+     50000.0,
+     -20.0,
+     1.9
+    ],
+    [
+     1.15,
+     50000.0,
+     -20.0,
+     2.2
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "wall2": 1,
+    "ballistas": 1,
+    "built9": 400,
+    "built10": 2000,
+    "built11": 900,
+    "built12": 300,
+    "built13": 300,
+    "build13": 1.2,
+    "nightTint": [
+     0.8,
+     0.95,
+     0.85
+    ],
+    "wallDead": 1,
+    "candle12": 1
+   },
+   "night": 0.0,
+   "crowds": [
+    {
+     "kind": "elfc",
+     "shape": "arc",
+     "n": 30,
+     "cx": 50000.0,
+     "cy": -40.0,
+     "r": 175,
+     "a0": 0.0,
+     "a1": 6.283185307179586
+    },
+    {
+     "kind": "elfc",
+     "shape": "arc",
+     "n": 22,
+     "cx": 50000.0,
+     "cy": -40.0,
+     "r": 128,
+     "a0": 0.25,
+     "a1": 6.033185307179586
+    },
+    {
+     "kind": "elfelder",
+     "shape": "points",
+     "pts": [
+      [
+       50000.0,
+       80.0
+      ]
+     ],
+     "n": 1
+    }
+   ],
+   "fx": [
+    {
+     "type": "lightning",
+     "t0": 0.15,
+     "dur": 0.8,
+     "x0": 49910.0,
+     "y0": 30.0,
+     "count": 2,
+     "every": 0.3,
+     "spread": 120
+    }
+   ]
+  },
+  {
+   "t0": 52.45,
+   "t1": 53.82,
+   "cam": [
+    [
+     0,
+     670.0,
+     795.0,
+     1.7
+    ],
+    [
+     1.37,
+     670.0,
+     795.0,
+     2.0
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "wall2": 1,
+    "ballistas": 1,
+    "built9": 400,
+    "built10": 2000,
+    "built11": 900,
+    "built12": 300,
+    "built13": 300,
+    "build13": 1.2,
+    "nightTint": [
+     1.0,
+     0.8,
+     0.58
+    ],
+    "wallDead": 1,
+    "candle12": 1
+   },
+   "night": 0.1
+  },
+  {
+   "t0": 53.82,
+   "t1": 55.81,
+   "cam": [
+    [
+     0,
+     3150.0,
+     -225,
+     3.6
+    ],
+    [
+     1.99,
+     3150.0,
+     -225,
+     4.0
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "wall2": 1,
+    "ballistas": 1,
+    "built9": 400,
+    "built10": 2000,
+    "built11": 900,
+    "built12": 300,
+    "built13": 300,
+    "build13": 1.2,
+    "nightTint": [
+     1.0,
+     0.8,
+     0.58
+    ],
+    "wallDead": 1,
+    "candle12": 1,
+    "forge13": 1
+   },
+   "night": 0.1,
+   "crowds": [
+    {
+     "kind": "dwarf",
+     "shape": "block",
+     "n": 9,
+     "x": 3140.0,
+     "y": -213,
+     "w": 80,
+     "h": 22
+    }
+   ]
+  },
+  {
+   "t0": 55.81,
+   "t1": 57.48,
+   "cam": [
+    [
+     0,
+     50000.0,
+     100.0,
+     4.4
+    ],
+    [
+     0.6,
+     50000.0,
+     100.0,
+     4.615568862275449,
+     "linear"
+    ],
+    [
+     0.74,
+     50000.0,
+     100.0,
+     5.1694371257485034,
+     "out"
+    ],
+    [
+     1.67,
+     50000.0,
+     100.0,
+     5.6000000000000005
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "wall2": 1,
+    "ballistas": 1,
+    "built9": 400,
+    "built10": 2000,
+    "built11": 900,
+    "built12": 300,
+    "built13": 300,
+    "build13": 1.2,
+    "nightTint": [
+     0.55,
+     0.62,
+     0.8
+    ],
+    "wallDead": 1,
+    "candle12": 1
+   },
+   "night": 0.45,
+   "crowds": [
+    {
+     "kind": "elfelder",
+     "shape": "points",
+     "pts": [
+      [
+       50000.0,
+       80.0
+      ]
+     ],
+     "n": 1
+    },
+    {
+     "kind": "pguard",
+     "shape": "block",
+     "n": 10,
+     "x": 50000.0,
+     "y": 165.0,
+     "w": 110,
+     "h": 34
+    },
+    {
+     "kind": "zemo",
+     "shape": "points",
+     "pts": [
+      [
+       50070.0,
+       150.0
+      ]
+     ],
+     "n": 1
+    }
+   ]
+  },
+  {
+   "t0": 57.48,
+   "t1": 61.89,
+   "cam": [
+    [
+     0,
+     50000.0,
+     20.0,
+     1.6
+    ],
+    [
+     4.41,
+     50000.0,
+     20.0,
+     1.75
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "wall2": 1,
+    "ballistas": 1,
+    "built9": 400,
+    "built10": 2000,
+    "built11": 900,
+    "built12": 300,
+    "built13": 300,
+    "build13": 1.2,
+    "nightTint": [
+     0.55,
+     0.62,
+     0.8
+    ],
+    "wallDead": 1,
+    "candle12": 1
+   },
+   "night": 0.55,
+   "crowds": [
+    {
+     "kind": "elfelder",
+     "shape": "points",
+     "pts": [
+      [
+       50000.0,
+       80.0
+      ]
+     ],
+     "n": 1
+    },
+    {
+     "kind": "pguard",
+     "shape": "block",
+     "n": 10,
+     "x": 50000.0,
+     "y": 165.0,
+     "w": 110,
+     "h": 34
+    }
+   ]
+  },
+  {
+   "t0": 61.89,
+   "t1": 69.0,
+   "cam": [
+    [
+     0,
+     2000,
+     -420,
+     0.2
+    ],
+    [
+     7.11,
+     2150,
+     -450,
+     0.17
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "wall2": 1,
+    "ballistas": 1,
+    "built9": 400,
+    "built10": 2000,
+    "built11": 900,
+    "built12": 300,
+    "built13": 300,
+    "build13": 1.2,
+    "nightTint": [
+     0.98,
+     0.72,
+     0.6
+    ],
+    "wallDead": 1,
+    "candle12": 1,
+    "flare13": 0.5
+   },
+   "night": 0.25
+  },
+  {
+   "t0": 69.0,
+   "t1": 70.7,
+   "cam": [
+    [
+     0,
+     3000.0,
+     -580.0,
+     0.6
+    ],
+    [
+     1.7,
+     3000.0,
+     -580.0,
+     0.55
+    ]
+   ],
+   "set": {
+    "wallStone": 1,
+    "founderStone": 1,
+    "forgeStone": 1,
+    "kitchenStone": 1,
+    "campStone": 1,
+    "clouds": 0.5,
+    "cathedral": 1,
+    "rose": 1,
+    "crushN": 113,
+    "print3": 1,
+    "built7": 900,
+    "built8": 600,
+    "lib": 1,
+    "glass": 1,
+    "tower": 1,
+    "scope": -0.9,
+    "doors": 1,
+    "runes": 1,
+    "wall2": 1,
+    "ballistas": 1,
+    "built9": 400,
+    "built10": 2000,
+    "built11": 900,
+    "built12": 300,
+    "built13": 300,
+    "build13": 1.2,
+    "nightTint": [
+     0.98,
+     0.72,
+     0.6
+    ],
+    "wallDead": 1,
+    "candle12": 1,
+    "flare13": 0.4
+   },
+   "night": 0.35,
+   "noHud": true
+  }
+ ],
+ "captions": [
+  {
+   "t0": 0.15,
+   "t1": 2.98,
+   "text": "*22,400* PEOPLE."
+  },
+  {
+   "t0": 2.98,
+   "t1": 4.31,
+   "text": "ONE *FOREST*."
+  },
+  {
+   "t0": 4.31,
+   "t1": 5.28,
+   "text": "AND TODAY..."
+  },
+  {
+   "t0": 5.28,
+   "t1": 7.57,
+   "text": "THEY BUILD A\nSCHOOL OF *MAGIC*!"
+  },
+  {
+   "t0": 7.61,
+   "t1": 9.52,
+   "text": "EVERY FOLLOWER\nGETS A *HOUSE*."
+  },
+  {
+   "t0": 9.52,
+   "t1": 11.47,
+   "text": "*200* NEW\nONES TODAY!"
+  },
+  {
+   "t0": 11.47,
+   "t1": 12.51,
+   "text": "AND THE\nTOP COMMENT"
+  },
+  {
+   "t0": 12.51,
+   "t1": 13.88,
+   "text": "DECIDES WHAT\nWE *BUILD*."
+  },
+  {
+   "t0": 13.92,
+   "t1": 16.11,
+   "text": "*86* LIKES."
+  },
+  {
+   "t0": 16.11,
+   "t1": 18.18,
+   "text": "\"BUILD THE\nBIGGEST *UNIVERSITY*..."
+  },
+  {
+   "t0": 18.18,
+   "t1": 20.31,
+   "text": "THAT TEACHES\nSUPREME *MAGIC*..."
+  },
+  {
+   "t0": 20.31,
+   "t1": 20.97,
+   "text": "WITH THE HELP"
+  },
+  {
+   "t0": 20.97,
+   "t1": 21.94,
+   "text": "OF THE *DWARVES*.\""
+  },
+  {
+   "t0": 21.94,
+   "t1": 22.77,
+   "text": "DONE."
+  },
+  {
+   "t0": 22.81,
+   "t1": 24.36,
+   "text": "EAST OF\nTHE *WALLS*."
+  },
+  {
+   "t0": 24.36,
+   "t1": 25.73,
+   "text": "THE *DWARVES* CAME"
+  },
+  {
+   "t0": 25.73,
+   "t1": 27.33,
+   "text": "WITH STONE\nAND FIRE."
+  },
+  {
+   "t0": 27.33,
+   "t1": 28.36,
+   "text": "TOWERS."
+  },
+  {
+   "t0": 28.36,
+   "t1": 29.35,
+   "text": "BRIDGES."
+  },
+  {
+   "t0": 29.35,
+   "t1": 31.04,
+   "text": "A DOME\nOF *GLASS*."
+  },
+  {
+   "t0": 31.04,
+   "t1": 32.12,
+   "text": "AND THE\n*OLD WIZARD*"
+  },
+  {
+   "t0": 32.12,
+   "t1": 33.79,
+   "text": "CAME DOWN\nFROM HIS MOUNTAIN..."
+  },
+  {
+   "t0": 33.79,
+   "t1": 34.87,
+   "text": "TO *TEACH*."
+  },
+  {
+   "t0": 34.91,
+   "t1": 36.27,
+   "text": "FIRST LESSON."
+  },
+  {
+   "t0": 36.27,
+   "t1": 37.2,
+   "text": "!FIRE!."
+  },
+  {
+   "t0": 37.2,
+   "t1": 38.03,
+   "text": "*ICE*."
+  },
+  {
+   "t0": 38.03,
+   "t1": 39.29,
+   "text": "!LIGHTNING!!"
+  },
+  {
+   "t0": 39.33,
+   "t1": 40.5,
+   "text": "FAR AWAY,"
+  },
+  {
+   "t0": 40.5,
+   "t1": 41.55,
+   "text": "*NORTH-EAST*..."
+  },
+  {
+   "t0": 41.55,
+   "t1": 42.89,
+   "text": "THE\n*PURPLE GUARD* STANDS"
+  },
+  {
+   "t0": 42.89,
+   "t1": 44.4,
+   "text": "IN THE\n*CITY OF THE ELVES*."
+  },
+  {
+   "t0": 44.4,
+   "t1": 46.11,
+   "text": "INSIDE THE\n*GREAT TREE*..."
+  },
+  {
+   "t0": 46.11,
+   "t1": 47.28,
+   "text": "ANOTHER *SCHOOL*."
+  },
+  {
+   "t0": 47.28,
+   "t1": 48.83,
+   "text": "OLDER THAN\nOUR WALLS."
+  },
+  {
+   "t0": 48.87,
+   "t1": 51.32,
+   "text": "THE ELVES AGREE\nTO *TEACH* US."
+  },
+  {
+   "t0": 51.32,
+   "t1": 52.47,
+   "text": "THEIR MAGIC..."
+  },
+  {
+   "t0": 52.47,
+   "t1": 53.84,
+   "text": "FOR OUR *LIBRARY*"
+  },
+  {
+   "t0": 53.84,
+   "t1": 55.83,
+   "text": "AND THE\nDWARVES' *TOOLS*."
+  },
+  {
+   "t0": 55.83,
+   "t1": 57.56,
+   "text": "BUT THEY\nWANT A !PRICE!."
+  },
+  {
+   "t0": 57.56,
+   "t1": 59.35,
+   "text": "\"THE DWARVES'\n*OLD BOOK*."
+  },
+  {
+   "t0": 59.35,
+   "t1": 60.3,
+   "text": "THE ONE\nWITH YOUR"
+  },
+  {
+   "t0": 60.3,
+   "t1": 61.91,
+   "text": "*VILLAGE* ON\nTHE LAST PAGE.\""
+  },
+  {
+   "t0": 61.95,
+   "t1": 65.24,
+   "text": "*21,241* OF US."
+  },
+  {
+   "t0": 65.24,
+   "t1": 66.79,
+   "text": "*87* DAYS LEFT."
+  },
+  {
+   "t0": 66.79,
+   "t1": 69.2,
+   "text": "FOLLOW... AND\nGET YOUR *HOUSE*!"
+  }
+ ],
+ "cards": [
+  {
+   "type": "stats",
+   "t0": 7.61,
+   "t1": 11.48,
+   "y": 300,
+   "head": "FOLLOWERS",
+   "count": 22400,
+   "roll": 1.4,
+   "line1": "21,241 VILLAGERS",
+   "line2": "21,805 HOUSES",
+   "pill": "1 FOLLOWER = 1 HOUSE"
+  },
+  {
+   "type": "mlc",
+   "t0": 11.61,
+   "t1": 13.82,
+   "y": 300,
+   "text": "A SCHOOL OF MAGIC"
+  },
+  {
+   "type": "comment",
+   "t0": 13.92,
+   "t1": 21.95,
+   "y": 330,
+   "user": "_0nlyforlrd",
+   "likes": 86,
+   "text": "build the biggest university ... and it teaches supreme magic with the help of dwarves ...",
+   "typeAt": 16.15,
+   "typing": 5.3
+  },
+  {
+   "type": "book",
+   "t0": 57.58,
+   "t1": 61.85,
+   "y": 405,
+   "flipEnd": 58.78,
+   "treesAt": 59.19,
+   "wallAt": 59.69,
+   "usAt": 60.59,
+   "dragonAt": 61.55
+  },
+  {
+   "type": "endcard",
+   "t0": 69.0,
+   "t1": 71.2,
+   "y": 330,
+   "text": "DAY 13",
+   "pill": "FOLLOW \u00b7 GET YOUR HOUSE"
+  }
+ ],
+ "flashes": [
+  [
+   0.02,
+   0.55
+  ],
+  [
+   6.91,
+   0.6
+  ],
+  [
+   21.98,
+   0.3
+  ],
+  [
+   30.55,
+   0.25
+  ],
+  [
+   36.69,
+   0.35
+  ],
+  [
+   38.09,
+   0.7
+  ],
+  [
+   46.12,
+   0.5
+  ]
+ ],
+ "fadeOut": 0.2,
+ "audio": {
+  "music": {
+   "bpm": 108,
+   "key": "D",
+   "sections": [
+    [
+     0,
+     "rise"
+    ],
+    [
+     7.55,
+     "build"
+    ],
+    [
+     22.75,
+     "build"
+    ],
+    [
+     34.85,
+     "battle"
+    ],
+    [
+     39.27,
+     "calm"
+    ],
+    [
+     55.81,
+     "sad"
+    ],
+    [
+     61.89,
+     "end"
+    ]
+   ]
+  },
+  "sfx": [
+   [
+    0.0,
+    "thunder"
+   ],
+   [
+    0.05,
+    "riser"
+   ],
+   [
+    3.02,
+    "whoosh"
+   ],
+   [
+    5.72,
+    "chime"
+   ],
+   [
+    6.89,
+    "thunder"
+   ],
+   [
+    7.55,
+    "whoosh"
+   ],
+   [
+    7.61,
+    "pops"
+   ],
+   [
+    8.51,
+    "chime"
+   ],
+   [
+    9.11,
+    "pops"
+   ],
+   [
+    9.81,
+    "pop"
+   ],
+   [
+    11.61,
+    "pop"
+   ],
+   [
+    13.86,
+    "whoosh"
+   ],
+   [
+    13.96,
+    "pop"
+   ],
+   [
+    16.15,
+    "creak"
+   ],
+   [
+    20.35,
+    "march"
+   ],
+   [
+    21.98,
+    "anvil"
+   ],
+   [
+    22.75,
+    "whoosh"
+   ],
+   [
+    22.81,
+    "whoosh"
+   ],
+   [
+    23.11,
+    "hammer"
+   ],
+   [
+    24.4,
+    "stone"
+   ],
+   [
+    25.1,
+    "anvil"
+   ],
+   [
+    25.8,
+    "hammer"
+   ],
+   [
+    26.4,
+    "fire"
+   ],
+   [
+    27.37,
+    "stone"
+   ],
+   [
+    27.67,
+    "boom"
+   ],
+   [
+    28.4,
+    "stone"
+   ],
+   [
+    28.7,
+    "clink"
+   ],
+   [
+    29.39,
+    "pour"
+   ],
+   [
+    29.99,
+    "chime"
+   ],
+   [
+    31.08,
+    "steps"
+   ],
+   [
+    31.28,
+    "bells"
+   ],
+   [
+    33.83,
+    "cheers"
+   ],
+   [
+    34.85,
+    "whoosh"
+   ],
+   [
+    34.91,
+    "bell"
+   ],
+   [
+    36.31,
+    "fire"
+   ],
+   [
+    36.66,
+    "boom"
+   ],
+   [
+    37.24,
+    "zap"
+   ],
+   [
+    37.44,
+    "clink"
+   ],
+   [
+    38.07,
+    "thunder"
+   ],
+   [
+    38.37,
+    "cheers"
+   ],
+   [
+    39.27,
+    "whoosh"
+   ],
+   [
+    39.33,
+    "whoosh"
+   ],
+   [
+    39.53,
+    "wind"
+   ],
+   [
+    41.59,
+    "march"
+   ],
+   [
+    42.39,
+    "chime"
+   ],
+   [
+    44.44,
+    "riser"
+   ],
+   [
+    46.15,
+    "bells"
+   ],
+   [
+    48.81,
+    "whoosh"
+   ],
+   [
+    48.87,
+    "chime"
+   ],
+   [
+    51.36,
+    "zap"
+   ],
+   [
+    52.51,
+    "door"
+   ],
+   [
+    53.88,
+    "anvil"
+   ],
+   [
+    54.38,
+    "hammer"
+   ],
+   [
+    55.87,
+    "hush"
+   ],
+   [
+    56.47,
+    "bell"
+   ],
+   [
+    57.6,
+    "creak"
+   ],
+   [
+    58.0,
+    "creak"
+   ],
+   [
+    60.59,
+    "tick"
+   ],
+   [
+    61.95,
+    "whoosh"
+   ],
+   [
+    65.53,
+    "tick"
+   ],
+   [
+    69.0,
+    "impact"
+   ],
+   [
+    70.67,
+    "cut"
+   ]
+  ],
+  "voice": [
+   [
+    "voice/tight-01.wav",
+    0.15
+   ],
+   [
+    "voice/tight-02.wav",
+    7.61
+   ],
+   [
+    "voice/tight-03.wav",
+    13.92
+   ],
+   [
+    "voice/tight-04.wav",
+    22.81
+   ],
+   [
+    "voice/tight-05.wav",
+    34.91
+   ],
+   [
+    "voice/tight-06.wav",
+    39.33
+   ],
+   [
+    "voice/tight-07.wav",
+    48.87
+   ],
+   [
+    "voice/tight-08.wav",
+    61.95
+   ]
+  ]
+ }
+}

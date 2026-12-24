@@ -1,0 +1,62 @@
+{
+ "TXT": {
+  "1": "my dungeon has a new last door it has five heads",
+  "2": "kyle albert wanted a giant hydra guarding the last room before my heart done",
+  "3": "and roman on tiktok wanted a blood witch with a ritual room",
+  "4": "new here i'm zero you build my dungeon one follower one x p one top comment one build",
+  "5": "zero new followers again but twelve of you shared that's a hundred new skeleton",
+  "6": "you passed my test you're in",
+  "7": "then look in your orb at your door",
+  "8": "everyone who died in your dungeon is coming back",
+  "9": "how many",
+  "10": "all of them i came to warn you",
+  "11": "tomorrow night they reach my door do i fight them or let them in",
+  "12": "new here follow tomorrow you decide"
+ },
+ "SRC": {
+  "1": [
+   "H",
+   0
+  ],
+  "2": [
+   "H",
+   1
+  ],
+  "3": [
+   "H",
+   2
+  ],
+  "5": [
+   "H",
+   3
+  ],
+  "6": [
+   "H",
+   4
+  ],
+  "9": [
+   "H",
+   5
+  ],
+  "11": [
+   "H",
+   6
+  ],
+  "7": [
+   "S",
+   0
+  ],
+  "8": [
+   "S",
+   1
+  ],
+  "10": [
+   "S",
+   2
+  ]
+ },
+ "REUSE": {
+  "4": "dungeon15/voice/take-02.wav",
+  "12": "dungeon15/voice/take-10.wav"
+ }
+}

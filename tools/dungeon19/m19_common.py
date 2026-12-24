@@ -1,0 +1,96 @@
+
+# ------------------------------------------------------------------ Day 12 helpers: the 5 % zoom, the speakers
+import re as _re
+Z5 = 1.05
+_scut = scut
+def scut(t0, t1, X, Y, Z, sx, sy, z0, z1, *a, **kw): return _scut(t0, t1, X, Y, Z, sx, sy, z0 * Z5, z1 * Z5, *a, **kw)
+_capt = capt
+SPK = {'H': ('#ffffff', None), 'Z': ('#c9a6ff', 'ZERO'), 'ST': ('#f4ecd0', 'THE STRANGER'), 'W': ('#d6c4ff', 'THE WIZARD')}
+def capt(k, groups, who='H'):
+    fix = lambda x: _re.sub(r'([*!])([^*!]+?)\1', lambda m: ' '.join(m.group(1) + w + m.group(1) for w in m.group(2).split()), x)
+    n0 = len(caps); _capt(k, [(fix(t), n) for t, n in groups]); col, tag = SPK[who]
+    for c in caps[n0:]:
+        c['col'] = col
+        if tag: c['who'] = tag
+
+# ------------------------------------------------------------------ the chamber of the Heart, as Day 13 left it (One awake on Zero's shoulder, the six torches lit)
+HZF = round(-39.18 - 9.4, 2); EGG = [-45.9, -1.6, HZF]
+HEARTS = M(BASE10, FG1, ZERO, SH, fgB=1, fgDw=0, fgFire=0.6, mtB=1, mtDw=1, mtFire=1, zx=-47.6, zy=-0.9, zz=HZF, zf=1)
+ZC = (-47.4, -0.9, HZF + 1.1)                                                          # Zero, close
+RING = (-47.0, -2.4, HZF + 1.2)                                                        # the chamber: the Heart, Zero, the spirits
+TQ = [[-46.9, -4.2, HZF], [-48.4, -4.9, HZF], [-50.3, -5.2, HZF], [-52.0, -4.6, HZF], [-52.6, -2.9, HZF], [-51.9, -1.2, HZF]]
+CARVE = [HC[0] + 0.95, HC[1] + 0.95, HZF + 0.35]
+LIT = M(HEARTS, egA=0, htB=1, htT=3.5, egGlow=1, kx=EGG[0] + 0.95, ky=EGG[1], kz=EGG[2] + 0.9, spB=1, spK=1, crB=1, bdSh=1, bdSleep=0, bdLook=1,
+        torch13=[v for q in TQ for v in q], carveP=CARVE, trq13=len(TQ), dark13=0.25)
+
+# ------------------------------------------------------------------ the surface: the cave frame (sx across the mouth, d toward us, h up), the gate (engine/parts/dungeon_gate.js)
+q_ = 0.70710678
+def GW(sx, d, h=0.0): return (round(-11.5 + q_ * (sx + d), 3), round(-11.5 + q_ * (d - sx), 3), h)
+ZTOP = GW(0, 1.75, 6.8)                                                                 # Zero on the wall of the gate, between the merlons
+ZGRD = GW(1.4, 3.6, 0.0)
+def surf(zp=ZTOP, **kw):                                                                # the surface at night; Zero (One on his shoulder, the crown of blue fire) at zp
+    return M(LIT, dict(gtOn=1, gcP=None, spB=0, htB=0, egA=0, egNest=0, egCrater=0, egP=[zp[0], zp[1], 0.0], bdP=list(zp), bdSh=1, bdLook=1, crB=1,
+                       zx=zp[0], zy=zp[1], zz=zp[2], zf=1, dgMoon=0.8, torch13=None, trq13=None, dark13=0, carveP=None), kw)
+GATE = dict(gtB=1, gtDoor=1, gtFire=1, gdA=1)
+GWIDE = GW(0, 4.6, 3.0)                                                                 # the gate and its avenue
+PCOL = '#ffd43b'
+# ------------------------------------------------------------------ Day 15: the acid cavern under the Heart room (engine/parts/dungeon_acid.js), the lever, the portals
+ZF = round(HZF - 11.2, 2)                                                               # the floor of the cavern
+TRAP = (-52.3, -3.15)                                                                   # the trap door, under the portal
+LEVER = (-50.8, -0.95)
+ZLEV = (-50.55, -1.85, HZF)                                                             # Zero at the lever: behind it, so its arm and its red knob stay in front of him
+ACC = (TRAP[0], TRAP[1], ZF + 1.4)                                                      # the trap door, close
+ACW = (-52.3, -2.6, ZF + 2.6)                                                           # the cavern
+VERT = (-51.55, -2.05, round((HZF + ZF) / 2 + 0.9, 2))                                  # the lever above, the trap door below: one vertical frame
+LEVC = (-50.7, -1.3, HZF + 0.95)                                                        # the lever and Zero, close
+DONE = dict(acB=1, lvOn=1)
+def atLever(**kw): return M(LIT, DONE, dict(zx=ZLEV[0], zy=ZLEV[1], zz=ZLEV[2], zf=-1), kw)
+# ------------------------------------------------------------------ Day 16: the dark golem, the swap, the lock, the scrying orb (engine/parts/dungeon_orb.js)
+DKP = (-58.2, -3.15)                                                                    # the dark golem, on the left ledge, at the start of the bridge
+AHP = (-50.9, -1.75)                                                                    # the stranger at the lever
+ORB = (-46.35, -0.55)                                                                   # the scrying orb
+ZHOME = (-47.6, -0.9, HZF)                                                              # Zero's own place in the Heart room
+BDF = [-49.6, -2.6, HZF]                                                                # One, on the floor, staring at the stranger
+LEVH = (-51.1, -1.15, HZF + 1.15)                                                       # the hand on the knob, close
+LOCKC = (-50.75, -0.59, HZF + 0.06)                                                     # the padlock, close
+AHC = (-50.85, -1.45, HZF + 1.05)                                                       # the stranger at the lever and the padlock
+GOLC = (-56.4, -3.1, ZF + 1.5)                                                          # the ledge where the golem rises, the bridge
+ORBM = (-47.2, -1.0, HZF + 1.1)                                                         # Zero, the place of the orb
+ORBC = (ORB[0], ORB[1], HZF + 1.55)                                                     # the orb, close
+G1 = surf(ZTOP, **GATE, spG=1, gdFill=1, gdDraw=1)
+DARK = dict(dkA=1)                                                                       # Day 17: the dark golem stands guard
+KEEP = dict(lvLock=1, acPort=1)                                                         # the padlock is on the lever from the start (it is seen before it is explained)
+ONTRAP = lambda **kw: M(atLever(), DARK, KEEP, dict(asA=1, asH=0, asHands=0.25), kw)          # Day 15's last frame: the stranger on the trap door, Zero at the lever
+SWAP = M(LIT, DONE, DARK, KEEP, dict(zx=ZLEV[0], zy=ZLEV[1], zz=ZLEV[2], zf=-1, zpop=0, crB=0, bdSh=0, bdP=BDF, bdF=-1, bdLook=0, azA=1, azH=0, azF=-1, azLookY=1, ahA=1, ahRk=1, asA=0))
+# ------------------------------------------------------------------ Day 17: the hydra, the blood witch, the new skeleton, the march (engine/parts/dungeon_hydra.js)
+HYC = (-37.4, -2.0, HZF + 3.4)                                                          # the hydra, close
+HYW = (-37.6, -3.0, HZF + 2.8)                                                          # the hydra's room
+TWO = (-40.2, -3.0, HZF + 2.4)                                                          # the Heart room and the hydra's room side by side
+WRC = (-37.6, -3.0, ZF + 1.8)                                                           # the ritual room
+SKC = (-45.3, -2.2, HZF + 1.1)                                                          # the new skeleton
+ZST = (-49.2, -1.4, HZF + 1.1)                                                          # Zero and the stranger
+ALL17 = (-40.5, -3.0, HZF - 3.8)                                                        # the whole new wing: the Heart, the hydra, the acid, the ritual room
+HOME17 = M(SWAP, dict(zx=ZHOME[0], zy=ZHOME[1], zz=ZHOME[2], zf=-1, zpop=1, crB=1, bdSh=1, azA=0, ahA=1, ahRk=0, orA=1, orGlow=1, orV=4, orFlash=0, lvGlow=0.5))
+BUILT = dict(hyB=1, hyA=1, wrB=1, wwA=1, wwCast=0.4)
+OUT17 = lambda **kw: M(surf(ZTOP), GATE, dict(spG=1, gdFill=1, gdDraw=1, gdMine=1, dgMoon=0.7, gtPortal=1, zpop=0, crB=0, bdA=0, mrA=1), kw)   # outside: the gate at night, the dead players walking to it
+# ------------------------------------------------------------------ Day 18: the worm, the gold dragon, the red key (engine/parts/dungeon_worm.js)
+WTP = [[-23.5, -43.0], [-27.8, -46.6], [-29.4, -52.2], [-29.6, -59.0], [-31.4, -64.4], [-39.0, -65.6], [-47.5, -65.2], [-53.2, -67.0], [-53.6, -70.6], [-52.0, -73.2]]
+def wtPath(u):
+    L = [math.hypot(b_[0] - a_[0], b_[1] - a_[1]) for a_, b_ in zip(WTP, WTP[1:])]; s_ = max(0, min(1, u)) * sum(L)
+    for i, l_ in enumerate(L):
+        if s_ <= l_ or i == len(L) - 1: f_ = max(0, min(1, s_ / l_)); return (WTP[i][0] + (WTP[i + 1][0] - WTP[i][0]) * f_, WTP[i][1] + (WTP[i + 1][1] - WTP[i][1]) * f_)
+        s_ -= l_
+DEEP = dict(dgZB=-102)
+CAVE = (-49.0, -3.0, -79.6)                                                              # the gold cave
+TUN = (-40.0, -3.0, -58.0)                                                               # the tunnel, the rooms around it
+NOW18 = M(HOME17, BUILT, DEEP, nsk=1, wtB=1, dcB=1, drA=1, drSm=0.5)
+OUT18 = lambda **kw: M(surf(ZTOP), GATE, DEEP, dict(spG=1, gdFill=1, gdDraw=1, gdMine=1, gdWhite=1, dgMoon=0.6, gtPortal=1, zpop=0, crB=0, bdA=0, mrA=0, l8A=1), kw)
+GATEW = GW(0, 6.0, 3.0)                                                                  # the gate, the line, the worm
+# ------------------------------------------------------------------ Day 19: the ghost, the wizard's tower, the winged cat, the red key (engine/parts/dungeon_ghost.js)
+OUT19 = lambda **kw: M(surf(ZTOP), GATE, DEEP, dict(spG=1, gdFill=1, gdDraw=1, gdMine=1, gdWhite=1, dgMoon=0.6, gtPortal=1, mrA=0, l8A=0, wsA=0), kw)
+TOWER = dict(wzB=1, wzA=1, ctA=1)
+KEYW = GW(0, 12.5, 2.6)                                                                  # the man with the key, the ghost
+TWR = GW(-3.0, 5.0, 4.6)                                                                 # the tower beside the gate
+TWC = GW(-6.0, 6.2, 5.0)                                                                 # the wizard in his window, close
+ZWALL = GW(0, 1.75, 7.6)                                                                 # Zero on the wall, close
+CATP = GW(-5.0, 5.8, 5.6)                                                                # the cat on the balcony (for its bubble)
