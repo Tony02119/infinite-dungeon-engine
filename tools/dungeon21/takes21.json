@@ -1,0 +1,67 @@
+{
+ "TXT": {
+  "1": "something is inside my egg and it's not a dragon",
+  "2": "batfreak on instagram says the egg holds a sealed anti hero and when it hatches the dungeon champion is free",
+  "3": "and ed on tiktok gave him a name half goblin half dragon minus",
+  "4": "zero and minus i like him already",
+  "5": "new here i'm zero every like and every follow makes me stronger the top comment builds my dungeon",
+  "6": "a hundred sixty two likes one thousand thirty one x p",
+  "7": "but the legendary hero didn't wait tonight he sent a thief for my egg",
+  "8": "no torch no sound past the bell all the way down",
+  "9": "he touched the incubator and the egg woke up",
+  "10": "minus isn't even born yet and he still burned him to ash",
+  "11": "two days left the egg hatches the hero arrives same day",
+  "12": "so who wins minus or the legendary hero you decide the most liked comment wins",
+  "13": "new here follow tomorrow you decide"
+ },
+ "SRC": {
+  "1": [
+   "H",
+   0
+  ],
+  "2": [
+   "H",
+   1
+  ],
+  "3": [
+   "H",
+   2
+  ],
+  "4": [
+   "H",
+   3
+  ],
+  "6": [
+   "H",
+   4
+  ],
+  "7": [
+   "H",
+   5
+  ],
+  "8": [
+   "H",
+   6
+  ],
+  "9": [
+   "H",
+   7
+  ],
+  "10": [
+   "H",
+   8
+  ],
+  "11": [
+   "H",
+   9
+  ],
+  "12": [
+   "H",
+   10
+  ]
+ },
+ "REUSE": {
+  "5": "dungeon18/voice/take-04.wav",
+  "13": "dungeon15/voice/take-10.wav"
+ }
+}

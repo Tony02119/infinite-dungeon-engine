@@ -100,10 +100,11 @@ function dgGoldEgg20(P, o) {
   if (cr > 0.01) { const C = [[0.04, -1.45], [-0.04, -1.26], [0.1, -1.12], [-0.02, -0.96], [0.12, -0.8], [0.02, -0.64], [0.1, -0.5]], n = Math.max(2, Math.ceil(C.length * cr));
     ctx.beginPath(); C.slice(0, n).forEach((q, i) => i ? ctx.lineTo(q[0], q[1]) : ctx.moveTo(q[0], q[1])); ctx.strokeStyle = 'rgba(40,20,4,0.95)'; ctx.lineWidth = 0.07; ctx.stroke(); ctx.strokeStyle = `rgba(255,255,230,${0.5 + 0.5 * lt})`; ctx.lineWidth = 0.03; ctx.stroke();
     if (cr > 0.5) { ctx.beginPath(); ctx.moveTo(0.1, -1.12); ctx.lineTo(0.3, -1.06); ctx.lineTo(0.38, -0.92); ctx.moveTo(-0.02, -0.96); ctx.lineTo(-0.22, -0.9); ctx.lineTo(-0.3, -0.76); ctx.moveTo(0.02, -0.64); ctx.lineTo(-0.2, -0.56); ctx.strokeStyle = 'rgba(40,20,4,0.9)'; ctx.lineWidth = 0.05; ctx.stroke(); ctx.strokeStyle = `rgba(255,255,230,${0.5 + 0.5 * lt})`; ctx.lineWidth = 0.022; ctx.stroke(); } }
+  if (typeof dgMinusX21 === 'function') dgMinusX21({ xr: o.xr, eye: o.eye, mark: o.mark, t });
   ctx.fillStyle = 'rgba(255,255,255,0.3)'; ctx.beginPath(); ctx.ellipse(-0.22, -1.05, 0.08, 0.24, 0.35, 0, 7); ctx.fill();
   ctx.restore(); dgEggPath(); ctx.strokeStyle = DGINK; ctx.lineWidth = 0.035; ctx.stroke(); ctx.restore();
   const mid = ip(P[0], P[1], P[2] + 0.8 * k);
-  dgEmitC(o.clip, () => { glow16(mid, s * (1.6 + 1.0 * lt), '255,210,90', 0.25 + 0.25 * lt);
+  dgEmitC(o.clip, () => { glow16(mid, s * (1.6 + 1.0 * lt), '255,210,90', (0.25 + 0.25 * lt) * (1 - 0.8 * clamp(o.xr || 0)));
     if (lt > 0.02) { ctx.save(); ctx.globalCompositeOperation = 'lighter'; const top = ip(P[0], P[1], P[2] + 1.1 * k); for (let i = 0; i < 7; i++) { const an = -PI / 2 + (i - 3) * 0.32 + 0.05 * Math.sin(t * 2 + i), L = s * (2.2 + 1.4 * hash(i, 9771)) * lt;
       ctx.beginPath(); ctx.moveTo(top[0], top[1]); ctx.lineTo(top[0] + Math.cos(an - 0.05) * L, top[1] + Math.sin(an - 0.05) * L); ctx.lineTo(top[0] + Math.cos(an + 0.05) * L, top[1] + Math.sin(an + 0.05) * L); ctx.closePath(); ctx.fillStyle = `rgba(255,240,170,${0.32 * lt})`; ctx.fill(); } ctx.restore(); } });
   dgLight(mid, IS * (6 + 4 * lt), [255, 200, 90], 0.5 + 0.25 * lt, o.lclip);
@@ -135,14 +136,16 @@ function dgDome20(I, t, gl, clipS) {
   dgLight([top[0], top[1] - Hd * 0.4], IS * (5 + 5 * gl), [120, 220, 255], 0.4 + 0.5 * gl, [clipS]);
 }
 function dgRooms20(t) {
-  if (clamp(sv('dcB', 0)) < 0.99) return; const ib = clamp(sv('inB', 0)), ga = clamp(sv('geA', 0)); if (ib <= 0.01 && ga <= 0.01) return;
+  if (clamp(sv('dcB', 0)) < 0.99) return; const ib = clamp(sv('inB', 0)), ga = clamp(sv('geA', 0)); if (ib <= 0.01 && ga <= 0.01 && clamp(sv('thA', 0)) <= 0.01) return;
   const A = DGDC, clipS = dgScreen(dgArchClip17(A, 1.8)), gi = fgE3(clamp(sv('geIn', 0))), gl = clamp(sv('inGlow', 0));
   ctx.save(); ipath(clipS); ctx.clip();
   const I = dgIncubator20(t, ib, gl, clipS);
   const E0 = [DRP[0] - 0.3, DRP[1] + 0.4, A.zf + 1.55], E1 = [INC[0], INC[1], A.zf + 0.8 + 0.08 * Math.sin(t * 2.2)];
   if (ga > 0.01) { const P = [lerp(E0[0], E1[0], gi), lerp(E0[1], E1[1], gi), lerp(E0[2], E1[2], gi) + 3.2 * Math.sin(PI * gi)];
     if (gi > 0.01 && gi < 0.99) dgEmitC(clipS, () => { const a_ = ip(...E0), b_ = ip(P[0], P[1], P[2] + 0.7); ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.beginPath(); ctx.moveTo(a_[0], a_[1]); ctx.quadraticCurveTo((a_[0] + b_[0]) / 2, b_[1] - IS * 2, b_[0], b_[1]); ctx.strokeStyle = 'rgba(140,230,255,0.6)'; ctx.lineWidth = Math.max(1, IS * 0.18); ctx.stroke(); ctx.restore(); });
-    dgGoldEgg20(P, { t, a: ga, s: 0.95, crack: sv('geCr', 0), light: sv('geLt', 0), wob: sv('geWob', 0), clip: clipS, lclip: [clipS] }); }
+    dgGoldEgg20(P, { t, a: ga, s: 0.95, crack: sv('geCr', 0), light: sv('geLt', 0), wob: sv('geWob', 0), clip: clipS, lclip: [clipS], xr: sv('mnX', 0), eye: sv('mnEye', 0), mark: sv('mnKey', 0) });
+    if (typeof dgMinusFx21 === 'function') dgMinusFx21(t, P, 0.95, clipS); }
   dgDome20(I, t, gl, clipS);
+  if (typeof dgThiefCave21 === 'function') dgThiefCave21(t, clipS);
   ctx.restore();
 }

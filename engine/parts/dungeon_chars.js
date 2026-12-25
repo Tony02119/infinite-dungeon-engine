@@ -142,7 +142,7 @@ function dgHero(kind, P, o) {
       // bow arm (back) and torch arm (front)
       const draw = sa; ctx.beginPath(); ctx.arc(lerp(-0.34, 0.5, draw), lerp(-1.0, -1.08, draw), 0.5, lerp(-1.1, -PI / 2 + 0.2 - 0.9, draw), lerp(1.1, PI / 2 - 0.2 - 0.6, draw)); ctx.strokeStyle = DGINK; ctx.lineWidth = 0.075; ctx.stroke(); ctx.strokeStyle = '#8a5a34'; ctx.lineWidth = 0.045; ctx.stroke();
       const hx = lerp(0.36 - sw * 0.5, 0.4, draw), hy = lerp(-0.98, -1.1, draw); dgLimb(0.2, -1.16, hx, hy, 0.11, AC.tunic); ctx.beginPath(); ctx.arc(hx, hy, 0.065, 0, 7); dgBlobF('#e2b28c'); hand = [hx, hy];
-      if (draw < 0.2) { dgLimb(hx, hy + 0.06, hx + 0.05, hy - 0.42, 0.05, '#6a4a30'); tip = [hx + 0.05, hy - 0.46]; }
+      if (draw < 0.2 && !o.noTorch) { dgLimb(hx, hy + 0.06, hx + 0.05, hy - 0.42, 0.05, '#6a4a30'); tip = [hx + 0.05, hy - 0.46]; }
       // head in a hood
       ctx.beginPath(); ctx.moveTo(-0.3, -1.3); ctx.bezierCurveTo(-0.36, -1.82, 0.2, -1.92, 0.3, -1.5); ctx.bezierCurveTo(0.32, -1.36, 0.2, -1.26, -0.3, -1.3); ctx.closePath(); dgBlobF(AC.hood);
       ctx.beginPath(); ctx.ellipse(0.06, -1.5, 0.2, 0.19, 0, 0, 2 * PI); dgBlobF('#e2b28c', 0.022); for (const ex of [0.02, 0.16]) { ctx.beginPath(); ctx.ellipse(ex, -1.51, 0.022, 0.03 * (1 + 0.6 * fear), 0, 0, 2 * PI); ctx.fillStyle = '#1a1210'; ctx.fill(); }

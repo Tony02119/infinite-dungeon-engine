@@ -382,3 +382,9 @@ Deux gagnants : **@gedits710** sur Instagram (armurerie magique : armures anti-m
 - Musique : `tools/sea1/shanty.py` (chant de marins en 6/8, accordéon, contrebasse, tapes de pieds, mains, violon ; sections hook, build, battle, silence, sad, end). Son : `tools/sea1/sound_sea1.py` (bruitages groan, wave, splash, squelch, drip), `mix_sea1.sh`.
 - Voix : `takes_sea1.json`, `prep_sea1.py <dossier du MP3>` (un seul MP3 d'Adam avec les 9 répliques), `align_sea1.py episodes/sea1/voice`. `fake_words.py` : des temps provisoires tant que le MP3 n'est pas là.
 - Montage : `tools/make_sea1.py` (assemblé par `tools/sea1/assemble_sea1.py` à partir de `s1_body.py`, `s1_common.py`, `s1_shots.py`, `s1_tail.py` et des blocs du donjon `tools/dungeon19/m19_common.py`). Essais : `tools/sea1/sea_test.py`, `tools/sea1/blast_test.py`. Couverture : `tools/cover_sea1.py`.
+
+## Infinite Dungeon · Jour 21 · « Minus » (25 déc. 2026)
+- Votes : Instagram @batfreak22 (27 likes) un anti-héros scellé dans l'œuf, libéré à l'éclosion ; TikTok ED (2 likes, aimé par le créateur) un demi-gobelin demi-dragon nommé Minus. Pas de construction (BUILDS reste 25). 0 nouvel abonné. 162 likes → 1 031 / 2 000 XP. Héros légendaire : 2 jours.
+- Moteur : `engine/parts/dungeon_minus.js` (mnX radiographie de Minus dans l'œuf, mnEye, mnKey indice, mnSeal anneaux, mnBl rayon de feu 0→1 = impulsion, thA/thG/thC/thT/thBurn le voleur). `dgHero(..., {noTorch: 1})` retire la torche de l'archer.
+- Commandes : `python3 -I tools/dungeon21/prep21.py <dossier mp3>` → `align21.py episodes/dungeon21/voice` → `assemble21.py` → `make_dungeon21.py` → `node engine/render.js video episodes/dungeon21/episode.json out/dungeon21/video.mp4 2` (3,5 min) → `bash tools/dungeon21/mix21.sh` → `python3 -I tools/cover_dungeon21.py`.
+- Résultat : 70,5 s, −14,0 LUFS, pic −1,4 dB. Spectacle 47,6 s (rayon) / 50,5 s (cendres). Indice : trou de serrure rouge sur la poitrine de Minus, 52,4–52,9 s.

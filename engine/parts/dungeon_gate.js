@@ -210,5 +210,6 @@ function dgTopG(t) {
   if (typeof dgTopG19 === 'function') for (const a of dgTopG19(t)) out.push(a);
   if (typeof dgTopG20 === 'function') for (const a of dgTopG20(t)) out.push(a);
   if (typeof dgTopB20 === 'function') for (const a of dgTopB20(t)) out.push(a);
+  if (typeof dgTopM21 === 'function') for (const a of dgTopM21(t)) out.push(a);
   return out;
 }

@@ -7364,7 +7364,7 @@ function dgHero(kind, P, o) {
       // bow arm (back) and torch arm (front)
       const draw = sa; ctx.beginPath(); ctx.arc(lerp(-0.34, 0.5, draw), lerp(-1.0, -1.08, draw), 0.5, lerp(-1.1, -PI / 2 + 0.2 - 0.9, draw), lerp(1.1, PI / 2 - 0.2 - 0.6, draw)); ctx.strokeStyle = DGINK; ctx.lineWidth = 0.075; ctx.stroke(); ctx.strokeStyle = '#8a5a34'; ctx.lineWidth = 0.045; ctx.stroke();
       const hx = lerp(0.36 - sw * 0.5, 0.4, draw), hy = lerp(-0.98, -1.1, draw); dgLimb(0.2, -1.16, hx, hy, 0.11, AC.tunic); ctx.beginPath(); ctx.arc(hx, hy, 0.065, 0, 7); dgBlobF('#e2b28c'); hand = [hx, hy];
-      if (draw < 0.2) { dgLimb(hx, hy + 0.06, hx + 0.05, hy - 0.42, 0.05, '#6a4a30'); tip = [hx + 0.05, hy - 0.46]; }
+      if (draw < 0.2 && !o.noTorch) { dgLimb(hx, hy + 0.06, hx + 0.05, hy - 0.42, 0.05, '#6a4a30'); tip = [hx + 0.05, hy - 0.46]; }
       // head in a hood
       ctx.beginPath(); ctx.moveTo(-0.3, -1.3); ctx.bezierCurveTo(-0.36, -1.82, 0.2, -1.92, 0.3, -1.5); ctx.bezierCurveTo(0.32, -1.36, 0.2, -1.26, -0.3, -1.3); ctx.closePath(); dgBlobF(AC.hood);
       ctx.beginPath(); ctx.ellipse(0.06, -1.5, 0.2, 0.19, 0, 0, 2 * PI); dgBlobF('#e2b28c', 0.022); for (const ex of [0.02, 0.16]) { ctx.beginPath(); ctx.ellipse(ex, -1.51, 0.022, 0.03 * (1 + 0.6 * fear), 0, 0, 2 * PI); ctx.fillStyle = '#1a1210'; ctx.fill(); }
@@ -9925,6 +9925,7 @@ function dgTopG(t) {
   if (typeof dgTopG19 === 'function') for (const a of dgTopG19(t)) out.push(a);
   if (typeof dgTopG20 === 'function') for (const a of dgTopG20(t)) out.push(a);
   if (typeof dgTopB20 === 'function') for (const a of dgTopB20(t)) out.push(a);
+  if (typeof dgTopM21 === 'function') for (const a of dgTopM21(t)) out.push(a);
   return out;
 }
 
@@ -10711,10 +10712,11 @@ function dgGoldEgg20(P, o) {
   if (cr > 0.01) { const C = [[0.04, -1.45], [-0.04, -1.26], [0.1, -1.12], [-0.02, -0.96], [0.12, -0.8], [0.02, -0.64], [0.1, -0.5]], n = Math.max(2, Math.ceil(C.length * cr));
     ctx.beginPath(); C.slice(0, n).forEach((q, i) => i ? ctx.lineTo(q[0], q[1]) : ctx.moveTo(q[0], q[1])); ctx.strokeStyle = 'rgba(40,20,4,0.95)'; ctx.lineWidth = 0.07; ctx.stroke(); ctx.strokeStyle = `rgba(255,255,230,${0.5 + 0.5 * lt})`; ctx.lineWidth = 0.03; ctx.stroke();
     if (cr > 0.5) { ctx.beginPath(); ctx.moveTo(0.1, -1.12); ctx.lineTo(0.3, -1.06); ctx.lineTo(0.38, -0.92); ctx.moveTo(-0.02, -0.96); ctx.lineTo(-0.22, -0.9); ctx.lineTo(-0.3, -0.76); ctx.moveTo(0.02, -0.64); ctx.lineTo(-0.2, -0.56); ctx.strokeStyle = 'rgba(40,20,4,0.9)'; ctx.lineWidth = 0.05; ctx.stroke(); ctx.strokeStyle = `rgba(255,255,230,${0.5 + 0.5 * lt})`; ctx.lineWidth = 0.022; ctx.stroke(); } }
+  if (typeof dgMinusX21 === 'function') dgMinusX21({ xr: o.xr, eye: o.eye, mark: o.mark, t });
   ctx.fillStyle = 'rgba(255,255,255,0.3)'; ctx.beginPath(); ctx.ellipse(-0.22, -1.05, 0.08, 0.24, 0.35, 0, 7); ctx.fill();
   ctx.restore(); dgEggPath(); ctx.strokeStyle = DGINK; ctx.lineWidth = 0.035; ctx.stroke(); ctx.restore();
   const mid = ip(P[0], P[1], P[2] + 0.8 * k);
-  dgEmitC(o.clip, () => { glow16(mid, s * (1.6 + 1.0 * lt), '255,210,90', 0.25 + 0.25 * lt);
+  dgEmitC(o.clip, () => { glow16(mid, s * (1.6 + 1.0 * lt), '255,210,90', (0.25 + 0.25 * lt) * (1 - 0.8 * clamp(o.xr || 0)));
     if (lt > 0.02) { ctx.save(); ctx.globalCompositeOperation = 'lighter'; const top = ip(P[0], P[1], P[2] + 1.1 * k); for (let i = 0; i < 7; i++) { const an = -PI / 2 + (i - 3) * 0.32 + 0.05 * Math.sin(t * 2 + i), L = s * (2.2 + 1.4 * hash(i, 9771)) * lt;
       ctx.beginPath(); ctx.moveTo(top[0], top[1]); ctx.lineTo(top[0] + Math.cos(an - 0.05) * L, top[1] + Math.sin(an - 0.05) * L); ctx.lineTo(top[0] + Math.cos(an + 0.05) * L, top[1] + Math.sin(an + 0.05) * L); ctx.closePath(); ctx.fillStyle = `rgba(255,240,170,${0.32 * lt})`; ctx.fill(); } ctx.restore(); } });
   dgLight(mid, IS * (6 + 4 * lt), [255, 200, 90], 0.5 + 0.25 * lt, o.lclip);
@@ -10746,16 +10748,85 @@ function dgDome20(I, t, gl, clipS) {
   dgLight([top[0], top[1] - Hd * 0.4], IS * (5 + 5 * gl), [120, 220, 255], 0.4 + 0.5 * gl, [clipS]);
 }
 function dgRooms20(t) {
-  if (clamp(sv('dcB', 0)) < 0.99) return; const ib = clamp(sv('inB', 0)), ga = clamp(sv('geA', 0)); if (ib <= 0.01 && ga <= 0.01) return;
+  if (clamp(sv('dcB', 0)) < 0.99) return; const ib = clamp(sv('inB', 0)), ga = clamp(sv('geA', 0)); if (ib <= 0.01 && ga <= 0.01 && clamp(sv('thA', 0)) <= 0.01) return;
   const A = DGDC, clipS = dgScreen(dgArchClip17(A, 1.8)), gi = fgE3(clamp(sv('geIn', 0))), gl = clamp(sv('inGlow', 0));
   ctx.save(); ipath(clipS); ctx.clip();
   const I = dgIncubator20(t, ib, gl, clipS);
   const E0 = [DRP[0] - 0.3, DRP[1] + 0.4, A.zf + 1.55], E1 = [INC[0], INC[1], A.zf + 0.8 + 0.08 * Math.sin(t * 2.2)];
   if (ga > 0.01) { const P = [lerp(E0[0], E1[0], gi), lerp(E0[1], E1[1], gi), lerp(E0[2], E1[2], gi) + 3.2 * Math.sin(PI * gi)];
     if (gi > 0.01 && gi < 0.99) dgEmitC(clipS, () => { const a_ = ip(...E0), b_ = ip(P[0], P[1], P[2] + 0.7); ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.beginPath(); ctx.moveTo(a_[0], a_[1]); ctx.quadraticCurveTo((a_[0] + b_[0]) / 2, b_[1] - IS * 2, b_[0], b_[1]); ctx.strokeStyle = 'rgba(140,230,255,0.6)'; ctx.lineWidth = Math.max(1, IS * 0.18); ctx.stroke(); ctx.restore(); });
-    dgGoldEgg20(P, { t, a: ga, s: 0.95, crack: sv('geCr', 0), light: sv('geLt', 0), wob: sv('geWob', 0), clip: clipS, lclip: [clipS] }); }
+    dgGoldEgg20(P, { t, a: ga, s: 0.95, crack: sv('geCr', 0), light: sv('geLt', 0), wob: sv('geWob', 0), clip: clipS, lclip: [clipS], xr: sv('mnX', 0), eye: sv('mnEye', 0), mark: sv('mnKey', 0) });
+    if (typeof dgMinusFx21 === 'function') dgMinusFx21(t, P, 0.95, clipS); }
   dgDome20(I, t, gl, clipS);
+  if (typeof dgThiefCave21 === 'function') dgThiefCave21(t, clipS);
   ctx.restore();
+}
+// =================================================================== INFINITE DUNGEON - Day 21 (24-25 Dec 2026): Minus in the gold egg, the thief of the Legendary Hero
+// Votes of Day 20: Instagram batfreak22 (27 likes): "The anti hero is sealed in the egg when it hatches the dungeon champion is released".
+//   TikTok ED (2 likes): "Inside the egg should be a half goblin half dragon called minus".
+// In the egg (drawn by dgGoldEgg20 through dgMinusX21):  mnX (0..1 we see through the shell: Minus curled up, half goblin half dragon)  mnEye (0..1 his eyes)  mnKey (0..1 a small red keyhole on his chest: the hidden clue)
+//   mnSeal (0..1 three rings of runes around the egg: the seal)  mnBl (0..1 the egg strikes: a beam of fire toward the thief)
+// The thief: thG (0..1 he creeps up the avenue to the doors, at the gate)  thC (0..1 he creeps through the gold cave to the incubator)  thT (0..1 his hand reaches out)  thBurn (0..1 he burns: ash)
+const TH21 = { g0: [0.4, 9.6], g1: [0.15, 2.5], c0: [-61.3, -0.4], c1: [-58.95, -1.55] };
+
+function dgMinusX21(o) {                                                               // called inside the egg's local frame, clipped to the shell (units of the egg; y up is negative)
+  const x = clamp(o.xr || 0), ey = clamp(o.eye || 0), mk = clamp(o.mark || 0), t = o.t || 0; if (x <= 0.01 && ey <= 0.01) return;
+  ctx.save();
+  const g = ctx.createRadialGradient(0, -0.72, 0.05, 0, -0.72, 0.75); g.addColorStop(0, `rgba(255,190,90,${0.95 * x})`); g.addColorStop(0.6, `rgba(230,90,20,${0.9 * x})`); g.addColorStop(1, `rgba(90,20,0,${0.9 * x})`);
+  ctx.fillStyle = g; dgEggPath(); ctx.fill();                                            // the shell turns translucent: fire inside, Minus dark against it
+  ctx.globalAlpha *= x; ctx.fillStyle = 'rgba(15,4,8,0.95)';
+  const br = 1.22 * (1 + 0.025 * Math.sin(t * 3));                                       // he breathes
+  ctx.save(); ctx.translate(0, -0.66); ctx.scale(br, br);
+  ctx.beginPath(); ctx.ellipse(0.02, 0.18, 0.3, 0.36, 0.25, 0, 7); ctx.fill();            // the body, curled
+  ctx.beginPath(); ctx.moveTo(0.22, 0.36); ctx.quadraticCurveTo(0.48, 0.5, 0.36, 0.08); ctx.quadraticCurveTo(0.3, -0.12, 0.42, -0.24); ctx.lineWidth = 0.07; ctx.strokeStyle = 'rgba(15,4,8,0.95)'; ctx.stroke();   // the tail, with its spade
+  ctx.beginPath(); ctx.moveTo(0.42, -0.24); ctx.lineTo(0.5, -0.3); ctx.lineTo(0.38, -0.33); ctx.closePath(); ctx.fill();
+  ctx.beginPath(); ctx.moveTo(-0.1, -0.02); ctx.quadraticCurveTo(-0.46, -0.36, -0.38, 0.08); ctx.quadraticCurveTo(-0.3, -0.04, -0.24, 0.12); ctx.quadraticCurveTo(-0.2, 0.0, -0.1, 0.06); ctx.closePath(); ctx.fill();   // a folded wing
+  ctx.beginPath(); ctx.ellipse(-0.04, -0.28, 0.2, 0.17, -0.2, 0, 7); ctx.fill();          // the head
+  ctx.beginPath(); ctx.moveTo(-0.2, -0.3); ctx.lineTo(-0.44, -0.4); ctx.lineTo(-0.2, -0.22); ctx.closePath(); ctx.fill();   // goblin ears
+  ctx.beginPath(); ctx.moveTo(0.12, -0.32); ctx.lineTo(0.34, -0.36); ctx.lineTo(0.13, -0.24); ctx.closePath(); ctx.fill();
+  ctx.beginPath(); ctx.moveTo(-0.08, -0.42); ctx.quadraticCurveTo(-0.1, -0.58, -0.02, -0.62); ctx.quadraticCurveTo(-0.04, -0.5, 0.0, -0.43); ctx.closePath(); ctx.fill();   // two dragon horns
+  ctx.beginPath(); ctx.moveTo(0.04, -0.41); ctx.quadraticCurveTo(0.08, -0.56, 0.16, -0.58); ctx.quadraticCurveTo(0.1, -0.48, 0.09, -0.4); ctx.closePath(); ctx.fill();
+  ctx.restore();
+  ctx.restore();
+  return { eyes: ey, mark: mk };
+}
+
+function dgMinusFx21(t, P, k, clipS) {                                                     // screen-space light of Minus: eyes, keyhole, seal rings (P = the egg's base point)
+  const ey = clamp(sv('mnEye', 0)), mk = clamp(sv('mnKey', 0)), se = clamp(sv('mnSeal', 0)), xr = clamp(sv('mnX', 0));
+  const E = (dx, dy) => { const c = ip(P[0], P[1], P[2]); return [c[0] + dx * IS * k, c[1] + dy * IS * k]; };
+  dgEmitC(clipS, () => {
+    if (ey > 0.02) for (const [dx, dy] of [[-0.13, -1.0], [0.02, -1.03]]) { glow16(E(dx, dy), IS * k * 0.22, '255,60,20', ey); glow16(E(dx, dy), IS * k * 0.07, '255,240,170', ey); }
+    if (mk > 0.02) { glow16(E(0.02, -0.5), IS * k * 0.3, '255,20,40', mk); const c = E(0.02, -0.5), r = IS * k * 0.035; ctx.save(); ctx.fillStyle = `rgba(255,90,90,${mk})`; ctx.beginPath(); ctx.arc(c[0], c[1] - r, r, 0, 7); ctx.moveTo(c[0] - r * 0.6, c[1]); ctx.lineTo(c[0] + r * 0.6, c[1]); ctx.lineTo(c[0], c[1] + r * 2.2); ctx.closePath(); ctx.fill(); ctx.restore(); }
+    if (se > 0.02) { ctx.save(); ctx.globalCompositeOperation = 'lighter'; const c = E(0, -0.75);
+      for (let i = 0; i < 3; i++) { const rx = IS * k * (0.75 + 0.12 * i), ry = rx * 0.34, rot = [0.35, -0.5, 1.4][i] + t * (0.4 + 0.2 * i) * (i % 2 ? -1 : 1);
+        ctx.beginPath(); ctx.ellipse(c[0], c[1], rx, ry, Math.sin(rot) * 0.6, 0, 7); ctx.strokeStyle = `rgba(255,${150 + 40 * i},60,${0.55 * se})`; ctx.lineWidth = Math.max(1, IS * 0.025); ctx.stroke();
+        for (let q = 0; q < 6; q++) { const an = q * PI / 5 + t * (1 + i * 0.3); const x = c[0] + Math.cos(an) * rx, y = c[1] + Math.sin(an) * ry; ctx.fillStyle = `rgba(255,230,150,${0.85 * se})`; ctx.fillRect(x - IS * 0.025, y - IS * 0.025, IS * 0.05, IS * 0.05); } }
+      glow16(c, IS * k * 1.4, '255,120,40', 0.2 * se); ctx.restore(); }
+  });
+}
+
+function dgThiefCave21(t, clipS) {
+  const c = clamp(sv('thC', 0)), a = clamp(sv('thA', 0)), bu = clamp(sv('thBurn', 0)), bl = clamp(sv('mnBl', 0)), tt = clamp(sv('thT', 0)); if (a <= 0.01) return;
+  const u = fgE3(c), P = [lerp(TH21.c0[0], TH21.c1[0], u), lerp(TH21.c0[1], TH21.c1[1], u), DGDC.zf];
+  if (bu > 0.3) dgBonePile(P, clamp((bu - 0.3) / 0.5), 21021);
+  if (bu < 0.95) dgHero('archer', P, { t, f: 1, k: 1.05, run: c > 0.01 && c < 0.99 ? 0.35 : 0, ph: t * 6, atk: tt * 0.5, a: a * (1 - clamp((bu - 0.45) / 0.5)), pal: 1, fear: clamp(bu * 2), noTorch: 1 });
+  const E = ip(INC[0], INC[1], DGDC.zf + 1.5), H = ip(P[0], P[1], P[2] + 1.1);
+  dgEmitC(clipS, () => {
+    if (bl > 0.02) { ctx.save(); ctx.globalCompositeOperation = 'lighter'; const w = IS * 0.5 * Math.sin(PI * bl);
+      ctx.beginPath(); ctx.moveTo(E[0], E[1]); ctx.lineTo(H[0], H[1]); ctx.strokeStyle = `rgba(255,140,40,${0.9 * Math.sin(PI * bl)})`; ctx.lineWidth = Math.max(2, w); ctx.stroke(); ctx.strokeStyle = `rgba(255,250,210,${Math.sin(PI * bl)})`; ctx.lineWidth = Math.max(1, w * 0.35); ctx.stroke();
+      const r = IS * 6 * bl; ctx.beginPath(); ctx.ellipse(E[0], E[1], r, r * 0.45, 0, 0, 7); ctx.strokeStyle = `rgba(255,180,90,${0.7 * (1 - bl)})`; ctx.lineWidth = Math.max(1, IS * 0.2); ctx.stroke(); ctx.restore(); }
+    if (bu > 0.02 && bu < 0.98) { ctx.save(); ctx.globalCompositeOperation = 'lighter'; const k = Math.sin(PI * bu);
+      for (let i = 0; i < 9; i++) { const ph = (t * 2.2 + i * 0.37) % 1, x = H[0] + (hash(i, 2121) - 0.5) * IS * 1.0, y = H[1] + IS * 0.9 - ph * IS * 2.6;
+        ctx.beginPath(); ctx.ellipse(x, y, IS * 0.22 * (1 - ph), IS * 0.42 * (1 - ph), 0, 0, 7); ctx.fillStyle = `rgba(255,${120 + 80 * ph},40,${0.75 * k * (1 - ph)})`; ctx.fill(); }
+      glow16(H, IS * 2.4, '255,130,40', 0.8 * k); ctx.restore(); }
+  });
+  if (bu > 0.02) dgLight(H, IS * 6 * Math.sin(PI * bu), [255, 140, 50], 0.9, [clipS]);
+}
+
+function dgTopM21(t) {                                                                     // the thief at the gate: past the bell, without a sound
+  const g = clamp(sv('thG', 0)), a = clamp(sv('thA', 0)); if (a <= 0.01 || g <= 0.001 || g >= 0.999) return [];
+  const u = fgE3(g), s = lerp(TH21.g0[0], TH21.g1[0], u), d = lerp(TH21.g0[1], TH21.g1[1], u), P = gtW(s, d, 0);
+  return [{ k: gtK(d) + 0.01, fn: () => dgHero('archer', P, { t, f: -1, k: 1.12, run: 0.3, ph: t * 6, a, pal: 1, noTorch: 1 }) }];
 }
 // ---------------------------------------------------------------- Infinite Sea (19 Dec 2026): the new game after the dungeon.
 // The endless sea, cut open like the dungeon: a block of water (x in [X0, 0], y in [Y0, 0], the surface at z = 0, the sand below ZB + SED),
