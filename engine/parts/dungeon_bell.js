@@ -136,7 +136,7 @@ function dgDome20(I, t, gl, clipS) {
   dgLight([top[0], top[1] - Hd * 0.4], IS * (5 + 5 * gl), [120, 220, 255], 0.4 + 0.5 * gl, [clipS]);
 }
 function dgRooms20(t) {
-  if (clamp(sv('dcB', 0)) < 0.99) return; const ib = clamp(sv('inB', 0)), ga = clamp(sv('geA', 0)); if (ib <= 0.01 && ga <= 0.01 && clamp(sv('thA', 0)) <= 0.01) return;
+  if (clamp(sv('dcB', 0)) < 0.99) return; const ib = clamp(sv('inB', 0)), ga = clamp(sv('geA', 0)); if (ib <= 0.01 && ga <= 0.01 && clamp(sv('thA', 0)) <= 0.01 && clamp(sv('mnA', 0)) <= 0.01 && clamp(sv('mnHat', 0)) <= 0.01) return;
   const A = DGDC, clipS = dgScreen(dgArchClip17(A, 1.8)), gi = fgE3(clamp(sv('geIn', 0))), gl = clamp(sv('inGlow', 0));
   ctx.save(); ipath(clipS); ctx.clip();
   const I = dgIncubator20(t, ib, gl, clipS);
@@ -145,7 +145,8 @@ function dgRooms20(t) {
     if (gi > 0.01 && gi < 0.99) dgEmitC(clipS, () => { const a_ = ip(...E0), b_ = ip(P[0], P[1], P[2] + 0.7); ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.beginPath(); ctx.moveTo(a_[0], a_[1]); ctx.quadraticCurveTo((a_[0] + b_[0]) / 2, b_[1] - IS * 2, b_[0], b_[1]); ctx.strokeStyle = 'rgba(140,230,255,0.6)'; ctx.lineWidth = Math.max(1, IS * 0.18); ctx.stroke(); ctx.restore(); });
     dgGoldEgg20(P, { t, a: ga, s: 0.95, crack: sv('geCr', 0), light: sv('geLt', 0), wob: sv('geWob', 0), clip: clipS, lclip: [clipS], xr: sv('mnX', 0), eye: sv('mnEye', 0), mark: sv('mnKey', 0) });
     if (typeof dgMinusFx21 === 'function') dgMinusFx21(t, P, 0.95, clipS); }
-  dgDome20(I, t, gl, clipS);
+  if (clamp(sv('inBrk', 0)) < 0.5) dgDome20(I, t, gl, clipS);
   if (typeof dgThiefCave21 === 'function') dgThiefCave21(t, clipS);
+  if (typeof dgMinusCave21 === 'function') dgMinusCave21(t, clipS);
   ctx.restore();
 }

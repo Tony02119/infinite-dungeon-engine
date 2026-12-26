@@ -108,10 +108,10 @@ ZFG = dict(zx=-21.3, zy=-0.6, zz=Z3, zf=-1)                                     
 OS1 = dict(osB=1)
 FG1 = dict(fgB=1, fgDw=1)
 
-# ================================================================== Day 21 · Minus (an episode for newcomers). Take 5 is the Day 18 take 4, take 13 the Day 15 take 10.
+# ================================================================== Day 21 · Minus (an episode for newcomers). v2 (26 Dec): the egg hatches. Takes 2, 3, 4, 6, 7, 8 are v1 takes; take 5 is the Day 18 take 4, take 15 the Day 15 take 10.
 import math
-ORDER = list(range(1, 14))
-GAP = {1: 0.4, 2: 0.5, 3: 0.5, 4: 0.5, 5: 0.4, 6: 0.6, 7: 0.5, 8: 0.4, 9: 0.6, 10: 1.4, 11: 0.6, 12: 0.4}       # the silence after each take
+ORDER = list(range(1, 16))
+GAP = {1: 0.4, 2: 0.5, 3: 0.5, 4: 0.5, 5: 0.4, 6: 0.6, 7: 0.4, 8: 0.45, 9: 0.9, 10: 0.5, 11: 0.4, 12: 1.25, 13: 0.5, 14: 0.4}       # the silence after each take
 LEN = {k: round(WD[k][-1][2] + 0.12, 2) for k in WD}
 T = {1: 0.6}
 for p_, k in zip(ORDER, ORDER[1:]): T[k] = round(T[p_] + LEN[p_] + GAP[p_], 2)
@@ -282,14 +282,24 @@ NIGHT21 = lambda **kw: M(OUT20(), dict(blA=1, gtDoor=0, hrA=1, hrW=1, hrDie=1), 
 EGG21 = lambda **kw: M(IN20(), dict(inB=1, geA=1, drX=4.4, drE=0, inGlow=1, geIn=1), kw)  # inside: the gold egg in the incubator, the dragon asleep
 EGGXC = (-57.4, -2.3, -83.6)                                                              # the egg, very close
 THC = (-58.6, -1.8, -83.4)                                                                # the thief and the incubator
-# ------------------------------------------------------------------ 1 · cold open: an x-ray of my egg, something curled inside, the eyes open on "not a dragon"
+
+# ------------------------------------------------------------------ Day 21 v2: the egg hatches (engine/parts/dungeon_minus2.js)
+MNC = [[-57.4, -2.3, 1.45], [-52.0, -1.6, 5.5], [-45.0, -3.3, 6.0], [-36.5, -4.4, 7.5]]   # Minus's flight through the gold cave (x, y, height over the floor)
+MNG = [[0, 2.7, 1.2], [1.6, 7.2, 4.0], [2.4, 4.0, 8.6], [0.95, 1.75, 6.95]]             # at the gate (along, depth, height): out of the doors, a loop, to the wall
+def bez3(Q, u): v = 1 - u; return [v**3 * Q[0][i] + 3 * v * v * u * Q[1][i] + 3 * v * u * u * Q[2][i] + u**3 * Q[3][i] for i in range(3)]
+def mnC(u): q = bez3(MNC, u); return (q[0], q[1], -85.0 + q[2] + 0.8)                   # camera target on Minus in the cave
+def mnG(u): q = bez3(MNG, u); return GW(q[0], q[1], q[2] + 0.6)
+HATCH = lambda **kw: EGG21(**M(dict(geA=0, inBrk=1, mnA=1, mnX=0, mnSeal=0, geWob=0), kw))
+PERCH = lambda **kw: NIGHT21(**M(dict(mnA=1, mnG=1, mnF=-1), kw))
+clamp = lambda x: max(0.0, min(1.0, x))
+# ------------------------------------------------------------------ 1 · cold open: the gold egg cracks, light pours out, two red eyes inside: it's hatching, two days early
 cards.append({'type': 'pill', 't0': -0.4, 't1': 1.3, 'y': 132, 'text': 'INFINITE DUNGEON', 'sub': 'DAY 21', 'border': '#ffd43b', 'color': '#ffd43b'})
 cards.append({'type': 'pill', 't0': 0.15, 't1': round(END(1) + 0.2, 2), 'y': 198, 'text': "NEW HERE? YOU'RE NOT LATE.", 'border': '#ffffff', 'color': '#ffffff'})
-tNot = W(1, 7) - 0.08; b = T[2] - 0.06
-X1 = EGG21(mnX=K((0, 0.35), (W(1, 2), 1)), mnEye=K((tNot, 0), (tNot + 0.15, 1)), geWob=K((0, 0.3), (tNot, 0.8)))
-scut(0.0, b, *EGGXC, 270, 470, 96, 118, X1, cy=820, hud=False, shakes=[[round(tNot, 2), 3]])
-fxg(0.0, 'heartbeat', 0.8); fxg(0.05, 'orb', 0.5); fxg(0.9, 'heartbeat', 0.6); fxg(tNot, 'growl_low', 0.8); fxg(tNot + 0.02, 'impact', 0.5); flash(tNot, 0.2)
-capt(1, [("SOMETHING IS", 2), ("INSIDE MY *EGG*.", 3), ("AND IT'S", 2), ("!NOT! A DRAGON.", 3)])
+tHa = W(1, 3) - 0.08; tEa = W(1, 6) - 0.08; tNot = W(1, 9) - 0.08; b = T[2] - 0.06
+X1 = EGG21(geCr=K((0, 0.15), (tHa, 0.3), (tEa + 0.3, 1)), geLt=K((0, 0.1), (tEa + 0.3, 0.9), (tNot, 0.25)), mnX=K((0, 0.2), (tEa, 0.4), (tNot, 1)), mnEye=K((tNot, 0), (tNot + 0.12, 1)), geWob=K((0, 0.4), (tEa, 1)))
+scut(0.0, b, *EGGXC, 270, 470, 92, 124, X1, cy=820, hud=False, shakes=[[round(tHa, 2), 3], [round(tEa, 2), 4], [round(tNot, 2), 4]])
+fxg(0.0, 'crack', 0.7); fxg(0.05, 'heartbeat', 0.8); fxg(tHa, 'crack', 0.8); fxg(tEa, 'crack', 0.9); fxg(tEa + 0.05, 'riser_s', 0.5); fxg(tNot, 'growl_low', 0.8); fxg(tNot + 0.02, 'impact', 0.6); flash(tEa, 0.2); flash(tNot, 0.2)
+capt(1, [("MY EGG IS !HATCHING!...", 4), ("*2 DAYS* EARLY.", 3), ("AND IT'S", 2), ("!NOT! A DRAGON.", 3)])
 
 # ------------------------------------------------------------------ 2 · Instagram: a sealed anti-hero (story vote, no build) · 3 · TikTok: Ed names him Minus
 a = T[2] - 0.06; tSe = W(2, 8) - 0.08; tFr = W(2, 16) - 0.08; b = T[3] - 0.06
@@ -308,12 +318,19 @@ cards.append({'type': 'pill', 't0': round(tMn, 2), 't1': round(b - 0.05, 2), 'y'
 fxg(T[3], 'pop', 0.6); fxg(tMn, 'growl', 0.6); fxg(tMn + 0.02, 'impact', 0.6); fxg(tMn + 0.1, 'sparkle', 0.5); flash(tMn, 0.25)
 capt(3, [("AND *ED* ON TIKTOK", 4), ("GAVE HIM A NAME.", 4), ("HALF *GOBLIN*,", 2), ("HALF *DRAGON*...", 2), ("!MINUS!.", 1)])
 
-# ------------------------------------------------------------------ 4 · Zero likes him · 5 · new here? (the Day 18 take) · 6 · 162 likes: 1,031 XP
+
+# ------------------------------------------------------------------ 4 · the Legendary Hero sent a thief (v1 take 7) · 5 · new here? · 6 · 162 likes · 7 · the creep (v1 take 8) · 8 · he touched the incubator (v1 take 9)
+# ------------------------------------------------------------------ 7 · the Legendary Hero didn't wait: he sent a thief · 8 · past the bell, all the way down
+VST20 = dict(dg=1, dgVista=1, tilt23=0, fg23='dust', fgn23=0.5)
+def vcut20(t0, t1, z0, z1, st=None, y0=0, y1=0, **kw): cut(t0, [[0, 0, y0, z0], [round(t1 - t0, 3), 0, y1, z1, 'sine']], night=0, noHud=True, drift=5, push=0, set=dict(VST20, **(st or {})), **kw)
+a = T[4] - 0.06; tLg = W(4, 2) - 0.08; tTh = W(4, 10) - 0.08; b = T[5] - 0.06
+vcut20(a, tTh, 1.12, 1.3, dict(lgGlow=K((tLg, 0), (tLg + 0.3, 1)), lgEyes=K((tLg + 0.3, 0), (tLg + 0.5, 1))), y0=10, y1=24, cy=775)
+cards.append({'type': 'pill', 't0': round(tLg, 2), 't1': round(tTh - 0.1, 2), 'y': 150, 'text': 'THE LEGENDARY HERO', 'sub': "HE DIDN'T WAIT", 'border': '#ef5a4a', 'color': '#ffd43b'})
+scut(tTh, b, *GW(0, 9.8, 1.6), 270, 560, 40, 44, NIGHT21(thA=K((tTh, 0), (tTh + 0.3, 1)), thG=0.02), cy=820)
+cards.append({'type': 'pill', 't0': round(tTh + 0.05, 2), 't1': round(b - 0.05, 2), 'y': 228, 'text': 'A THIEF', 'sub': 'FOR MY EGG', 'border': '#ff6a6a', 'color': '#ff6a6a'})
+fxg(a + 0.1, 'whoosh', 0.5); fxg(tLg, 'shing', 0.7); fxg(tLg + 0.3, 'horn', 0.5); flash(tLg, 0.2); fxg(tTh, 'hush', 0.6); fxg(tTh + 0.05, 'tick', 0.4)
+capt(4, [("BUT THE !LEGENDARY HERO!", 4), ("DIDN'T WAIT.", 2), ("TONIGHT, HE SENT", 3), ("A !THIEF!...", 2), ("FOR MY *EGG*.", 3)])
 NOW = NIGHT21()
-a = T[4] - 0.06; b = T[5] - 0.06
-scut(a, b, *ZWALL, 270, 600, 88, 96, M(NOW, zglow=K((a, 0.4), (W(4, 4), 0.9))), cy=760)
-fxg(a + 0.1, 'whoosh', 0.4); fxg(W(4, 4), 'sparkle', 0.4)
-capt(4, [("*ZERO*...", 1), ("AND *MINUS*.", 2), ("I LIKE HIM", 3), ("ALREADY.", 1)])
 a, b = T[5] - 0.06, W(5, 4) - 0.06
 scut(a, b, *ZWALL, 270, 600, 100, 108, NOW, cy=760)
 cards.append({'type': 'intro', 't0': round(W(5, 2) - 0.05, 2), 't1': round(b, 2), 'y': 330, 'name': 'ZERO', 'sub': "THE GOBLIN. THAT'S ME.", 'col': '#c9a6ff', 'side': 'left'})
@@ -332,60 +349,87 @@ cards.append({'type': 'pill', 't0': round(tX, 2), 't1': round(b - 0.05, 2), 'y':
 fxg(tL, 'ding', 0.6); fxg(tL + 0.05, 'sparkle', 0.5); fxg(tX, 'impact', 0.7); fxg(tX + 0.1, 'sparkle', 0.6); flash(tX, 0.3)
 capt(6, [("*162* LIKES.", 5), ("*1,031* XP!", 6)])
 
-# ------------------------------------------------------------------ 7 · the Legendary Hero didn't wait: he sent a thief · 8 · past the bell, all the way down
-VST20 = dict(dg=1, dgVista=1, tilt23=0, fg23='dust', fgn23=0.5)
-def vcut20(t0, t1, z0, z1, st=None, y0=0, y1=0, **kw): cut(t0, [[0, 0, y0, z0], [round(t1 - t0, 3), 0, y1, z1, 'sine']], night=0, noHud=True, drift=5, push=0, set=dict(VST20, **(st or {})), **kw)
-a = T[7] - 0.06; tLg = W(7, 2) - 0.08; tTh = W(7, 10) - 0.08; b = T[8] - 0.06
-vcut20(a, tTh, 1.12, 1.3, dict(lgGlow=K((tLg, 0), (tLg + 0.3, 1)), lgEyes=K((tLg + 0.3, 0), (tLg + 0.5, 1))), y0=10, y1=24, cy=775)
-cards.append({'type': 'pill', 't0': round(tLg, 2), 't1': round(tTh - 0.1, 2), 'y': 150, 'text': 'THE LEGENDARY HERO', 'sub': "HE DIDN'T WAIT", 'border': '#ef5a4a', 'color': '#ffd43b'})
-scut(tTh, b, *GW(0, 9.8, 1.6), 270, 560, 40, 44, NIGHT21(thA=K((tTh, 0), (tTh + 0.3, 1)), thG=0.02), cy=820)
-cards.append({'type': 'pill', 't0': round(tTh + 0.05, 2), 't1': round(b - 0.05, 2), 'y': 228, 'text': 'A THIEF', 'sub': 'FOR MY EGG', 'border': '#ff6a6a', 'color': '#ff6a6a'})
-fxg(a + 0.1, 'whoosh', 0.5); fxg(tLg, 'shing', 0.7); fxg(tLg + 0.3, 'horn', 0.5); flash(tLg, 0.2); fxg(tTh, 'hush', 0.6); fxg(tTh + 0.05, 'tick', 0.4)
-capt(7, [("BUT THE !LEGENDARY HERO!", 4), ("DIDN'T WAIT.", 2), ("TONIGHT, HE SENT", 3), ("A !THIEF!...", 2), ("FOR MY *EGG*.", 3)])
-a = T[8] - 0.06; tDn = W(8, 7) - 0.08; b = T[9] - 0.06
+a = T[7] - 0.06; tDn = W(7, 7) - 0.08; b = T[8] - 0.06
 scut(a, tDn, *GW(0, 5.0, 2.0), 270, 560, 32, 36, NIGHT21(thA=1, thG=K((a, 0.05), (tDn, 0.95, 'linear'))), cy=820)
 scut(tDn, b, *CAVEW, 270, 520, 27, 30, EGG21(inGlow=0.6, thA=1, thC=K((tDn, 0), (b + 0.4, 0.8, 'linear'))), cy=820)
 for tt in (a + 0.3, a + 0.9, a + 1.5, a + 2.1): fxg(tt, 'knock', 0.15)
-fxg(W(8, 6), 'bell', 0.12); fxg(tDn, 'whoosh', 0.35); fxg(tDn + 0.3, 'heartbeat', 0.4)
-capt(8, [("NO *TORCH*.", 2), ("NO *SOUND*.", 2), ("PAST THE BELL...", 3), ("ALL THE WAY !DOWN!.", 4)])
+fxg(W(7, 6), 'bell', 0.12); fxg(tDn, 'whoosh', 0.35); fxg(tDn + 0.3, 'heartbeat', 0.4)
+capt(7, [("NO *TORCH*.", 2), ("NO *SOUND*.", 2), ("PAST THE BELL...", 3), ("ALL THE WAY !DOWN!.", 4)])
 
-# ------------------------------------------------------------------ 9 · he touched the incubator, the egg woke up · 10 · Minus burned him to ash (the spectacle) · the clue
-a = T[9] - 0.06; tTo = W(9, 1) - 0.08; tWk = W(9, 7) - 0.08; tB = END(9) + 0.2; b = T[10] - 0.06
+a = T[8] - 0.06; tTo = W(8, 1) - 0.08; tWk = W(8, 7) - 0.08; tB = END(8) + 0.2; b = T[9] - 0.06
 TO = EGG21(thA=1, thC=K((a, 0.8), (tTo, 1)), thT=K((tTo, 0), (tTo + 0.4, 1)), mnX=K((tWk, 0), (tWk + 0.3, 0.8)), mnEye=K((tWk, 0), (tWk + 0.15, 1)), mnSeal=K((tWk, 0), (tWk + 0.4, 1)),
            inGlow=K((a, 0.6), (tWk, 0.6), (tWk + 0.3, 1)), geWob=K((tWk, 0.2), (tWk + 0.3, 1)))
-scut(a, tB, *THC, 270, 500, 48, 56, TO, cy=820, shakes=[[round(tWk - a, 2), 4]])
+scut(a, b, *THC, 270, 500, 48, 56, TO, cy=820, shakes=[[round(tWk - a, 2), 4]])
 fxg(tTo, 'click', 0.5); fxg(tTo + 0.1, 'glitch', 0.3); fxg(tWk, 'growl', 0.8); fxg(tWk + 0.05, 'orb', 0.6); fxg(tWk + 0.1, 'riser_s', 0.5); flash(tWk, 0.2)
-capt(9, [("HE *TOUCHED*", 2), ("THE INCUBATOR.", 2), ("AND THE EGG", 3), ("!WOKE! !UP!.", 2)])
-a = T[10] - 0.06; tBu = W(10, 8) - 0.08; b = END(10) + 0.35
-BU = EGG21(thA=1, thC=1, thT=K((a, 1), (tB + 0.2, 0)), mnX=0.8, mnEye=1, mnSeal=1, inGlow=1, geWob=0.8, mnBl=K((tB, 0), (tB + 0.9, 0.45), (tBu + 0.2, 0.55), (tBu + 1.0, 1)),
-           thBurn=K((tB + 0.3, 0), (tBu, 0.55), (b, 1)))
-scut(tB, b, *THC, 270, 500, 50, 62, BU, cy=820, shakes=[[0.0, 6], [round(tBu - tB, 2), 5]])
-fxg(tB, 'roar', 0.85); fxg(tB + 0.02, 'boom', 0.8); fxg(tB + 0.1, 'sizzle', 0.4); fxg(tB + 0.8, 'sizzle', 0.25); fxg(tBu, 'boom', 0.35); fxg(tBu + 0.1, 'sizzle', 0.25); flash(tB, 0.45); flash(tBu, 0.3)
-capt(10, [("*MINUS* ISN'T", 2), ("EVEN BORN YET...", 3), ("AND HE STILL", 3), ("!BURNED! HIM", 2), ("TO ASH.", 2)])
-ASH = dict(thA=1, thC=1, thBurn=1)
-c = T[11] - 0.06; tc = b + 0.35                                                            # the clue: a red keyhole on Minus's chest (0.5 s)
-scut(b, c, *EGGXC, 270, 470, 112, 120, EGG21(**ASH, mnX=1, mnEye=K((b, 1), (c, 0.4)), mnSeal=K((b, 1), (c, 0.5)), inGlow=0.8, mnKey=K((tc - 0.05, 0), (tc, 1), (tc + 0.45, 1), (tc + 0.5, 0))), cy=820)
-fxg(b + 0.1, 'heartbeat', 0.35); fxg(tc, 'zap', 0.15)
+capt(8, [("HE *TOUCHED*", 2), ("THE INCUBATOR.", 2), ("AND THE EGG", 3), ("!WOKE! !UP!.", 2)])
 
-# ------------------------------------------------------------------ 11 · two days left: the egg hatches, the hero arrives, same day · 12 · the vote · 13 · new here? follow
-a = T[11] - 0.06; t2 = W(11, 0) + 0.05; tHr = W(11, 6) - 0.08; b = T[12] - 0.06
-scut(a, tHr, *INCC, 270, 520, 38, 44, EGG21(**ASH, mnX=0.35, mnSeal=0.5, inGlow=1, geWob=K((a, 0.3), (tHr, 0.8))), cy=820)
-vcut20(tHr, b, 1.2, 1.36, dict(lgGlow=1, lgEyes=1), y0=16, y1=30, cy=775)
-cards.append({'type': 'herobox', 't0': round(a + 0.1, 2), 't1': round(b - 0.1, 2), 'y': 205, 'from': 3, 'to': 2, 'flipAt': round(t2 - a - 0.1, 2), 'label0': 'HE ARRIVES IN', 'unit0': 'DAYS'})
-fxg(a + 0.1, 'pop', 0.5); fxg(t2, 'tick', 0.6); fxg(t2 + 0.02, 'boom', 0.8); flash(t2, 0.3); fxg(tHr, 'shing', 0.6); fxg(tHr + 0.3, 'horn', 0.5)
-capt(11, [("*2 DAYS* LEFT.", 3), ("THE EGG *HATCHES*.", 3), ("THE !HERO! ARRIVES.", 3), ("SAME DAY.", 2)])
-D = round(END(13) + 2.6, 2)
-a = T[12] - 0.06; d_ = T[13] - 0.06
-scut(a, d_, *CAVEW, 270, 520, 30, 28, EGG21(**ASH, mnX=0.5, mnEye=0.8, mnSeal=0.6, inGlow=1, geWob=0.5), cy=820)
-cards.append({'type': 'vote', 't0': round(W(12, 1) - 0.05, 2), 't1': round(d_ - 0.05, 2), 'y': 300, 'l1': 'WHO WINS?', 'l2': '*MINUS OR THE HERO?*', 'pill': 'MOST LIKED COMMENT WINS'})
-fxg(W(12, 1) - 0.05, 'impact', 0.5)
-capt(12, [("SO WHO *WINS*?", 3), ("*MINUS*...", 1), ("OR THE !LEGENDARY HERO!?", 4), ("*YOU* DECIDE.", 2), ("THE MOST LIKED", 3), ("COMMENT WINS.", 2)])
-scut(d_, D, *GW(-1.5, 6.5, 3.6), 270, 560, 19, 20, NIGHT21(), cy=760)
-cards.append({'type': 'rules', 't0': round(T[13] - 0.05, 2), 't1': round(END(13) + 0.25, 2), 'y': 320, 'head': 'NEW HERE?', 'r1': '1 LIKE OR 1 FOLLOW = +1 XP', 's1': 'ZERO GROWS WITH YOU',
+# ------------------------------------------------------------------ 9 · the seal broke, the shell exploded: Minus is out (the spectacle)
+a = T[9] - 0.06; tBr = W(9, 2) - 0.08; tEx = W(9, 5) - 0.08; b = T[10] - 0.06
+HT = EGG21(thA=1, thC=1, thT=K((a, 1), (tEx, 1), (tEx + 0.3, 0)), mnSeal=K((a, 1), (tBr, 1), (tBr + 0.2, 0)), mnEye=K((a, 1), (tEx, 1), (tEx + 0.05, 0)),
+           mnX=K((a, 0.8), (tBr, 0.8), (tEx, 0.2)), geCr=K((a, 0.4), (tBr, 0.5), (tEx, 1)), geLt=K((a, 0.4), (tBr + 0.1, 0.8), (tEx, 1)), geWob=1, inGlow=1,
+           geA=K((tEx, 1), (tEx + 0.04, 0)), inBrk=K((tEx, 0), (tEx + 0.04, 1)), mnHat=K((tEx, 0), (tEx + 1.1, 1, 'linear')), mnA=K((tEx + 0.05, 0), (tEx + 0.6, 1)), mnBob=1, mnFly=1, mnF=-1)
+scut(a, tEx, *THC, 270, 500, 50, 56, HT, cy=820, shakes=[[round(tBr - a, 2), 5]])
+scut(tEx, b, *THC, 270, 500, 72, 60, HT, cy=820, shakes=[[0.0, 9], [0.5, 4]])
+cards.append({'type': 'pill', 't0': round(tEx + 0.5, 2), 't1': round(b - 0.05, 2), 'y': 228, 'text': 'MINUS IS OUT', 'sub': 'HATCHED 2 DAYS EARLY', 'border': '#ff8a3d', 'color': '#ffd43b'})
+fxg(tBr, 'shing', 0.7); fxg(tBr + 0.02, 'glitch', 0.4); flash(tBr, 0.25); fxg(tEx - 0.3, 'riser_s', 0.6); fxg(tEx, 'boom', 1.0); fxg(tEx + 0.02, 'crack', 0.9); fxg(tEx + 0.1, 'glitch', 0.5); fxg(tEx + 0.5, 'roar', 0.6); flash(tEx, 0.6)
+capt(9, [("THE !SEAL! BROKE.", 3), ("THE SHELL", 2), ("!EXPLODED!.", 1)])
+
+# ------------------------------------------------------------------ 10 · Minus burns the thief to ash, then grins (push in on him)
+a = T[10] - 0.06; tB = W(10, 2) - 0.12; tAsh = W(10, 6) + 0.5; tFw = W(10, 12) - 0.08; b = T[11] - 0.06
+MNP = (-57.4, -2.3, -85.0 + 1.45 + 0.8)
+BU = HATCH(thA=1, thC=1, mnBob=1, mnFly=1, mnF=-1, inGlow=1, mnBl=K((tB, 0), (tB + 1.6, 1, 'linear')), thBurn=K((tB + 0.2, 0), (tAsh, 1)), mnGrin=K((a, 0.3), (tFw - 0.3, 0.3), (tFw, 1)), mnPuff=K((tFw, 0), (tFw + 0.9, 1, 'linear')))
+scut(a, b, *THC, 270, 500, 54, 112, BU, cy=820, end=(*MNP, 270, 560), shakes=[[round(tB - a, 2), 6]])
+fxg(tB, 'roar', 0.8); fxg(tB + 0.05, 'boom', 0.6); fxg(tB + 0.15, 'sizzle', 0.4); fxg(tB + 0.9, 'sizzle', 0.25); flash(tB, 0.35); fxg(tFw, 'sizzle', 0.3)
+capt(10, [("AND *MINUS* !BURNED!", 3), ("THE THIEF TO ASH...", 4), ("BEFORE HE EVEN SAID", 4), ("HIS *FIRST WORD*.", 3)])
+ASH = dict(thA=1, thC=1, thBurn=1)
+
+# ------------------------------------------------------------------ 11 · then he flew: through the cave, past the dragon (who wakes), up the stairs, straight to Zero
+a = T[11] - 0.06; tFl = W(11, 2) - 0.08; tDr = W(11, 6) - 0.08; tUp = W(11, 9) - 0.08; tMe = W(11, 12) - 0.08; b = T[12] - 0.06
+UC = lambda t_: round(0.9 * clamp((t_ - tFl) / (tUp - tFl)), 4)                               # his place on the cave path, linear in time
+FLY = HATCH(**ASH, mnFly=1, mnF=-1, mnU=K((tFl, 0), (tUp, 0.9, 'linear')), drE=K((tDr, 0), (tDr + 0.25, 1)), drSm=K((tDr, 0.5), (tDr + 0.3, 1)))
+scut(a, tFl, *mnC(0), 270, 520, 60, 52, FLY, cy=820)
+N = 4; ts = [tFl + (tUp - tFl) * i / N for i in range(N + 1)]
+for i in range(N): scut(ts[i], ts[i + 1], *mnC(UC(ts[i])), 270, 470, 40, 40, FLY, cy=820, ease='linear', end=(*mnC(UC(ts[i + 1])), 270, 470), shakes=[[round(tDr - ts[i], 2), 3]] if ts[i] <= tDr < ts[i + 1] else None)
+UG = lambda t_: round(0.82 * clamp((t_ - tUp) / (tMe - tUp)), 4)
+GFL = NIGHT21(mnA=1, mnG=K((tUp, 0), (tMe, 0.82, 'linear')), mnF=-1)
+ts = [tUp + (tMe - tUp) * i / 2 for i in range(3)]
+for i in range(2): scut(ts[i], ts[i + 1], *mnG(UG(ts[i])), 270, 520, 26, 26, GFL, cy=820, ease='linear', end=(*mnG(UG(ts[i + 1])), 270, 520))
+scut(tMe, b, *ZWALL, 270, 600, 70, 88, NIGHT21(mnA=1, mnG=K((tMe, 0.82), (tMe + 0.7, 1)), mnF=-1, zpop=K((tMe + 0.6, 1), (tMe + 0.75, 1.1), (tMe + 0.95, 1))), cy=760)
+for tt in (tFl, tFl + 0.7, tFl + 1.4): fxg(tt, 'whoosh', 0.5)
+fxg(tDr, 'growl', 0.6); fxg(tUp, 'whoosh', 0.6); fxg(tUp + 0.6, 'whoosh', 0.5); fxg(tMe + 0.7, 'impact', 0.5); fxg(tMe + 0.75, 'pop', 0.5)
+capt(11, [("THEN HE *FLEW*.", 3), ("THROUGH THE CAVE,", 3), ("PAST THE !DRAGON!,", 3), ("UP THE STAIRS...", 3), ("STRAIGHT TO *ME*.", 3)])
+
+# ------------------------------------------------------------------ 12 · Zero and Minus, side by side on the wall. The dungeon champion is free. Then the clue (0.5 s)
+a = T[12] - 0.06; tCh = W(12, 6) - 0.08; tFr = W(12, 10) - 0.08; c = T[13] - 0.06; tq = END(12) + 0.25
+scut(a, tq, *ZWALL, 270, 600, 92, 100, PERCH(zmouth=K((a, 0), (W(12, 2), 2)), mnPuff=K((tFr, 0), (tFr + 0.9, 1, 'linear')), zglow=1), cy=760, shakes=[[round(tFr - a, 2), 3]])
+cards.append({'type': 'pill', 't0': round(tCh, 2), 't1': round(tq - 0.05, 2), 'y': 300, 'text': 'THE DUNGEON CHAMPION', 'sub': '@BATFREAK22 WAS RIGHT', 'border': '#ffd43b', 'color': '#ffd43b'})
+fxg(W(12, 2), 'sparkle', 0.5); fxg(tCh, 'shing', 0.6); fxg(tFr, 'sizzle', 0.35); fxg(tFr + 0.05, 'horn', 0.4)
+capt(12, [("*ZERO*...", 1), ("AND *MINUS*.", 2), ("*BATFREAK* WAS RIGHT.", 3), ("THE DUNGEON !CHAMPION!", 3), ("IS *FREE*.", 2)])
+tc = tq + 0.2
+scut(tq, c, *mnG(1.0), 270, 560, 150, 160, PERCH(zmouth=2, mnKey=K((tc - 0.04, 0), (tc, 1), (tc + 0.46, 1), (tc + 0.5, 0))), cy=760)
+fxg(tq, 'heartbeat', 0.3); fxg(tc, 'zap', 0.15)
+
+# ------------------------------------------------------------------ 13 · far away, the Legendary Hero saw the fire. 2 days. Now he's coming for both of us
+a = T[13] - 0.06; tSw = W(13, 5) - 0.08; t2 = W(13, 8) + 0.05; tCo = W(13, 13) - 0.08; b = T[14] - 0.06
+vcut20(a, tCo, 1.1, 1.34, dict(lgGlow=1, lgEyes=K((a, 0.3), (tSw, 0.3), (tSw + 0.2, 1))), y0=8, y1=28, cy=775)
+cards.append({'type': 'herobox', 't0': round(W(13, 7), 2), 't1': round(tCo - 0.1, 2), 'y': 205, 'from': 3, 'to': 2, 'flipAt': round(t2 - W(13, 7) - 0.1, 2), 'label0': 'HE ARRIVES IN', 'unit0': 'DAYS'})
+scut(tCo, b, *GW(0.3, 2.2, 6.6), 270, 600, 46, 40, PERCH(zfear=0.4, mnPuff=0), cy=760)
+fxg(a + 0.1, 'whoosh', 0.5); fxg(tSw, 'shing', 0.7); fxg(tSw + 0.25, 'horn', 0.5); flash(tSw, 0.2); fxg(t2, 'tick', 0.6); fxg(t2 + 0.02, 'boom', 0.7); flash(t2, 0.25); fxg(tCo, 'heartbeat', 0.5)
+capt(13, [("FAR AWAY,", 2), ("THE !LEGENDARY HERO!", 3), ("SAW THE *FIRE*.", 3), ("*2 DAYS*.", 2), ("AND NOW HE'S COMING", 4), ("FOR !BOTH! OF US.", 4)])
+
+# ------------------------------------------------------------------ 14 · the vote · 15 · new here? follow
+D = round(END(15) + 2.6, 2)
+a = T[14] - 0.06; d_ = T[15] - 0.06
+scut(a, d_, *GW(0.4, 2.6, 5.6), 270, 620, 40, 34, PERCH(mnPuff=K((W(14, 3), 0), (W(14, 3) + 0.9, 1, 'linear'))), cy=820)
+cards.append({'type': 'vote', 't0': round(W(14, 1) - 0.05, 2), 't1': round(d_ - 0.05, 2), 'y': 300, 'l1': 'WHAT IS', 'l2': "*MINUS'S FIRST POWER?*", 'pill': 'MOST LIKED COMMENT WINS'})
+fxg(W(14, 1) - 0.05, 'impact', 0.5); fxg(W(14, 3), 'sizzle', 0.25)
+capt(14, [("SO WHAT'S", 2), ("*MINUS'S* FIRST !POWER!?", 3), ("*YOU* DECIDE.", 2), ("THE MOST LIKED", 3), ("COMMENT WINS.", 2)])
+scut(d_, D, *GW(-1.5, 6.5, 3.6), 270, 560, 19, 20, PERCH(), cy=760)
+cards.append({'type': 'rules', 't0': round(T[15] - 0.05, 2), 't1': round(END(15) + 0.25, 2), 'y': 320, 'head': 'NEW HERE?', 'r1': '1 LIKE OR 1 FOLLOW = +1 XP', 's1': 'ZERO GROWS WITH YOU',
               'r2': 'TOP COMMENT = MY NEXT MOVE', 's2': 'THE MOST LIKED COMMENT WINS', 'new1': 0})
-cards.append({'type': 'endcard', 't0': round(END(13) + 0.3, 2), 't1': D, 'y': 330, 'word': 'DUNGEON', 'text': 'DAY 21', 'pill': 'FOLLOW FOR DAY 22'})
-fxg(T[13] - 0.05, 'pop', 0.5); fxg(END(13) + 0.3, 'impact', 0.6)
-capt(13, [("NEW HERE?", 2), ("*FOLLOW*.", 1), ("TOMORROW,", 1), ("*YOU* DECIDE.", 2)])
+cards.append({'type': 'endcard', 't0': round(END(15) + 0.3, 2), 't1': D, 'y': 330, 'word': 'DUNGEON', 'text': 'DAY 21', 'pill': 'FOLLOW FOR DAY 22'})
+fxg(T[15] - 0.05, 'pop', 0.5); fxg(END(15) + 0.3, 'impact', 0.6)
+capt(15, [("NEW HERE?", 2), ("*FOLLOW*.", 1), ("TOMORROW,", 1), ("*YOU* DECIDE.", 2)])
 
 BEAT = 60 / 104; beats = []
 tt = 0.0
@@ -450,15 +494,15 @@ def holds(keys):
 
 
 
-MUS = [[0, 'hook'], [S(2), 'build'], [S(4), 'hook'], [S(7), 'silence'], [round(tB, 2), 'battle'], [round(T[10] + 0.3, 2), 'silence'], [S(11), 'sad'], [S(12), 'hook'], [round(T[13] - 0.05, 2), 'end']]
+MUS = [[0, 'hook'], [S(2), 'build'], [S(4), 'hook'], [S(7), 'silence'], [round(tBr, 2), 'battle'], [S(12), 'build'], [S(13), 'sad'], [S(14), 'hook'], [round(T[15] - 0.05, 2), 'end']]
 caps.sort(key=lambda c_: c_['t0'])
 for cd in cards:
     if cd and cd.get('type') == 'intro':
         for c_ in caps:
             if c_['t0'] < cd['t0'] < c_['t1']: c_['t1'] = round(cd['t0'] - 0.04, 2)
 VOICE = [[f'voice/take-{k:02d}.wav', T[k]] for k in KS if os.path.exists(os.path.join(EP, 'voice', f'take-{k:02d}.wav'))]
-CLOCK = holds([[0, '11:52 PM'], [round(T[8], 2), '11:58 PM'], [round(T[10], 2), '11:59 PM'], [round(T[11], 2), '12:00 AM'], [D, '12:03 AM']])
-assert tc + 0.5 < T[11] - 0.06, ('the clue must end before the cut', tc)
+CLOCK = holds([[0, '11:52 PM'], [round(T[7], 2), '11:58 PM'], [round(T[9], 2), '11:59 PM'], [round(T[12], 2), '12:00 AM'], [D, '12:04 AM']])
+assert tc + 0.5 < T[13] - 0.06, ('the clue must end before the cut', tc)
 assert all(a_['t1'] <= b_['t0'] + 0.01 for a_, b_ in zip(caps, caps[1:])), 'captions overlap'
 ep = {
     'name': 'Infinite Dungeon · Day 21 · Minus', 'duration': D, 'fps': 30, 'night': 0, 'vignette': 0.3, 'kinetic': 1,
@@ -474,4 +518,4 @@ ep = {
 json.dump(ep, open(os.path.join(EP, 'episode.json'), 'w'), indent=1)
 print('duration', D, '· shots', len(shots), '· captions', len(caps), '· cards', len(cards), '· sfx', len(sfx))
 for k in ORDER: print(f'take {k:2d}  {T[k]:7.2f} - {END(k):7.2f}')
-print('hero', round(tLg, 2), 'thief', round(tTh, 2), 'woke', round(tWk, 2), 'beam', round(tB, 2), 'burn', round(tBu, 2), 'clue', round(tc, 2), 'two', round(t2, 2), 'xp', round(tX, 2))
+print('hero', round(tLg, 2), 'thief', round(tTh, 2), 'woke', round(tWk, 2), 'hatch', round(tEx, 2), 'burn', round(tB, 2), 'fly', round(tFl, 2), 'clue', round(tc, 2), 'two', round(t2, 2), 'xp', round(tX, 2))

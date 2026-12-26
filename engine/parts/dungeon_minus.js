@@ -47,7 +47,7 @@ function dgThiefCave21(t, clipS) {
   const u = fgE3(c), P = [lerp(TH21.c0[0], TH21.c1[0], u), lerp(TH21.c0[1], TH21.c1[1], u), DGDC.zf];
   if (bu > 0.3) dgBonePile(P, clamp((bu - 0.3) / 0.5), 21021);
   if (bu < 0.95) dgHero('archer', P, { t, f: 1, k: 1.05, run: c > 0.01 && c < 0.99 ? 0.35 : 0, ph: t * 6, atk: tt * 0.5, a: a * (1 - clamp((bu - 0.45) / 0.5)), pal: 1, fear: clamp(bu * 2), noTorch: 1 });
-  const E = ip(INC[0], INC[1], DGDC.zf + 1.5), H = ip(P[0], P[1], P[2] + 1.1);
+  const E = ip(INC[0], INC[1], DGDC.zf + (clamp(sv('mnA', 0)) > 0.5 ? 2.55 : 1.5)), H = ip(P[0], P[1], P[2] + 1.1);
   dgEmitC(clipS, () => {
     if (bl > 0.02) { ctx.save(); ctx.globalCompositeOperation = 'lighter'; const w = IS * 0.5 * Math.sin(PI * bl);
       ctx.beginPath(); ctx.moveTo(E[0], E[1]); ctx.lineTo(H[0], H[1]); ctx.strokeStyle = `rgba(255,140,40,${0.9 * Math.sin(PI * bl)})`; ctx.lineWidth = Math.max(2, w); ctx.stroke(); ctx.strokeStyle = `rgba(255,250,210,${Math.sin(PI * bl)})`; ctx.lineWidth = Math.max(1, w * 0.35); ctx.stroke();
