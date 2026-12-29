@@ -8,7 +8,7 @@ function bez3(Q, u) { const v = 1 - u; return [0, 1, 2].map(i => v * v * v * Q[0
 function dgMinus21(P, o) {                                                                   // Minus: a red dragon body, wings and tail; a green goblin head, big ears, two horns
   const t = o.t || 0, a = clamp(o.a ?? 1), k = o.k || 1, f = o.f || 1, fly = clamp(o.fly || 0), grin = clamp(o.grin ?? 1), pop = o.pop ?? 1; if (a <= 0.01) return;
   const c = ip(P[0], P[1], P[2]), s = IS * k * pop, lw = 0.045;
-  ctx.save(); ctx.globalAlpha *= a; ctx.translate(c[0], c[1]); ctx.scale(s * f, s); ctx.lineJoin = 'round'; ctx.lineCap = 'round'; ctx.strokeStyle = DGINK; ctx.lineWidth = lw;
+  ctx.save(); ctx.globalAlpha *= a * (1 - 0.92 * clamp(o.inv || 0)); ctx.translate(c[0], c[1]); ctx.scale(s * f, s); ctx.lineJoin = 'round'; ctx.lineCap = 'round'; ctx.strokeStyle = DGINK; ctx.lineWidth = lw;
   const fl = fly > 0.01 ? Math.sin(t * 16) : 0, bob = 0.03 * Math.sin(t * 5);
   ctx.translate(0, bob);
   const shape = (pts, fill) => { ctx.beginPath(); pts.forEach((q, i) => i ? ctx.lineTo(q[0], q[1]) : ctx.moveTo(q[0], q[1])); ctx.closePath(); ctx.fillStyle = fill; ctx.fill(); ctx.stroke(); };
@@ -47,9 +47,10 @@ function dgMinus21(P, o) {                                                      
   ctx.beginPath(); ctx.moveTo(-0.08, 0.09); ctx.quadraticCurveTo(0.03, 0.09 + 0.08 * grin, 0.16, 0.08); ctx.strokeStyle = DGINK; ctx.lineWidth = lw * 0.9; ctx.stroke();
   if (grin > 0.3) shape([[0.09, 0.095], [0.11, 0.145], [0.125, 0.09]], '#ffffff');                                                                            // one fang
   ctx.restore();
+  if ((o.book || 0) > 0.01 && typeof dgMinusBook22 === 'function') dgMinusBook22(o, t, lw);                                    // Day 22: the book in his hands
   ctx.restore();
   const eye = ip(P[0], P[1], P[2]), ec = [eye[0] + f * 0.04 * s, eye[1] - 0.81 * s + bob * s];
-  const fx_ = (fn) => (o.clip ? dgEmitC(o.clip, fn) : fn()); fx_(() => { glow16(ec, s * 0.4, '255,200,80', 0.35 * a); if (mk > 0.01) glow16([ec[0] + f * 0.02 * s, ec[1] + 0.45 * s], s * 0.25, '255,20,40', mk);
+  const fx_ = (fn) => (o.clip ? dgEmitC(o.clip, fn) : (o.direct ? fn() : dgEmit(fn))); fx_(() => { glow16(ec, s * 0.4, '255,200,80', 0.35 * a * (1 - clamp(o.inv || 0)) * (o.fxk ?? 1)); if (typeof dgMinusFx22 === 'function') dgMinusFx22(o, t, ec, s, f, a); if (mk > 0.01) glow16([ec[0] + f * 0.02 * s, ec[1] + 0.45 * s], s * 0.25, '255,20,40', mk);
     const pf = clamp(o.puff || 0); if (pf > 0.01) { ctx.save(); ctx.globalCompositeOperation = 'lighter'; for (let i = 0; i < 7; i++) { const ph = clamp(pf * 1.3 - i * 0.04), x = ec[0] + f * s * (0.25 + ph * 0.9), y = ec[1] + s * 0.08 + (hash(i, 77) - 0.5) * s * 0.4 * ph;
       ctx.beginPath(); ctx.arc(x, y, s * (0.07 + 0.16 * ph), 0, 7); ctx.fillStyle = `rgba(255,${150 + 80 * hash(i, 9)},40,${0.7 * (1 - ph) * Math.sin(PI * pf)})`; ctx.fill(); } ctx.restore(); } });
 }
@@ -72,15 +73,16 @@ function dgMinusCave21(t, clipS) {                                              
   const a = clamp(sv('mnA', 0)); if (a <= 0.01) return;
   const u = clamp(sv('mnU', 0)), fly = clamp(sv('mnFly', 0)), z = DGDC.zf, Q = bez3(MN21.c, u), du = bez3(MN21.c, clamp(u + 0.02));
   const P = [Q[0], Q[1], z + Q[2] + 0.15 * Math.sin(t * 4) * clamp(sv('mnBob', 0))];
+  if (sv('mnFree', 0) > 0.5) { P[0] = sv('mnPx', Q[0]); P[1] = sv('mnPy', Q[1]); P[2] = z + sv('mnPz', Q[2]) + 0.15 * Math.sin(t * 4) * clamp(sv('mnBob', 0)); }      // Day 22: anywhere in the cave
   const pop = 0.6 + 0.4 * eOut3(clamp(a * 1.4)) + 0.08 * Math.sin(PI * clamp(a * 1.4));
   const sx = ip(du[0], du[1], z + du[2])[0] - ip(Q[0], Q[1], z + Q[2])[0], f = u > 0.005 && u < 0.995 ? (sx >= 0 ? 1 : -1) : (sv('mnF', 1) >= 0 ? 1 : -1);
-  dgMinus21(P, { t, a, k: 1.5, f, fly, grin: sv('mnGrin', 1), pop, puff: sv('mnPuff', 0), mark: sv('mnKey', 0), clip: clipS });
-  dgLight(ip(P[0], P[1], P[2] + 0.8), IS * 4, [255, 170, 80], 0.5 * a, [clipS]);
+  dgMinus21(P, { t, a, k: 1.5, f, fly, grin: sv('mnGrin', 1), pop, puff: sv('mnPuff', 0), mark: sv('mnKey', 0), clip: clipS, inv: sv('mnInv', 0), book: sv('bkH', 0), bookOpen: sv('bkHO', 0), cast: sv('mnCast', 0) });
+  dgLight(ip(P[0], P[1], P[2] + 0.8), IS * 4, [255, 170, 80], 0.5 * a * (1 - clamp(sv('mnInv', 0))), [clipS]);
 }
 
-function dgTopMinus21(t) {                                                                  // at the gate: out of the doors, a loop over the avenue, then up to the wall, next to Zero
-  const g = clamp(sv('mnG', 0)), a = clamp(sv('mnA', 0)); if (a <= 0.01 || g <= 0.001) return [];
-  const Q = bez3(MN21.g, g), Qn = bez3(MN21.g, clamp(g + 0.02)), P = gtW(Q[0], Q[1], Q[2]), Pn = gtW(Qn[0], Qn[1], Qn[2]);
-  const perched = g >= 0.999, f = perched ? (sv('mnF', -1) >= 0 ? 1 : -1) : ((ip(...Pn)[0] - ip(...P)[0]) >= 0 ? 1 : -1);
-  return [{ k: gtK(Q[1]) + (perched ? 0.02 : 3), fn: () => dgMinus21(P, { t, a, k: 1.25, f, fly: perched ? 0 : 1, grin: sv('mnGrin', 1), puff: sv('mnPuff', 0), mark: sv('mnKey', 0), clip: null }) }];
+function dgTopMinus21(t) {                                                                  // at the gate: out of the doors, a loop over the avenue, then up to the wall, next to Zero (Day 22: mnQ = anywhere, gate frame)
+  const g = clamp(sv('mnG', 0)), a = clamp(sv('mnA', 0)), free = sv('mnQ', 0) > 0.5; if (a <= 0.01 || (g <= 0.001 && !free)) return [];
+  const Q = free ? [sv('mnQx', 0.95), sv('mnQy', 1.75), sv('mnQz', 6.95) + 0.12 * Math.sin(t * 4) * clamp(sv('mnBob', 0))] : bez3(MN21.g, g), Qn = free ? Q : bez3(MN21.g, clamp(g + 0.02)), P = gtW(Q[0], Q[1], Q[2]), Pn = gtW(Qn[0], Qn[1], Qn[2]);
+  const perched = !free && g >= 0.999, f = perched || free ? (sv('mnF', -1) >= 0 ? 1 : -1) : ((ip(...Pn)[0] - ip(...P)[0]) >= 0 ? 1 : -1);
+  return [{ k: gtK(Q[1]) + (perched ? 0.02 : 3), fn: () => dgMinus21(P, { t, a, k: 1.25, f, fly: free ? sv('mnFly', 1) : (perched ? 0 : 1), grin: sv('mnGrin', 1), puff: sv('mnPuff', 0), mark: sv('mnKey', 0), clip: null, inv: sv('mnInv', 0), book: sv('bkH', 0), bookOpen: sv('bkHO', 0), cast: sv('mnCast', 0) }) }];
 }

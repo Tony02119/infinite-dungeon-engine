@@ -67,7 +67,7 @@ function dragonBox(x, y, n, a, t, pulse, label) {
   c.strokeStyle = RED; c.lineWidth = 2; c.stroke();
   otext(label || 'DRAGON KING', w / 2, 9, label && label.length > 12 ? 4.6 : 5.5, RED, INK, 0, 'center', 'Inter', 800);
   const s = String(Math.round(n)).padStart(2, '0'); s.split('').forEach((d, i) => seg7(+d, 14 + i * 22, 14, 14, 24, RED));
-  otext('DAYS', w / 2, h - 3, 5, RED, INK, 0, 'center', 'Inter', 800);
+  otext(Math.round(n) === 1 ? 'DAY' : 'DAYS', w / 2, h - 3, 5, RED, INK, 0, 'center', 'Inter', 800);
   c.restore();
 }
 
@@ -180,7 +180,7 @@ function card(o, t) {
     for (const wd of words) { const tr = cur ? cur + ' ' + wd : wd; if (c.measureText(tr).width > w - 64) { lines.push(cur); cur = wd; } else cur = tr; } if (cur) lines.push(cur);
     const ta = o.typeAt != null ? t - o.typeAt : age, shown = o.typing ? Math.floor(clamp(ta / o.typing) * o.text.length) : 1e9;
     const h = 52 + lines.length * lh; rr(-w / 2, -h / 2, w, h, 14); c.fillStyle = 'rgba(16,16,18,0.93)'; c.fill(); c.strokeStyle = 'rgba(255,255,255,0.12)'; c.lineWidth = 1; c.stroke();
-    c.fillStyle = YEL; c.beginPath(); c.arc(-w / 2 + 26, -h / 2 + 24, 12, 0, 7); c.fill(); otext((o.user || '?')[0].toUpperCase(), -w / 2 + 26, -h / 2 + 30, 15, INK, INK, 0, 'center', 'Inter', 800);
+    c.fillStyle = YEL; c.beginPath(); c.arc(-w / 2 + 26, -h / 2 + 24, 12, 0, 7); c.fill(); otext(((o.user || '?').match(/[a-z0-9]/i) || ['?'])[0].toUpperCase(), -w / 2 + 26, -h / 2 + 30, 15, INK, INK, 0, 'center', 'Inter', 800);
     otext((o.noAt ? '' : '@') + o.user, -w / 2 + 46, -h / 2 + 29, 13.5, 'rgba(255,255,255,0.8)', INK, 0, 'left', 'Inter', 400);
     if (o.badge) { font(13.5, 'Inter', 400); const uw = c.measureText((o.noAt ? '' : '@') + o.user).width; font(8.5, 'Inter', 800); const bw2 = c.measureText(o.badge).width + 12; rr(-w / 2 + 52 + uw, -h / 2 + 17, bw2, 15, 7.5); c.fillStyle = YEL; c.fill(); otext(o.badge, -w / 2 + 52 + uw + bw2 / 2, -h / 2 + 27.6, 8.5, INK, INK, 0, 'center', 'Inter', 800); }
     if (o.likes != null) { const likes = Math.round((o.likes || 0) * eout(clamp(age / 0.8))); otext(String(likes), w / 2 - 16, -h / 2 + 29, 13.5, '#fff', INK, 0, 'right', 'Inter', 700);

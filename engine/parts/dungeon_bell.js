@@ -147,6 +147,8 @@ function dgRooms20(t) {
     if (typeof dgMinusFx21 === 'function') dgMinusFx21(t, P, 0.95, clipS); }
   if (clamp(sv('inBrk', 0)) < 0.5) dgDome20(I, t, gl, clipS);
   if (typeof dgThiefCave21 === 'function') dgThiefCave21(t, clipS);
+  if (typeof dgBookCave22 === 'function') dgBookCave22(t, clipS, 0);
   if (typeof dgMinusCave21 === 'function') dgMinusCave21(t, clipS);
+  if (typeof dgBookCave22 === 'function') dgBookCave22(t, clipS, 1);
   ctx.restore();
 }
