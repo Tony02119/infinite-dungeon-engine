@@ -34,6 +34,7 @@ function dgAnime22(t) {
 // ---------------------------------------------------------------- the barrier: a dome of hexagons over the gate (a sphere of radius R shows as a circle of radius IRS * R in this projection)
 function dgDome22(t) {
   const a = clamp(sv('brA', 0)); if (a <= 0.005) return;
+  if (sv('brBrk', 0) > 0.001 && typeof dgDomeBreak23 === 'function') { dgDomeBreak23(t); return; }      // Day 23: the barrier breaks
   const C = BR22.c, R = BR22.R * Math.max(0.02, eOutBack(a, 0.5)), c = gtP(C[0], C[1], 0), Rs = IRS * R * IS, ry = 0.70710678 * R * IS;
   const hit = clamp(sv('brHit', 0)), fl = clamp(sv('brFl', 0)), HN = BR22.hit, h = 0.125, q3 = 0.8660254;
   const S2 = (x, y) => { const rho = Math.min(1, Math.hypot(x, y)), phi = Math.atan2(y, x), th = rho * PI / 2, s = Math.sin(th); return gtP(C[0] + R * s * Math.cos(phi), C[1] + R * s * Math.sin(phi), R * Math.cos(th)); };
@@ -279,6 +280,7 @@ function cnBookOpen22(t) {
       if (ink > 0.5) { const k = (ink - 0.5) * 2; ctx.strokeStyle = `rgba(106,60,255,${0.65 * k})`; ctx.lineWidth = 1.6; for (let i = 1; i < 4; i++) { ctx.beginPath(); ctx.ellipse(0, 20, 98 * Math.sin(i * PI / 8), 98, 0, PI, 2 * PI); ctx.stroke(); }
         for (let i = 1; i < 3; i++) { const an = i * PI / 6.5; ctx.beginPath(); ctx.moveTo(-98 * Math.cos(an), 20 - 98 * Math.sin(an)); ctx.lineTo(98 * Math.cos(an), 20 - 98 * Math.sin(an)); ctx.stroke(); } }
       ctx.restore(); scrib(26, -140, 186, 2, 2323, 0.5); }
+    else if (pg >= 4 && typeof cnPage23 === 'function') cnPage23(pg, t, BRN, INK, scrib);                                   // Day 23: REALITY (4), the chapters with their seals opening (5)
     else if (pg === 3) {                                                                         // the chapters: I is open, three are locked
       ctx.fillStyle = BRN; ctx.textAlign = 'center'; ctx.font = '400 22px Anton'; ctx.fillText('CHAPTERS', -118, -116); ctx.strokeStyle = BRN; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(-184, -104); ctx.lineTo(-52, -104); ctx.stroke();
       ctx.font = '400 88px Anton'; ctx.fillStyle = '#5a2fe0'; ctx.fillText('I', -118, -8); ctx.font = '400 34px Anton'; ctx.fillText('BARRIERS', -118, 34);

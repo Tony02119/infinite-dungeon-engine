@@ -259,6 +259,7 @@ function dgActors(zone, t) {
   if (typeof dgActorsQ === 'function') for (const a of dgActorsQ(zone, t, clipS, lclip)) out.push(a);
   if (typeof dgActorsR === 'function') for (const a of dgActorsR(zone, t, clipS, lclip)) out.push(a);
   if (typeof dgActorsT === 'function') for (const a of dgActorsT(zone, t, clipS, lclip)) out.push(a);
+  if (typeof dgActorsZ23 === 'function') for (const a of dgActorsZ23(zone, t, clipS, lclip)) out.push(a);
   return out;
 }
 // ---------------------------------------------------------------- props of the chamber: bone piles, the loot the heroes left

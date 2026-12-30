@@ -70,7 +70,7 @@ function dgHatchFx21(t, clipS) {                                                
 
 function dgMinusCave21(t, clipS) {                                                          // Minus in the gold cave: hovering over the incubator, then flying out over the dragon
   dgHatchFx21(t, clipS);
-  const a = clamp(sv('mnA', 0)); if (a <= 0.01) return;
+  const a = clamp(sv('mnA', 0)); if (a <= 0.01 || sv('mnOut', 0) > 0.5) return;                      // mnOut (Day 23): he is not in the cave (mnA is also the Minotaur's)
   const u = clamp(sv('mnU', 0)), fly = clamp(sv('mnFly', 0)), z = DGDC.zf, Q = bez3(MN21.c, u), du = bez3(MN21.c, clamp(u + 0.02));
   const P = [Q[0], Q[1], z + Q[2] + 0.15 * Math.sin(t * 4) * clamp(sv('mnBob', 0))];
   if (sv('mnFree', 0) > 0.5) { P[0] = sv('mnPx', Q[0]); P[1] = sv('mnPy', Q[1]); P[2] = z + sv('mnPz', Q[2]) + 0.15 * Math.sin(t * 4) * clamp(sv('mnBob', 0)); }      // Day 22: anywhere in the cave

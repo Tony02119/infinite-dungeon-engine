@@ -66,6 +66,7 @@ function dragonBox(x, y, n, a, t, pulse, label) {
   c.shadowColor = 'rgba(239,90,74,0.7)'; c.shadowBlur = 12; rr(0, 0, w, h, 6); c.fillStyle = 'rgba(24,6,6,0.82)'; c.fill(); c.shadowBlur = 0;
   c.strokeStyle = RED; c.lineWidth = 2; c.stroke();
   otext(label || 'DRAGON KING', w / 2, 9, label && label.length > 12 ? 4.6 : 5.5, RED, INK, 0, 'center', 'Inter', 800);
+  if (typeof n === 'string') { const bl = (t * 2) % 1 < 0.6 ? 1 : 0.45; c.globalAlpha = a * bl; otext(n, w / 2, 37, 19, RED, INK, 0, 'center'); c.globalAlpha = a; c.restore(); return; }            // Day 23: a word instead of the days (HERE)
   const s = String(Math.round(n)).padStart(2, '0'); s.split('').forEach((d, i) => seg7(+d, 14 + i * 22, 14, 14, 24, RED));
   otext(Math.round(n) === 1 ? 'DAY' : 'DAYS', w / 2, h - 3, 5, RED, INK, 0, 'center', 'Inter', 800);
   c.restore();
@@ -338,6 +339,10 @@ function card(o, t) {
     otext(flip >= 0 ? (o.label || 'THE LEGENDARY HERO') : (o.label0 || 'HE ARRIVES ON DAY'), 0, -h / 2 + 28, 17, RED, INK, 0, 'center', 'Inter', 800);
     s2.split('').forEach((d, i) => seg7(+d, -(s2.length * 58 - 16) / 2 + i * 58, -h / 2 + 46, 42, 72, RED));
     otext(flip >= 0 ? (o.unit || 'DAYS LEFT') : (o.unit0 || 'OF THE DUNGEON'), 0, h / 2 - 14, 17, RED, INK, 0, 'center', 'Inter', 800);
+  } else if (o.type === 'slam') {                               // Day 23: a title that slams in (l1 small, l2 huge), tilted
+    const e2 = 1 + 1.6 * Math.exp(-age / 0.07), sh = age < 0.3 ? Math.sin(age * 90) * 5 * (1 - age / 0.3) : 0; c.translate(sh, 0); c.rotate(o.rot ?? -0.05); c.scale(e2, e2);
+    if (o.l1) { font(26); const w1 = c.measureText(o.l1).width + 30; rr(-w1 / 2, -86, w1, 36, 6); c.fillStyle = o.col1 || YEL; c.fill(); c.strokeStyle = INK; c.lineWidth = 3; c.stroke(); otext(o.l1, 0, -59, 26, INK, INK, 0); }
+    otext(o.l2 || '', 0, 28, o.size || 92, o.col2 || '#fff', INK, 14); if (o.l3) otext(o.l3, 0, 66, 24, o.col3 || RED, INK, 6);
   } else if (o.type === 'label') {                              // small screen label (e.g. "GOBLINS 127")
     font(12); const w = c.measureText(o.text).width + 22; rr(-w / 2, -11, w, 22, 6); c.fillStyle = o.bg || 'rgba(70,10,10,0.9)'; c.fill(); c.strokeStyle = o.border || RED; c.lineWidth = 1.2; c.stroke();
     otext(o.text, 0, 5, 12, '#fff', INK, 0);

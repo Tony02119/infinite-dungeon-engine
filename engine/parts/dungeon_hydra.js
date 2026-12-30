@@ -94,6 +94,7 @@ function dgHydraRoom17(t) {
     for (let i = 0; i < 10; i++) { const y = A.y0 + (-A.y0) * hash(i, 9941), x0 = A.px0 + (A.px1 - A.px0) * ((hash(i, 9942) + t * 0.03 * (0.5 + hash(i, 9943))) % 1); line([ip(x0, y, zl), ip(x0 + 1.2, y, zl)], 'rgba(140,220,220,0.22)', Math.max(0.6, IS * 0.04)); }
     ctx.restore(); }
   dgHydra17(A, t, clipS, zl);
+  if (typeof dgHeroRoom23 === 'function') dgHeroRoom23(3, t, clipS);
   const sp = clamp(sv('hySpl', 0)); if (sp > 0.01 && sp < 0.99) { const c = ip(HYB[0], HYB[1] + 0.5, zl); for (let i = 0; i < 40; i++) { const an = 2 * PI * hash(i, 9951), r = (1.5 + 3 * hash(i, 9952)) * sp, up = (2 + 4 * hash(i, 9953)) * sp - 6 * sp * sp, q = ip(HYB[0] + Math.cos(an) * r, HYB[1] + Math.sin(an) * r * 0.6, zl + Math.max(0, up));
       ctx.beginPath(); ctx.arc(q[0], q[1], Math.max(0.8, IS * (0.06 + 0.08 * hash(i, 9954))), 0, 7); ctx.fillStyle = `rgba(170,240,240,${0.9 * (1 - sp)})`; ctx.fill(); }
     ctx.beginPath(); ctx.ellipse(c[0], c[1], IS * (1 + 4 * sp), IS * (0.5 + 2 * sp), 0, 0, 7); ctx.strokeStyle = `rgba(190,250,250,${0.8 * (1 - sp)})`; ctx.lineWidth = IS * 0.1; ctx.stroke(); }

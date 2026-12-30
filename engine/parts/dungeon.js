@@ -377,11 +377,13 @@ function renderDungeon(t) {
   if (sv('vcu', 0) > 0.5 && typeof renderVisorCU === 'function') { renderVisorCU(t); post23(t); return; }
   if (sv('mapCU', 0) > 0.5 && typeof renderMapCU === 'function') { renderMapCU(t); if (typeof dgOverlay === 'function') dgOverlay(t); post23(t); return; }
   if (sv('coinCU', 0) > 0.5 && typeof renderCoinCU === 'function') { renderCoinCU(t); if (typeof dgOverlay === 'function') dgOverlay(t); post23(t); return; }
-  if (sv('cn22', 0) > 0.5 && typeof dgCine22 === 'function') { dgCine22(t); if (typeof dgAnime22 === 'function') dgAnime22(t); post23(t); return; }      // Day 22: flat cut-ins
-  if (sv('dgVista', 0) > 0.5 && typeof dgVista === 'function') { dgVista(t); if (typeof dgAnime22 === 'function') dgAnime22(t); post23(t); return; }
+  if (sv('cn23', 0) > 0.5 && typeof dgCine23 === 'function') { dgCine23(t); if (typeof dgAnime22 === 'function') dgAnime22(t); if (typeof dgFx23 === 'function') dgFx23(t); post23(t); return; }      // Day 23: the hero's cut-ins
+  if (sv('cn22', 0) > 0.5 && typeof dgCine22 === 'function') { dgCine22(t); if (typeof dgAnime22 === 'function') dgAnime22(t); if (typeof dgFx23 === 'function') dgFx23(t); post23(t); return; }      // Day 22: flat cut-ins
+  if (sv('dgVista', 0) > 0.5 && typeof dgVista === 'function') { dgVista(t); if (typeof dgAnime22 === 'function') dgAnime22(t); if (typeof dgFx23 === 'function') dgFx23(t); post23(t); return; }
   dgBackdrop(t); dgTop(t); dgFaces(t); dgTunnel(t); if (typeof dgPit === 'function') dgPit(t); if (typeof dgCrypt === 'function') dgCrypt(t); if (typeof dgArmory === 'function') { dgArmory(t); if (typeof dgCurseRoom === 'function') dgCurseRoom(t); dgLabRoom(t); if (typeof dgHeartRoom === 'function') dgHeartRoom(t); if (typeof dgAcidRoom === 'function') dgAcidRoom(t); if (typeof dgRooms17 === 'function') dgRooms17(t); if (typeof dgRooms18 === 'function') dgRooms18(t); if (typeof dgRooms20 === 'function') dgRooms20(t); if (typeof dgOssRoom === 'function') { dgOssRoom(t); dgForgeRoom(t); if (typeof dgMintRoom === 'function') dgMintRoom(t); } } dgRoom(t); if (typeof dgDeep === 'function') dgDeep(t);
+  if (typeof dgWorldFx23 === 'function') dgWorldFx23(t);
   dgLightPass(t);
   dgVeins(t); for (const f of DGEMIT) f();
   if (typeof dgOverlay === 'function') dgOverlay(t);
-  dgAtmos(t); if (typeof dgAnime22 === 'function') dgAnime22(t); post23(t);
+  dgAtmos(t); if (typeof dgAnime22 === 'function') dgAnime22(t); if (typeof dgFx23 === 'function') dgFx23(t); post23(t);
 }

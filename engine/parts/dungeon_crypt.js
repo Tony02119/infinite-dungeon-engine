@@ -4,7 +4,7 @@
 // The night: a knight, an archer and a priest. The priest's light shatters the patrol, the necromancer raises it again (all but one: burnt to ash);
 // the archer steps on the loose stone; the knight goes on alone to the door of the Heart room.
 // ST keys · dgCrypt 0..1 (0..0.5 dug, 0.5..0.85 walls, 0.85..1 furnished) · dgCryptA (light of the crypt) · cryHole 0..1 (the stairwell in coil 3)
-//   arrow wall: dgArrow 0..1 (built) · dgPlate 0..1 (the stone sinks) · qVolley 0..1 (the arrows fly) · arrGhost 0..1 (blueprint of the volley)
+//   arrow wall: dgArrow 0..1 (built) · dgPlate 0..1 (the stone sinks) · qVolley 0..1 (the arrows fly; Day 23: qVP [x, y, z] = one target for the whole volley) · arrGhost 0..1 (blueprint of the volley)
 //   necromancer: nu (metres on the heroes' way) or nx ny nz · nf · nA · nWalk · nCast 0..1 (raises his hand) · nFire 0..1 · nStaff
 //   heroes of night 4: qu (the knight, metres on the heroes' way), qGap, qku/qau/qpu (own positions), qdir, qrun, qkA/qaA/qpA, qkf/qaf/qpf, qkAtk/qaAtk/qpAtk (fighting)
 //     qaDown/qpDown 0..1 (they fall) · qLight 0..1 (the priest's light) · qkArrows 0..1 (arrows in the knight's shield) · qFear
@@ -212,7 +212,7 @@ function dgActorsC(zone, t, clipS, lclip) {
         return r; }) });
       tg.push([P[0], P[1], P[2] + 1.0]); });
     QTG = tg; }
-  { const v = sv('qVolley', 0); if (zone === 'tun' && v > 0.001) { const tg = ST.qVT || (ST.qu != null ? QTG.slice(1).concat(QTG.slice(0, 1)) : []); out.push({ k: 99, fn: () => dgVolley(v, tg, clipS) }); } }
+  { const v = sv('qVolley', 0); if (zone === 'tun' && v > 0.001) { const tg = ST.qVT || (ST.qVP ? [ST.qVP] : (ST.qu != null ? QTG.slice(1).concat(QTG.slice(0, 1)) : [])); out.push({ k: 99, fn: () => dgVolley(v, tg, clipS) }); } }
   if (ST.ashP != null && dgVisIn(ST.ashP, zone) >= 0.3) { const P = ST.ashP; out.push({ k: P[0] + P[1] - 0.1, fn: () => dgAsh(P, sv('ashA', 1), sv('ashBurn', 0), t, clipS) }); }
   if (ST.urnP != null && dgVisIn(ST.urnP, zone) >= 0.3) { const P = ST.urnP; const ua = clamp(sv('urnA', 1)); if (ua > 0.01) out.push({ k: P[0] + P[1] + 0.05, fn: () => { const q = ip(P[0], P[1], P[2]); dgShadow(P, 0.2, 0.35); dgUrn(q, IS * 0.36, undefined, sv('urnEmpty', 0) > 0.5); dgEmitC(clipS, () => glow16([q[0], q[1] - IS * 0.2], IS * 0.9, '255,214,140', 0.25 * sv('urnGlow', 0) * (sv('urnEmpty', 0) > 0.5 ? 0 : 1))); } }); }
   if (ST.kshP != null && dgVisIn(ST.kshP, zone) >= 0.3) { const P = ST.kshP, ka = clamp(sv('kshA', 1)); if (ka > 0.01) out.push({ k: P[0] + P[1] - 0.2, fn: () => { const c = ip(P[0], P[1], P[2] + 0.03), rx = 0.44 * IRS * IS, ry = rx * 0.577;                // the knight's shield, left at the door, full of arrows

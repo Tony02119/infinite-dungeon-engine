@@ -40,7 +40,7 @@ def main(video, wav, out):
     I, P = loud(out)
     if P > -1.0:
         tmp = out.replace('.mp4', '.tmp.mp4')
-        run('ffmpeg', '-v', 'error', '-y', '-i', out, '-c:v', 'copy', '-af', 'volume=-1.2dB,alimiter=limit=0.79:attack=1:release=60', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', tmp)
+        run('ffmpeg', '-v', 'error', '-y', '-i', out, '-c:v', 'copy', '-af', 'alimiter=limit=0.77:attack=1:release=60:level=false', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', tmp)
         subprocess.run(['mv', tmp, out]); I, P = loud(out)
     bl = run('ffmpeg', '-v', 'info', '-i', out, '-vf', 'blackdetect=d=0.05:pix_th=0.06', '-an', '-f', 'null', '-').stderr.count('black_start')
     fr = run('ffmpeg', '-v', 'info', '-i', out, '-vf', 'freezedetect=n=0.0008:d=0.5', '-an', '-f', 'null', '-').stderr.count('freeze_start')

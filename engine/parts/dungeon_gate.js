@@ -213,5 +213,6 @@ function dgTopG(t) {
   if (typeof dgTopM21 === 'function') for (const a of dgTopM21(t)) out.push(a);
   if (typeof dgTopMinus21 === 'function') for (const a of dgTopMinus21(t)) out.push(a);
   if (typeof dgTopBook22 === 'function') for (const a of dgTopBook22(t)) out.push(a);
+  if (typeof dgTopHero23 === 'function') for (const a of dgTopHero23(t)) out.push(a);
   return out;
 }
