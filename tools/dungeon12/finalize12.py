@@ -40,7 +40,9 @@ def main(video, wav, out):
     I, P = loud(out)
     if P > -1.0:
         tmp = out.replace('.mp4', '.tmp.mp4')
-        run('ffmpeg', '-v', 'error', '-y', '-i', out, '-c:v', 'copy', '-af', 'alimiter=limit=0.77:attack=1:release=60:level=false', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', tmp)
+        # 31 Dec 2026 (Day 23, Adam): start again from the wav, limiter at 192 kHz, ONE AAC encode (a second encode of the AAC overshot to +2.8 dB on a hard impact)
+        run('ffmpeg', '-v', 'error', '-y', '-i', out, '-i', wav, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', ln + ',aresample=192000,alimiter=limit=0.74:attack=2:release=60:level=false,aresample=48000',
+            '-ar', '48000', '-c:a', 'aac', '-b:a', '320k', '-movflags', '+faststart', '-shortest', tmp)
         subprocess.run(['mv', tmp, out]); I, P = loud(out)
     bl = run('ffmpeg', '-v', 'info', '-i', out, '-vf', 'blackdetect=d=0.05:pix_th=0.06', '-an', '-f', 'null', '-').stderr.count('black_start')
     fr = run('ffmpeg', '-v', 'info', '-i', out, '-vf', 'freezedetect=n=0.0008:d=0.5', '-an', '-f', 'null', '-').stderr.count('freeze_start')
