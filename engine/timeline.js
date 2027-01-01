@@ -73,7 +73,7 @@ function stateAt(ep, t) {
   if (ep.hud && t >= (ep.hud.from ?? 0) && t < (ep.hud.to ?? 1e9) && !shot.noHud) {
     const H = ep.hud, ck = clockAt(H.clock, t);
     ov.hud = { day: H.day, ...ck, villagers: keyed(H.villagers, t, 'linear'), houses: keyed(H.houses, t, 'linear'), dragon: keyed(H.dragon, t, 'linear'), rules: keyed(H.rules, t, 'linear'),
-      alpha: clamp((t - (H.from ?? 0)) / 0.25), dungeon: H.dungeon, sea: H.sea, place: H.place, boxLabel: H.boxLabel, evoName: H.evoName, evoMax: H.evoMax, evoUnit: H.evoUnit, builds: H.builds, labels: H.labels, evo: H.evo != null ? keyed(H.evo, t, 'linear') : 0 };
+      alpha: clamp((t - (H.from ?? 0)) / 0.25), dungeon: H.dungeon, sea: H.sea, place: H.place, boxLabel: H.boxLabel, evoName: Array.isArray(H.evoName) ? H.evoName.filter(q => t >= q[0]).pop()[1] : H.evoName, evoMax: H.evoMax, evoUnit: H.evoUnit, builds: H.builds, labels: H.labels, evo: H.evo != null ? keyed(H.evo, t, 'linear') : 0 };
     if (H.boxWord) ov.hud.dragon = H.boxWord;                                                                    // Day 23: a word in the box instead of the days
     const pulse = (H.dragonPulse || []).filter(p => t >= p).pop(); if (pulse != null) ov.hud.dragonPulse = t - pulse;
     const dl = (H.deltas || []).find(x => t >= x.t0 && t < x.t0 + 1.2); if (dl) ov.hud.delta = { text: dl.text, color: dl.color, at: dl.at, u: (t - dl.t0) / 1.2 };

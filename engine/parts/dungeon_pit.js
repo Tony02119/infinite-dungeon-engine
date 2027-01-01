@@ -61,7 +61,7 @@ function dgTunnelX(t, items, scr) {
 }
 // ---------------------------------------------------------------- the slimes
 function dgSlime(P, o) {
-  o = o || {}; const t = o.t || 0, k = o.k || 1, a = clamp(o.a ?? 1), col = o.col || [120, 230, 80], eat = clamp(o.eat || 0), inner = clamp(o.inner || 0), sd = o.sd || 0; if (a <= 0.01) return;
+  o = o || {}; const evs = o.ev ?? evOn('evSl'), t = o.t || 0, k = (o.k || 1) * (evs ? 1 + 0.75 * (o.ev ?? evPop('evSl')) : 1), a = clamp(o.a ?? 1), col = o.col || [120, 230, 80], eat = clamp(o.eat || 0), inner = clamp(o.inner || 0), sd = o.sd || 0; if (a <= 0.01) return;
   const ph = t * 2.4 + sd, wob = Math.sin(ph), sq = o.sq || 0, w = 0.42 * (1 + 0.38 * eat), h = 0.6 * (1 + 0.45 * eat), sx = (1 + 0.07 * wob + 0.25 * sq), sy = (1 - 0.07 * wob - 0.3 * sq);
   dgShadow(P, 0.46 * k * (1 + 0.3 * eat), 0.32 * a);
   const p = dgIn(P, o.f || 1, k, () => { ctx.globalAlpha *= a; ctx.scale(sx, sy);
@@ -77,10 +77,11 @@ function dgSlime(P, o) {
     const lx = 0.04 * (o.lookx || 0), ly = 0.05 * (o.look || 0), ey = -h * 0.56 + ly, ew = 0.17 * (1 + 0.3 * eat);
     for (const ex of [-ew, ew]) { ctx.beginPath(); ctx.ellipse(ex + lx * 0.5, ey, 0.085, 0.1, 0, 0, 2 * PI); ctx.fillStyle = '#fbfff4'; ctx.fill(); ctx.strokeStyle = '#121018'; ctx.lineWidth = 0.022; ctx.stroke();       // big white eyes, dark pupils
       ctx.beginPath(); ctx.ellipse(ex + lx * 1.4, ey + 0.02 + ly * 0.6, 0.042, 0.055, 0, 0, 2 * PI); ctx.fillStyle = '#121018'; ctx.fill(); ctx.beginPath(); ctx.arc(ex + lx * 1.4 - 0.014, ey - 0.006 + ly * 0.6, 0.014, 0, 7); ctx.fillStyle = '#fff'; ctx.fill(); }
-    const m = clamp(o.mouth || 0), my = ey + 0.17;
+    const m = Math.max(clamp(o.mouth || 0), evs ? 0.9 : 0), my = ey + 0.17;
     if (m > 0.05) { ctx.beginPath(); ctx.moveTo(-0.2 + lx, my - 0.02); ctx.quadraticCurveTo(lx, my + 0.02 + 0.16 * m, 0.2 + lx, my - 0.02); ctx.quadraticCurveTo(lx, my + 0.01, -0.2 + lx, my - 0.02); ctx.closePath(); ctx.fillStyle = '#3a0f2a'; ctx.fill(); ctx.strokeStyle = '#121018'; ctx.lineWidth = 0.022; ctx.stroke();   // a wide grin, open
       ctx.fillStyle = '#fbfff4'; for (const tx of [-0.12, -0.04, 0.04, 0.12]) { ctx.beginPath(); ctx.moveTo(tx - 0.025 + lx, my - 0.005); ctx.lineTo(tx + lx, my + 0.045 * m); ctx.lineTo(tx + 0.025 + lx, my - 0.005); ctx.closePath(); ctx.fill(); } }
     else { ctx.beginPath(); ctx.moveTo(-0.11 + lx, my); ctx.quadraticCurveTo(lx, my + 0.06, 0.11 + lx, my); ctx.strokeStyle = '#121018'; ctx.lineWidth = 0.025; ctx.stroke(); }
+    if (evs) slCrown24(w, h, t);                                                                 // Day 24: a slime king
   });
   const c = [p[0], p[1] - IS * k * h * 0.45];
   dgLight(c, IS * k * 3.6, col, 0.75 * a, o.lclip); dgEmitC(o.clip, () => glow16(c, IS * k * 0.95, `${col[0]},${col[1]},${col[2]}`, 0.28 * a));

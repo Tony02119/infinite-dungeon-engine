@@ -24,9 +24,9 @@ function dgFloor17(u0, u1, y0, cell, rgb, sd) { ctx.fillStyle = '#25222c'; ctx.f
   for (let j = 0, y = y0; y < -0.05; j++, y += cell) for (let i = 0, x = u0 - (j % 2) * cell / 2; x < u1; i++, x += cell) { const a = Math.max(x, u0), c = Math.min(x + cell, u1); if (c - a < 0.1) continue; ctx.fillStyle = rgbk(rgb, 0.78 + 0.25 * hash(i * 31 + j, sd)); ctx.fillRect(a + 0.03, y + 0.03, c - a - 0.06, cell - 0.06); } }
 
 // ---------------------------------------------------------------- the hydra
-function dgHydraHead17(h, ang, s, roar, t, i) {                                                     // screen point h, direction ang (rad), size s (px)
+function dgHydraHead17(h, ang, s, roar, t, i, ev) {                                                     // screen point h, direction ang (rad), size s (px)
   ctx.save(); ctx.translate(h[0], h[1]); ctx.rotate(ang); if (Math.cos(ang) < 0) ctx.scale(1, -1); ctx.scale(s, s);
-  const open = clamp(0.06 + 0.07 * Math.sin(t * 2.1 + i) + 0.62 * roar), lw = 0.05, sk = '#2f7f6a', skD = '#1f5a4c';
+  const open = clamp(0.06 + 0.07 * Math.sin(t * 2.1 + i) + 0.62 * roar), lw = 0.05, evs = ev ?? evOn('evHy'), sk = evs ? '#6a2f8a' : '#2f7f6a', skD = evs ? '#3f1a58' : '#1f5a4c';
   for (const sgn of [-1, 1]) { ctx.beginPath(); ctx.moveTo(-0.25, -0.18); ctx.quadraticCurveTo(-0.62, -0.42 - 0.1 * sgn, -0.95, -0.38 - 0.18 * sgn); ctx.quadraticCurveTo(-0.6, -0.3, -0.18, -0.08); ctx.closePath(); ctx.fillStyle = sgn < 0 ? '#d9cfa8' : '#c4b88e'; ctx.fill(); ctx.strokeStyle = DGINK; ctx.lineWidth = lw; ctx.stroke(); }
   ctx.save(); ctx.translate(0.05, 0.12); ctx.rotate(open * 0.75);                                     // the lower jaw
   ctx.beginPath(); ctx.moveTo(-0.15, -0.02); ctx.quadraticCurveTo(0.45, 0.16, 0.92, 0.04); ctx.lineTo(0.9, -0.04); ctx.quadraticCurveTo(0.4, 0.02, -0.15, -0.1); ctx.closePath(); ctx.fillStyle = skD; ctx.fill(); ctx.strokeStyle = DGINK; ctx.lineWidth = lw; ctx.stroke();
@@ -34,37 +34,37 @@ function dgHydraHead17(h, ang, s, roar, t, i) {                                 
   ctx.restore();
   if (open > 0.12) { ctx.beginPath(); ctx.moveTo(0.0, 0.08); ctx.lineTo(0.88, 0.06); ctx.lineTo(0.88, 0.06 + 0.6 * Math.sin(open * 0.75)); ctx.closePath(); ctx.fillStyle = '#7a1420'; ctx.fill(); }
   ctx.beginPath(); ctx.moveTo(-0.5, 0.05); ctx.quadraticCurveTo(-0.5, -0.36, -0.05, -0.36); ctx.quadraticCurveTo(0.55, -0.3, 0.98, -0.06); ctx.quadraticCurveTo(1.02, 0.08, 0.9, 0.12); ctx.quadraticCurveTo(0.4, 0.12, -0.1, 0.18); ctx.quadraticCurveTo(-0.45, 0.2, -0.5, 0.05); ctx.closePath();
-  const g = ctx.createLinearGradient(0, -0.36, 0, 0.18); g.addColorStop(0, '#46a083'); g.addColorStop(1, sk); ctx.fillStyle = g; ctx.fill(); ctx.strokeStyle = DGINK; ctx.lineWidth = lw; ctx.stroke();
+  const g = ctx.createLinearGradient(0, -0.36, 0, 0.18); g.addColorStop(0, evs ? '#a254c8' : '#46a083'); g.addColorStop(1, sk); ctx.fillStyle = g; ctx.fill(); ctx.strokeStyle = DGINK; ctx.lineWidth = lw; ctx.stroke();
   for (let k = 0; k < 4; k++) { const x = 0.15 + k * 0.16; ctx.beginPath(); ctx.moveTo(x, 0.12); ctx.lineTo(x + 0.035, 0.22); ctx.lineTo(x + 0.07, 0.12); ctx.closePath(); ctx.fillStyle = '#f4efe0'; ctx.fill(); }
   ctx.beginPath(); ctx.moveTo(-0.05, -0.2); ctx.quadraticCurveTo(0.25, -0.34, 0.5, -0.22); ctx.strokeStyle = skD; ctx.lineWidth = 0.07; ctx.stroke();                        // the brow ridge
-  ctx.beginPath(); ctx.ellipse(0.3, -0.15, 0.1, 0.06, -0.15, 0, 7); ctx.fillStyle = '#ffe14a'; ctx.fill(); ctx.strokeStyle = DGINK; ctx.lineWidth = 0.03; ctx.stroke();
+  ctx.beginPath(); ctx.ellipse(0.3, -0.15, evs ? 0.12 : 0.1, evs ? 0.075 : 0.06, -0.15, 0, 7); ctx.fillStyle = evs ? '#ff4a7a' : '#ffe14a'; ctx.fill(); ctx.strokeStyle = DGINK; ctx.lineWidth = 0.03; ctx.stroke();
   ctx.beginPath(); ctx.ellipse(0.31, -0.15, 0.018, 0.05, 0, 0, 7); ctx.fillStyle = '#1a1206'; ctx.fill();
   ctx.beginPath(); ctx.arc(0.86, -0.04, 0.025, 0, 7); ctx.fillStyle = '#0c1a16'; ctx.fill();
-  for (let k = 0; k < 4; k++) { ctx.beginPath(); ctx.moveTo(-0.42 + k * 0.1, -0.22 - 0.03 * k); ctx.lineTo(-0.5 + k * 0.1, -0.42 - 0.04 * k); ctx.lineTo(-0.34 + k * 0.1, -0.25 - 0.03 * k); ctx.closePath(); ctx.fillStyle = '#7fd6b4'; ctx.fill(); ctx.strokeStyle = DGINK; ctx.lineWidth = 0.025; ctx.stroke(); }
+  for (let k = 0; k < 4; k++) { ctx.beginPath(); ctx.moveTo(-0.42 + k * 0.1, -0.22 - 0.03 * k); ctx.lineTo(-0.5 + k * 0.1, -0.42 - 0.04 * k); ctx.lineTo(-0.34 + k * 0.1, -0.25 - 0.03 * k); ctx.closePath(); ctx.fillStyle = evs ? '#ffcf4a' : '#7fd6b4'; ctx.fill(); ctx.strokeStyle = DGINK; ctx.lineWidth = 0.025; ctx.stroke(); }
   const m = ctx.getTransform(), eye = [(m.a * 0.3 + m.c * -0.15 + m.e) / dpr, (m.b * 0.3 + m.d * -0.15 + m.f) / dpr];
   ctx.restore(); return eye;
 }
 function dgHydra17(R, t, clipS, zl) {
   const a = clamp(sv('hyA', 0)); if (a <= 0.01) return; const roar = clamp(sv('hyRoar', 0)), look = sv('hyLook', 0), N = Math.round(sv('hyN', 5)), e = fgE3(a);
-  const heads = [];
-  for (let i = 0; i < 5; i++) { const c = i - 2, sw = Math.sin(t * 1.25 + i * 1.7), sw2 = Math.sin(t * 1.6 + i * 2.3), ri = clamp(e * 1.25 - Math.abs(c) * 0.08);
+  const heads = [], evs = evOn('evHy'), ep = evs ? evPop('evHy') : 0, NH = evs ? 9 : 5;
+  for (let i = 0; i < NH; i++) { const c = evs ? (i - 4) * lerp(0.5, 0.66, ep) : i - 2, sw = Math.sin(t * 1.25 + i * 1.7), sw2 = Math.sin(t * 1.6 + i * 2.3), ri = clamp(e * 1.25 - Math.abs(c) * 0.08);
     const D = [-0.3 + 0.12 * c, 0.9 - 0.05 * c, -0.22 - 0.04 * Math.abs(c)], L = Math.hypot(D[0], D[1], D[2]); D[0] /= L; D[1] /= L; D[2] /= L;
     const B = [HYB[0] + c * 0.4, HYB[1] - c * 0.3, zl - 0.4];
-    const H = [HYB[0] + 0.2 + c * 0.85 + 0.3 * sw + 0.5 * look + D[0] * 1.0 * roar, HYB[1] + 0.5 - c * 0.7 + D[1] * 1.0 * roar, zl - 0.8 + ri * (4.5 + 0.6 * (i % 2) - 0.4 * Math.abs(c) + 0.2 * sw2 - 0.5 * roar)];
-    heads.push({ i, B, H, ri, D }); }
-  const order = heads.filter(h => h.i < N).sort((p, q) => (p.H[0] + p.H[1]) - (q.H[0] + q.H[1]));
-  for (const { i, B, H, ri, D } of order) { if (ri <= 0.01) continue;
+    const H = [HYB[0] + 0.2 + c * 0.85 + 0.3 * sw + 0.5 * look + D[0] * 1.0 * roar, HYB[1] + 0.5 - c * 0.7 + D[1] * 1.0 * roar, zl - 0.8 + ri * (4.5 + 0.5 * ep + (0.6 + 0.9 * ep) * (i % 2) - 0.4 * Math.abs(c) + 0.2 * sw2 - 0.5 * roar)];
+    heads.push({ i, c, B, H, ri, D }); }
+  const order = heads.filter(h => h.i < (evs ? 9 : N)).sort((p, q) => (p.H[0] + p.H[1]) - (q.H[0] + q.H[1]));
+  for (const { i, c, B, H, ri, D } of order) { if (ri <= 0.01) continue;
     const P1 = [B[0] - 0.2, B[1] - 0.2, B[2] + 3.6 * ri], P2 = [H[0] - D[0] * 1.4, H[1] - D[1] * 1.4, H[2] - D[2] * 1.4 + 0.3 * ri], pts = [];
     for (let k = 0; k <= 18; k++) { const u = k / 18, w = 1 - u; pts.push([w * w * w * B[0] + 3 * w * w * u * P1[0] + 3 * w * u * u * P2[0] + u * u * u * H[0], w * w * w * B[1] + 3 * w * w * u * P1[1] + 3 * w * u * u * P2[1] + u * u * u * H[1], w * w * w * B[2] + 3 * w * w * u * P1[2] + 3 * w * u * u * P2[2] + u * u * u * H[2]]); }
     const S = pts.map(p => ip(p[0], p[1], p[2])), wid = u => IS * lerp(1.05, 0.5, u);
     ctx.lineCap = 'round'; ctx.lineJoin = 'round';
     for (let k = 0; k < 18; k++) { if (pts[k + 1][2] < zl - 0.05) continue; line([S[k], S[k + 1]], DGINK, wid(k / 18) + IS * 0.1); }
-    for (let k = 0; k < 18; k++) { if (pts[k + 1][2] < zl - 0.05) continue; line([S[k], S[k + 1]], k % 2 ? '#2f7f6a' : '#2b7563', wid(k / 18)); }
-    for (let k = 0; k < 18; k++) { if (pts[k + 1][2] < zl - 0.05) continue; const o = wid(k / 18) * 0.28; line([[S[k][0] + o, S[k][1] + o * 0.3], [S[k + 1][0] + o, S[k + 1][1] + o * 0.3]], '#e2d4a2', wid(k / 18) * 0.3); }
-    for (let k = 2; k < 17; k += 2) { if (pts[k][2] < zl) continue; const q = S[k], r = wid(k / 18) * 0.16; ctx.beginPath(); ctx.arc(q[0] - wid(k / 18) * 0.18, q[1] - r, r, 0, 7); ctx.fillStyle = 'rgba(120,210,170,0.45)'; ctx.fill(); }
+    for (let k = 0; k < 18; k++) { if (pts[k + 1][2] < zl - 0.05) continue; line([S[k], S[k + 1]], evs ? (k % 2 ? '#6a2f8a' : '#5a2778') : k % 2 ? '#2f7f6a' : '#2b7563', wid(k / 18)); }
+    for (let k = 0; k < 18; k++) { if (pts[k + 1][2] < zl - 0.05) continue; const o = wid(k / 18) * 0.28; line([[S[k][0] + o, S[k][1] + o * 0.3], [S[k + 1][0] + o, S[k + 1][1] + o * 0.3]], evs ? '#ffcf6a' : '#e2d4a2', wid(k / 18) * 0.3); }
+    for (let k = 2; k < 17; k += 2) { if (pts[k][2] < zl) continue; const q = S[k], r = wid(k / 18) * 0.16; ctx.beginPath(); ctx.arc(q[0] - wid(k / 18) * 0.18, q[1] - r, r, 0, 7); ctx.fillStyle = evs ? 'rgba(210,150,255,0.5)' : 'rgba(120,210,170,0.45)'; ctx.fill(); }
     const h = S[18], q = S[16], ang = Math.atan2(h[1] - q[1], h[0] - q[0]);
-    const eye = dgHydraHead17(h, ang, IS * 1.0, clamp(roar * (1.2 - 0.1 * Math.abs(i - 2))), t, i);
-    dgEmitC(clipS, () => glow16(eye, IS * 0.35, '255,220,90', 0.85 * ri)); dgLight(eye, IS * 1.6, [255, 220, 90], 0.35 * ri, [clipS]);
+    const eye = dgHydraHead17(h, ang, IS * 1.0, clamp(roar * (1.2 - 0.1 * Math.abs(c))), t, i, evs ? 1 : 0);
+    dgEmitC(clipS, () => glow16(eye, IS * (evs ? 0.5 : 0.35), evs ? '255,60,120' : '255,220,90', 0.85 * ri)); dgLight(eye, IS * 1.6, [255, 220, 90], 0.35 * ri, [clipS]);
     const bq = ip(B[0], B[1], zl); for (let r = 0; r < 2; r++) { const u = (t * 0.7 + r * 0.5 + i * 0.13) % 1; ctx.beginPath(); ctx.ellipse(bq[0], bq[1], IS * (0.5 + 0.9 * u), IS * (0.25 + 0.45 * u), 0, 0, 7); ctx.strokeStyle = `rgba(150,230,220,${0.5 * (1 - u) * ri})`; ctx.lineWidth = Math.max(0.6, IS * 0.04); ctx.stroke(); }
   }
 }

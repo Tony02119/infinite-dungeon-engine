@@ -6,7 +6,7 @@ const MN21 = { c: [[-57.4, -2.3, 1.45], [-52.0, -1.6, 5.5], [-45.0, -3.3, 6.0], 
 function bez3(Q, u) { const v = 1 - u; return [0, 1, 2].map(i => v * v * v * Q[0][i] + 3 * v * v * u * Q[1][i] + 3 * v * u * u * Q[2][i] + u * u * u * Q[3][i]); }
 
 function dgMinus21(P, o) {                                                                   // Minus: a red dragon body, wings and tail; a green goblin head, big ears, two horns
-  const t = o.t || 0, a = clamp(o.a ?? 1), k = o.k || 1, f = o.f || 1, fly = clamp(o.fly || 0), grin = clamp(o.grin ?? 1), pop = o.pop ?? 1; if (a <= 0.01) return;
+  const ev = clamp(o.ev || 0, 0, 1.4), evs = (o.ev || 0) > 0, t = o.t || 0, a = clamp(o.a ?? 1), k = (o.k || 1) * (1 + 1.7 * ev), f = o.f || 1, fly = clamp(o.fly || 0), grin = clamp(o.grin ?? 1), pop = o.pop ?? 1; if (a <= 0.01) return;
   const c = ip(P[0], P[1], P[2]), s = IS * k * pop, lw = 0.045;
   ctx.save(); ctx.globalAlpha *= a * (1 - 0.92 * clamp(o.inv || 0)); ctx.translate(c[0], c[1]); ctx.scale(s * f, s); ctx.lineJoin = 'round'; ctx.lineCap = 'round'; ctx.strokeStyle = DGINK; ctx.lineWidth = lw;
   const fl = fly > 0.01 ? Math.sin(t * 16) : 0, bob = 0.03 * Math.sin(t * 5);
@@ -14,11 +14,11 @@ function dgMinus21(P, o) {                                                      
   const shape = (pts, fill) => { ctx.beginPath(); pts.forEach((q, i) => i ? ctx.lineTo(q[0], q[1]) : ctx.moveTo(q[0], q[1])); ctx.closePath(); ctx.fillStyle = fill; ctx.fill(); ctx.stroke(); };
   // the wings, behind: folded on the back when perched, spread and beating when he flies
   for (const side of [-1, 1]) {
-    const sp = lerp(0.25, 1, fly) * (1 + 0.35 * fl * side * 0 + 0.3 * fl), wx = -0.05 + side * 0.02, wy = -0.62, L = 0.62 * lerp(0.6, 1.25, fly);
+    const sp = lerp(0.25, 1, fly) * (1 + 0.35 * fl * side * 0 + 0.3 * fl), wx = -0.05 + side * 0.02, wy = -0.62, L = 0.62 * lerp(0.6, 1.25, fly) * (evs ? 1.3 : 1);
     const an = (side < 0 ? -2.35 : -0.75) + (side < 0 ? -1 : 1) * 0.0 - side * (1 - sp) * 0.9 * (side < 0 ? -1 : 1);
     const tip = [wx + Math.cos(an) * L, wy + Math.sin(an) * L - 0.25 * fl * fly], m1 = [wx + Math.cos(an + side * 0.5) * L * 0.8, wy + Math.sin(an + side * 0.5) * L * 0.8 + 0.15], m2 = [wx + Math.cos(an + side * 0.95) * L * 0.55, wy + Math.sin(an + side * 0.95) * L * 0.55 + 0.22];
     ctx.beginPath(); ctx.moveTo(wx, wy); ctx.lineTo(tip[0], tip[1]); ctx.quadraticCurveTo(lerp(tip[0], m1[0], 0.5), lerp(tip[1], m1[1], 0.5) + 0.08, m1[0], m1[1]); ctx.quadraticCurveTo(lerp(m1[0], m2[0], 0.5), lerp(m1[1], m2[1], 0.5) + 0.07, m2[0], m2[1]); ctx.quadraticCurveTo(wx, wy + 0.25, wx, wy + 0.12); ctx.closePath();
-    ctx.fillStyle = side < 0 ? '#8e1f22' : '#b8322a'; ctx.fill(); ctx.stroke();
+    ctx.fillStyle = evs ? (side < 0 ? '#c2400e' : '#ff7a1e') : side < 0 ? '#8e1f22' : '#b8322a'; ctx.fill(); ctx.stroke();
     ctx.beginPath(); ctx.moveTo(wx, wy); ctx.lineTo(m1[0], m1[1]); ctx.moveTo(wx, wy); ctx.lineTo(m2[0], m2[1]); ctx.lineWidth = lw * 0.7; ctx.stroke(); ctx.lineWidth = lw;
   }
   // the tail with its spade
@@ -32,7 +32,7 @@ function dgMinus21(P, o) {                                                      
   ctx.beginPath(); ctx.ellipse(0.05, -0.33, 0.11, 0.18, 0, 0, 7); ctx.fillStyle = '#f2d08a'; ctx.fill();
   for (let i = 0; i < 3; i++) { ctx.beginPath(); ctx.moveTo(-0.03, -0.45 + i * 0.09); ctx.quadraticCurveTo(0.05, -0.42 + i * 0.09, 0.13, -0.45 + i * 0.09); ctx.lineWidth = lw * 0.5; ctx.strokeStyle = 'rgba(140,70,30,0.7)'; ctx.stroke(); }
   ctx.lineWidth = lw; ctx.strokeStyle = DGINK;
-  const mk = clamp(o.mark || 0); if (mk > 0.01) { ctx.save(); ctx.globalAlpha *= mk; ctx.fillStyle = '#ff2030'; ctx.beginPath(); ctx.arc(0.05, -0.4, 0.035, 0, 7); ctx.fill(); ctx.beginPath(); ctx.moveTo(0.03, -0.39); ctx.lineTo(0.07, -0.39); ctx.lineTo(0.08, -0.3); ctx.lineTo(0.02, -0.3); ctx.closePath(); ctx.fill(); ctx.restore(); }   // the clue: a red keyhole on his belly
+  const mk = clamp(o.mark || 0); if (mk > 0.01) { ctx.save(); ctx.globalAlpha *= mk; ctx.fillStyle = evs ? '#fff6c8' : '#ff2030'; ctx.beginPath(); ctx.arc(0.05, -0.4, 0.035, 0, 7); ctx.fill(); ctx.beginPath(); ctx.moveTo(0.03, -0.39); ctx.lineTo(0.07, -0.39); ctx.lineTo(0.08, -0.3); ctx.lineTo(0.02, -0.3); ctx.closePath(); ctx.fill(); ctx.restore(); }   // the clue: a red keyhole on his belly
   // goblin arms
   for (const [ax, sg] of [[-0.17, -1], [0.17, 1]]) { const up = fly * 0.15; ctx.beginPath(); ctx.moveTo(ax, -0.46); ctx.lineTo(ax + sg * 0.1, -0.33 - up); ctx.lineWidth = 0.09; ctx.stroke(); ctx.lineWidth = 0.05; ctx.strokeStyle = '#78b83e'; ctx.stroke(); ctx.lineWidth = lw; ctx.strokeStyle = DGINK;
     ctx.beginPath(); ctx.arc(ax + sg * 0.1, -0.32 - up, 0.04, 0, 7); ctx.fillStyle = '#78b83e'; ctx.fill(); ctx.stroke(); }
@@ -40,7 +40,7 @@ function dgMinus21(P, o) {                                                      
   ctx.save(); ctx.translate(0.03, -0.78);
   shape([[-0.16, -0.02], [-0.52, -0.2 - 0.04 * Math.sin(t * 3)], [-0.14, 0.1]], '#78b83e'); shape([[0.18, -0.02], [0.5, -0.22 + 0.04 * Math.sin(t * 3 + 1)], [0.16, 0.1]], '#78b83e');   // big ears
   ctx.beginPath(); ctx.moveTo(-0.3, -0.13); ctx.lineTo(-0.2, -0.05); ctx.moveTo(0.3, -0.14); ctx.lineTo(0.21, -0.05); ctx.strokeStyle = 'rgba(40,80,20,0.6)'; ctx.stroke(); ctx.strokeStyle = DGINK;
-  shape([[-0.08, -0.17], [-0.15, -0.36], [-0.01, -0.2]], '#f2e2b0'); shape([[0.07, -0.18], [0.12, -0.37], [0.13, -0.17]], '#f2e2b0');                         // two dragon horns
+  if (evs) { for (const sg of [-1, 1]) { shape([[sg * 0.06 + 0.02, -0.16], [sg * 0.2 + 0.02, -0.36], [sg * 0.17 + 0.02, -0.56], [sg * 0.33 + 0.02, -0.34], [sg * 0.15 + 0.02, -0.12]], '#ffd24a'); } shape([[-0.03, -0.18], [0.02, -0.38], [0.07, -0.18]], '#ffd24a'); } else { shape([[-0.08, -0.17], [-0.15, -0.36], [-0.01, -0.2]], '#f2e2b0'); shape([[0.07, -0.18], [0.12, -0.37], [0.13, -0.17]], '#f2e2b0'); }                         // two dragon horns
   ctx.beginPath(); ctx.ellipse(0, 0, 0.2, 0.18, 0, 0, 7); ctx.fillStyle = '#86c84a'; ctx.fill(); ctx.stroke();
   ctx.beginPath(); ctx.ellipse(0.12, 0.05, 0.08, 0.06, 0, 0, 7); ctx.fillStyle = '#6aa832'; ctx.fill();                                                           // snout
   for (const ex of [-0.07, 0.09]) { ctx.beginPath(); ctx.ellipse(ex, -0.03, 0.055, 0.06, 0, 0, 7); ctx.fillStyle = '#fff2a0'; ctx.fill(); ctx.stroke(); ctx.beginPath(); ctx.ellipse(ex + 0.015, -0.025, 0.018, 0.04, 0, 0, 7); ctx.fillStyle = '#c01818'; ctx.fill(); }
@@ -50,7 +50,7 @@ function dgMinus21(P, o) {                                                      
   if ((o.book || 0) > 0.01 && typeof dgMinusBook22 === 'function') dgMinusBook22(o, t, lw);                                    // Day 22: the book in his hands
   ctx.restore();
   const eye = ip(P[0], P[1], P[2]), ec = [eye[0] + f * 0.04 * s, eye[1] - 0.81 * s + bob * s];
-  const fx_ = (fn) => (o.clip ? dgEmitC(o.clip, fn) : (o.direct ? fn() : dgEmit(fn))); fx_(() => { glow16(ec, s * 0.4, '255,200,80', 0.35 * a * (1 - clamp(o.inv || 0)) * (o.fxk ?? 1)); if (typeof dgMinusFx22 === 'function') dgMinusFx22(o, t, ec, s, f, a); if (mk > 0.01) glow16([ec[0] + f * 0.02 * s, ec[1] + 0.45 * s], s * 0.25, '255,20,40', mk);
+  const fx_ = (fn) => (o.clip ? dgEmitC(o.clip, fn) : (o.direct ? fn() : dgEmit(fn))); if (evs) { const W_ = (x, y) => [eye[0] + f * x * s, eye[1] + (y + bob) * s]; fx_(() => { for (const [x, y, z_, n_] of [[-0.42, -1.02, 0.3, 8], [0.5, -1.05, 0.3, 8], [-0.3, -0.72, 0.22, 6], [0.03, -1.12, 0.2, 7], [-0.62, -0.42, 0.16, 6]]) fire24(W_(x, y), s * z_, t, 2751 + Math.round(x * 90), '255,240,160', '255,90,20', n_, a); glow16(W_(0.05, -0.4), s * 0.14, '255,230,140', 0.3 * a); glow16(W_(0, -0.5), s * 1.3, '255,110,40', 0.16 * a); }); if (!o.direct) dgLight(W_(0, -0.6), IS * k * 3.0, [255, 190, 130], 0.32 * a); } fx_(() => { glow16(ec, s * 0.4, '255,200,80', 0.35 * a * (1 - clamp(o.inv || 0)) * (o.fxk ?? 1)); if (typeof dgMinusFx22 === 'function') dgMinusFx22(o, t, ec, s, f, a); if (mk > 0.01) glow16([ec[0] + f * 0.02 * s, ec[1] + 0.45 * s], s * 0.25, '255,20,40', mk);
     const pf = clamp(o.puff || 0); if (pf > 0.01) { ctx.save(); ctx.globalCompositeOperation = 'lighter'; for (let i = 0; i < 7; i++) { const ph = clamp(pf * 1.3 - i * 0.04), x = ec[0] + f * s * (0.25 + ph * 0.9), y = ec[1] + s * 0.08 + (hash(i, 77) - 0.5) * s * 0.4 * ph;
       ctx.beginPath(); ctx.arc(x, y, s * (0.07 + 0.16 * ph), 0, 7); ctx.fillStyle = `rgba(255,${150 + 80 * hash(i, 9)},40,${0.7 * (1 - ph) * Math.sin(PI * pf)})`; ctx.fill(); } ctx.restore(); } });
 }

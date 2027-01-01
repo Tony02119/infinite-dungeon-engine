@@ -254,10 +254,10 @@ function dgTunWall(u, a0, t) {
 }
 // ---------------------------------------------------------------- the Minotaur (3.4 m, horns to 4 m), facing +x; o: rise walk run roar swing ph eye steam a k sniff
 function dgMinotaur(P, o) {
-  o = o || {}; const f = o.f || 1, t = o.t || 0, k = o.k || 1, a = clamp(o.a ?? 1), rise = clamp(o.rise ?? 1), walk = clamp(o.walk || 0), run = clamp(o.run || 0), roar = clamp(o.roar || 0), sw = clamp(o.swing || 0), ph = o.ph ?? t * 5.5, eye = clamp(o.eye ?? 1), sniff = clamp(o.sniff || 0); if (a <= 0.01) return null;
+  o = o || {}; const evs = o.ev ?? evOn('evMn'), f = o.f || 1, t = o.t || 0, k = (o.k || 1) * (evs ? 1 + 0.26 * (o.ev ?? evPop('evMn')) : 1), a = clamp(o.a ?? 1), rise = clamp(o.rise ?? 1), walk = clamp(o.walk || 0), run = clamp(o.run || 0), roar = clamp(o.roar || 0), sw = clamp(o.swing || 0), ph = o.ph ?? t * 5.5, eye = clamp(o.eye ?? 1), sniff = clamp(o.sniff || 0); if (a <= 0.01) return null;
   dgShadow(P, 0.95 * k, 0.45 * a);
-  const mv = Math.max(walk, run), bob = Math.abs(Math.sin(ph)) * 0.08 * mv, crouch = 0.95 * (1 - eo3(rise)), lean = 0.22 * run + 0.06 * walk - 0.12 * roar + 0.18 * (1 - rise), FUR = '#5b3a2a', FURD = '#3e271c', FURL = '#86593c', MUZ = '#a37a5a', HORN = '#eadcc0';
-  let eyeP = null, nose = null, axe = null;
+  const mv = Math.max(walk, run), bob = Math.abs(Math.sin(ph)) * 0.08 * mv, crouch = 0.95 * (1 - eo3(rise)), lean = 0.22 * run + 0.06 * walk - 0.12 * roar + 0.18 * (1 - rise), FUR = evs ? '#3a2732' : '#5b3a2a', FURD = evs ? '#22161f' : '#3e271c', FURL = evs ? '#5a3844' : '#86593c', MUZ = evs ? '#6e4a50' : '#a37a5a', HORN = evs ? '#ffb04a' : '#eadcc0';
+  let eyeP = null, nose = null, axe = null, hnA = null, hnB = null, axB = null, lava = null;
   const p = dgIn(P, f, k, () => {
     ctx.globalAlpha *= a; const legs = (side) => { const s = side ? 1 : -1, sw2 = Math.sin(ph + (side ? 0 : PI)) * (0.32 * walk + 0.55 * run), lift = Math.max(0, Math.cos(ph + (side ? 0 : PI))) * (0.12 * walk + 0.22 * run), hx = side ? 0.12 : -0.18, hy = -1.55 + crouch;
       const sc = (1.55 - crouch) / 1.55, col = side ? FUR : FURD; ctx.save(); ctx.translate(hx, hy); ctx.rotate(sw2 * 0.5); ctx.scale(1, sc);
@@ -276,6 +276,7 @@ function dgMinotaur(P, o) {
     ctx.beginPath(); ctx.moveTo(-0.38, -1.6); ctx.quadraticCurveTo(-0.62, -2.2, -0.62, -2.62); ctx.quadraticCurveTo(-0.3, -3.0, 0.32, -2.92); ctx.quadraticCurveTo(0.78, -2.78, 0.72, -2.4); ctx.quadraticCurveTo(0.52, -1.9, 0.4, -1.6); ctx.closePath(); dgBlobF(FUR, 0.035);   // torso
     ctx.beginPath(); ctx.moveTo(0.05, -2.7); ctx.quadraticCurveTo(0.52, -2.74, 0.62, -2.42); ctx.quadraticCurveTo(0.56, -2.18, 0.2, -2.2); ctx.quadraticCurveTo(0.02, -2.36, 0.05, -2.7); ctx.closePath(); ctx.fillStyle = FURL; ctx.fill();            // chest
     ctx.strokeStyle = 'rgba(40,24,16,0.6)'; ctx.lineWidth = 0.025; ctx.beginPath(); ctx.moveTo(0.22, -2.12); ctx.lineTo(0.3, -1.72); ctx.moveTo(0.1, -2.0); ctx.quadraticCurveTo(0.26, -1.96, 0.42, -2.02); ctx.moveTo(0.08, -1.84); ctx.quadraticCurveTo(0.26, -1.8, 0.4, -1.86); ctx.stroke();
+    if (evs) { ctx.lineCap = 'round'; for (const [w_, c_] of [[0.09, '#c2280e'], [0.045, '#ffc23a']]) { ctx.strokeStyle = c_; ctx.lineWidth = w_; ctx.beginPath(); ctx.moveTo(0.3, -2.78); ctx.lineTo(0.16, -2.5); ctx.lineTo(0.34, -2.28); ctx.lineTo(0.2, -1.96); ctx.lineTo(0.3, -1.76); ctx.moveTo(0.16, -2.5); ctx.lineTo(-0.14, -2.36); ctx.lineTo(-0.3, -2.06); ctx.moveTo(0.34, -2.28); ctx.lineTo(0.56, -2.18); ctx.moveTo(-0.14, -2.36); ctx.lineTo(-0.42, -2.52); ctx.stroke(); } }      // Day 24: lava under the hide
     ctx.beginPath(); ctx.moveTo(-0.44, -1.7); ctx.lineTo(0.46, -1.7); ctx.lineTo(0.44, -1.56); ctx.lineTo(-0.42, -1.56); ctx.closePath(); dgBlobF('#3a2a20', 0.025);   // belt, skull buckle, loincloth
     for (const x of [-0.3, -0.1, 0.36]) { ctx.beginPath(); ctx.arc(x, -1.63, 0.025, 0, 7); ctx.fillStyle = '#b8b0a0'; ctx.fill(); }
     ctx.beginPath(); ctx.moveTo(0.02, -1.56); ctx.lineTo(0.36, -1.56); ctx.lineTo(0.3, -1.06 + 0.04 * Math.sin(ph)); ctx.lineTo(0.08, -1.08 + 0.04 * Math.sin(ph)); ctx.closePath(); dgBlobF('#6a1e22', 0.025);
@@ -311,7 +312,7 @@ function dgMinotaur(P, o) {
     // where the eyes and the nose are, for the glows (frame of the sprite)
     const R = (x, y, rot, ox, oy) => { x *= 1.28; y *= 1.28; return [ox + x * Math.cos(rot) - y * Math.sin(rot), oy + x * Math.sin(rot) + y * Math.cos(rot)]; };
     const e0 = R(0.21, -0.22, ht, 0.36, -2.8), n0 = R(0.62, -0.1, ht, 0.36, -2.8), lr = (q) => { const c = Math.cos(lean), s = Math.sin(lean), y = q[1] + 1.55; return [q[0] * c - y * s, q[0] * s + y * c - 1.55 + crouch]; };
-    eyeP = lr(e0); nose = lr(n0); axe = lr([nh[0], nh[1]]);
+    eyeP = lr(e0); nose = lr(n0); axe = lr([nh[0], nh[1]]); if (evs) { hnA = lr(R(0.1, -1.0, ht, 0.36, -2.8)); hnB = lr(R(-0.02, -1.02, ht, 0.36, -2.8)); axB = lr([nh[0] + Math.sin(ang) * 1.7, nh[1] - Math.cos(ang) * 1.7]); lava = lr([0.2, -2.3]); }
     ctx.restore();
     legs(1);                                                                                                       // the near leg, in front
   });
@@ -322,6 +323,7 @@ function dgMinotaur(P, o) {
     const g = ctx.createRadialGradient(x, y, 0, x, y, r); g.addColorStop(0, `rgba(235,235,245,${0.5 * (1 - v) * st})`); g.addColorStop(1, 'rgba(235,235,245,0)'); ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill(); }
     if (roar > 0.2) { for (let i = 0; i < 3; i++) { const u = (t * 2.2 + i / 3) % 1, x = N[0] + f * s * (0.3 + 1.6 * u), y = N[1] + s * 0.05 - s * 0.25 * u, r = s * (0.12 + 0.5 * u); const g = ctx.createRadialGradient(x, y, 0, x, y, r); g.addColorStop(0, `rgba(240,240,250,${0.38 * (1 - u) * roar})`); g.addColorStop(1, 'rgba(240,240,250,0)'); ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill(); } } });
   if (ey > 0.01) dgLight(E, IS * 2.2 * k, [255, 60, 50], 0.5 * ey, o.lclip);
+  if (evs && hnA) { const HA = W(hnA), HB = W(hnB), AB = W(axB), LV = W(lava); dgEmitC(o.clip, () => { fire24(HA, s * 0.34, t, 2711, '255,236,150', '255,96,24', 8, a); fire24(HB, s * 0.28, t, 2721, '255,236,150', '255,96,24', 6, a); fire24(AB, s * 0.62, t, 2731, '255,236,150', '255,90,20', 12, a); glow16(LV, s * 0.8, '255,110,30', 0.45 * a); }); dgLight(HA, IS * 4 * k, [255, 140, 60], 0.8 * a, o.lclip); dgLight(AB, IS * 4 * k, [255, 140, 60], 0.8 * a, o.lclip); }
   return { p, eye: E, nose: N, hand: W(axe) };
 }
 // ---------------------------------------------------------------- the two forms Zero can take (his vote): shapes as in DGFORMS (x across, y up, metres)

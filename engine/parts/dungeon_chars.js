@@ -21,7 +21,8 @@ function dgZeroEyes(o, lit) {                                                   
     if (blink < 0.75) { ctx.beginPath(); ctx.ellipse(ex + lx + 0.012, -0.885 + ly, 0.024 + 0.02 * fear * 0 + (o.wide ? 0.012 : 0), 0.078 * (1 - blink) * (1 - 0.35 * fear), 0, 0, 2 * PI); ctx.fillStyle = '#1a1206'; ctx.fill(); ctx.beginPath(); ctx.arc(ex + lx - 0.028, -0.925 + ly, 0.022, 0, 7); ctx.fillStyle = 'rgba(255,255,255,0.95)'; ctx.fill(); } }
 }
 function dgZero(P, o) {
-  o = o || {}; const f = o.f || 1, t = o.t || 0, run = clamp(o.run || 0), ph = o.ph ?? t * 15, ears = clamp(o.ears ?? 0, -1, 1), mouth = o.mouth || 0, fear = clamp(o.fear || 0), k = (o.k || 1) * (o.pop ?? 1), sit = clamp(o.sit || 0), hat = clamp(o.hat || 0), coin = clamp(o.coin || 0), pick = clamp(o.pick || 0), sham = clamp(o.sham || 0), staff = clamp(o.staff || 0), cast = clamp(o.cast || 0);
+  o = o || {}; if ((o.orc ?? sv('zorc', 0)) > 0.5) return dgOrc24(P, { t: o.t, f: o.f, k: sv('zok', 1), pop: o.pop, run: o.run, ph: o.ph, clip: o.clip, glow: o.glow, roar: sv('zroar', 0), grab: sv('zgrab', 0), punch: sv('zpunch', 0), raise: sv('zraise', 0), staff: sv('zostf', 1) });      // Day 24: the ORC KING
+  const f = o.f || 1, t = o.t || 0, run = clamp(o.run || 0), ph = o.ph ?? t * 15, ears = clamp(o.ears ?? 0, -1, 1), mouth = o.mouth || 0, fear = clamp(o.fear || 0), k = (o.k || 1) * (o.pop ?? 1), sit = clamp(o.sit || 0), hat = clamp(o.hat || 0), coin = clamp(o.coin || 0), pick = clamp(o.pick || 0), sham = clamp(o.sham || 0), staff = clamp(o.staff || 0), cast = clamp(o.cast || 0);
   if (k <= 0.01) return; dgShadow(P, 0.36 * k, 0.4);
   const SHC = ['#5b3ba0', '#3c2670', '#7a58c8'];                                            // Day 8: the goblin shaman (robe, hood, bone staff, violet eyes)
   const hop = Math.abs(Math.sin(ph)) * 0.09 * run, shake = fear * 0.012 * Math.sin(t * 60), sw = Math.sin(ph) * 0.19 * run, breathe = 0.008 * Math.sin(t * 2.4), skin = '#82bc52', skinD = '#5c9440', skinL = '#a2d86a';
@@ -175,11 +176,11 @@ function dgBonePile(P, a, sd) { if (a <= 0.01) return; const p = ip(P[0], P[1], 
   ctx.beginPath(); ctx.arc(p[0] + 0.06 * s, p[1] - 0.14 * s, 0.15 * s, 0, 7); ctx.fillStyle = '#ece6d4'; ctx.fill(); ctx.strokeStyle = DGINK; ctx.lineWidth = Math.max(0.5, s * 0.025); ctx.stroke(); ctx.fillStyle = '#18141c'; for (const dx of [0.0, 0.11]) { ctx.beginPath(); ctx.arc(p[0] + dx * s, p[1] - 0.15 * s, 0.04 * s, 0, 7); ctx.fill(); }
   ctx.restore(); }
 function dgSkeleton(P, o) {
-  o = o || {}; const f = o.f || 1, t = o.t || 0, r = clamp(o.rise ?? 1), k = o.k || 1, adv = clamp(o.adv || 0), walk = clamp(o.walk || 0), carry = clamp(o.carry || 0), fl = clamp(o.flare || 0); if (r <= 0.02) return;
-  const arm = clamp(o.arm || 0), swk = o.swk || 0, ward = clamp(o.ward || 0), rg = clamp(o.rune ?? 0.6); let bB = null, bT = null;
+  o = o || {}; const evs = o.ev ?? evOn('evSk'), f = o.f || 1, t = o.t || 0, r = clamp(o.rise ?? 1), k = (o.k || 1) * (evs ? 1 + 0.32 * (o.ev ?? evPop('evSk')) : 1), adv = clamp(o.adv || 0), walk = clamp(o.walk || 0), carry = clamp(o.carry || 0), fl = clamp(o.flare || 0); if (r <= 0.02) return;
+  const arm = evs ? 0 : clamp(o.arm || 0), swk = evs ? 0 : o.swk || 0, ward = clamp(o.ward || 0), rg = clamp(o.rune ?? 0.6); let bB = null, bT = null;
   const e = eOutBack(clamp((r - 0.1) / 0.9), 1.5), rattle = (r < 1 ? 0.03 * Math.sin(t * 70 + (o.sd || 0)) : 0), atk = adv > 0.05 ? Math.sin(t * 9 + (o.sd || 0)) : 0;
   dgShadow(P, 0.36 * k * e, 0.36);
-  const p = dgIn(P, f, k, () => { ctx.translate(rattle, 0); ctx.beginPath(); ctx.rect(-1.2, -2.2, 2.4, 2.22); ctx.clip(); ctx.translate(0, 1.7 * (1 - e)); ctx.rotate(0.12 * adv + 0.04 * Math.sin(t * 3 + (o.sd || 0)));
+  const p = dgIn(P, f, k, () => { ctx.translate(rattle, 0); ctx.beginPath(); ctx.rect(-1.6, -3, 3.2, 3.02); ctx.clip(); ctx.translate(0, 1.7 * (1 - e)); ctx.rotate(0.12 * adv + 0.04 * Math.sin(t * 3 + (o.sd || 0))); if (evs) rpCloak24(t, o.sd || 0, 0);
     const B = '#ebe6d6', bone = (x0, y0, x1, y1, w) => { ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.strokeStyle = DGINK; ctx.lineWidth = (w || 0.055) + 0.04; ctx.stroke(); ctx.strokeStyle = B; ctx.lineWidth = w || 0.055; ctx.stroke(); };
     const sw = 0.14 * Math.sin((o.ph ?? t * 8) + (o.sd || 0)) * Math.max(adv, walk); ctx.translate(0, -Math.abs(Math.sin((o.ph ?? t * 8) + (o.sd || 0))) * 0.04 * walk);
     bone(-0.09, -0.6, -0.11 - sw, -0.3); bone(-0.11 - sw, -0.3, -0.1 - sw, -0.03); bone(0.09, -0.6, 0.12 + sw, -0.3); bone(0.12 + sw, -0.3, 0.13 + sw, -0.03); bone(-0.16, -0.03, -0.02 - sw, -0.03, 0.05); bone(0.08 + sw, -0.03, 0.22 + sw, -0.03, 0.05);
@@ -192,17 +193,19 @@ function dgSkeleton(P, o) {
     const ha = lerp(-0.2, -1.5, clamp(0.4 * adv + 0.5 * adv * (0.5 + 0.5 * atk))), hx = 0.2 + 0.26 * Math.cos(ha), hy = -1.1 + 0.26 * Math.sin(ha) + 0.3; if (!carry) { bone(0.2, -1.1, 0.34, -0.9); bone(0.34, -0.9, o.nosword ? 0.3 : hx + 0.16, o.nosword ? -0.62 : hy - 0.1); }
     const srot = lerp(0.5, -0.5, adv) + 0.9 * adv * atk; ctx.save(); if (carry || o.nosword) ctx.globalAlpha = 0; ctx.translate(hx + 0.16, hy - 0.1); ctx.rotate(srot);
     if (swk && typeof dgDarkBlade === 'function') { dgDarkBlade(swk, t, (o.sd || 0) * 13); bB = [hx + 0.16 + Math.sin(srot) * 0.08, hy - 0.1 - Math.cos(srot) * 0.08]; bT = [hx + 0.16 + Math.sin(srot) * 0.78, hy - 0.1 - Math.cos(srot) * 0.78]; }
+    else if (evs) rpScythe24(t);
     else { ctx.beginPath(); ctx.moveTo(-0.035, 0.04); ctx.lineTo(-0.03, -0.66); ctx.lineTo(0.0, -0.76); ctx.lineTo(0.035, -0.62); ctx.lineTo(0.035, 0.04); ctx.closePath(); dgBlobF('#9a7a62', 0.02); ctx.beginPath(); ctx.rect(-0.11, 0.0, 0.22, 0.045); dgBlobF('#5a4636', 0.018); } ctx.restore();
     ctx.beginPath(); ctx.moveTo(-0.21, -1.36); ctx.bezierCurveTo(-0.23, -1.66, 0.25, -1.66, 0.23, -1.36); ctx.bezierCurveTo(0.22, -1.24, 0.16, -1.2, 0.14, -1.14); ctx.lineTo(-0.1, -1.14); ctx.bezierCurveTo(-0.13, -1.2, -0.2, -1.24, -0.21, -1.36); ctx.closePath(); dgBlobF(B);
     for (const ex of [-0.06, 0.12]) { ctx.beginPath(); ctx.ellipse(ex, -1.38, 0.06, 0.07, 0, 0, 2 * PI); ctx.fillStyle = '#16121a'; ctx.fill(); } ctx.beginPath(); ctx.moveTo(0.03, -1.3); ctx.lineTo(0.0, -1.24); ctx.lineTo(0.06, -1.24); ctx.closePath(); ctx.fillStyle = '#16121a'; ctx.fill();
     for (let i = 0; i < 4; i++) { ctx.beginPath(); ctx.moveTo(-0.07 + i * 0.06, -1.2); ctx.lineTo(-0.07 + i * 0.06, -1.14); ctx.strokeStyle = DGINK; ctx.lineWidth = 0.014; ctx.stroke(); }
     if (arm > 0.01 && typeof dgRuneArmor === 'function') dgRuneArmor(arm, rg, 2);
+    if (evs) rpCloak24(t, o.sd || 0, 1);
   });
   const s = IS * k, lit = clamp((r - 0.75) / 0.25), SW = q => [p[0] + (q[0] + rattle) * s * f, p[1] + (q[1] + 1.7 * (1 - e)) * s];
   if (lit > 0.02 && swk && bB && typeof dgBladeFx === 'function') dgBladeFx(swk, SW(bB), SW(bT), t, 8300 + Math.round((o.sd || 0) * 7), o.clip, lit);
   if (lit > 0.02 && arm > 0.3) dgEmitC(o.clip, () => { const c = SW([0.02, -0.95]), h = SW([0.03, -1.48]), g = rg * arm; glow16(c, s * (0.22 + 0.5 * ward), '120,210,255', 0.45 * g + 0.6 * ward); glow16(h, s * 0.14, '120,210,255', 0.35 * g); });
   if (ward > 0.01 && typeof dgWard === 'function') dgEmitC(o.clip, () => dgWard(SW([0.02, -0.85]), s * 0.95, ward, t));
-  if (lit > 0.02) dgEmitC(o.clip, () => { for (const ex of [-0.06, 0.12]) { const q = [p[0] + (ex + rattle) * s * f, p[1] + (-1.38 + 1.7 * (1 - e)) * s]; ctx.beginPath(); ctx.arc(q[0], q[1], Math.max(0.6, s * 0.035), 0, 7); const ey = clamp(o.eye || 0); ctx.fillStyle = `rgba(${lerp(255, 160, ey) | 0},${lerp(90, 255, ey) | 0},${lerp(80, 170, ey) | 0},${lit})`; ctx.fill(); glow16(q, s * (0.3 + 0.6 * fl), `${lerp(255, 70, ey) | 0},${lerp(60, 255, ey) | 0},${lerp(50, 130, ey) | 0}`, Math.min(1, (0.8 + 0.5 * fl) * lit)); } });
+  if (lit > 0.02) dgEmitC(o.clip, () => { for (const ex of [-0.06, 0.12]) { const q = [p[0] + (ex + rattle) * s * f, p[1] + (-1.38 + 1.7 * (1 - e)) * s]; ctx.beginPath(); ctx.arc(q[0], q[1], Math.max(0.6, s * 0.035), 0, 7); const ey = evs ? 1 : clamp(o.eye || 0); ctx.fillStyle = `rgba(${lerp(255, 160, ey) | 0},${lerp(90, 255, ey) | 0},${lerp(80, 170, ey) | 0},${lit})`; ctx.fill(); glow16(q, s * (0.3 + 0.6 * fl), `${lerp(255, 70, ey) | 0},${lerp(60, 255, ey) | 0},${lerp(50, 130, ey) | 0}`, Math.min(1, (0.8 + 0.5 * fl) * lit)); } });
 }
 // ---------------------------------------------------------------- where everybody is
 let DGHP = null;                                                                                  // the way of the heroes: the path on the surface, the cave, the coiled tunnel down to the ledge of the Heart room (points, cumulated lengths on the map)
@@ -260,6 +263,7 @@ function dgActors(zone, t) {
   if (typeof dgActorsR === 'function') for (const a of dgActorsR(zone, t, clipS, lclip)) out.push(a);
   if (typeof dgActorsT === 'function') for (const a of dgActorsT(zone, t, clipS, lclip)) out.push(a);
   if (typeof dgActorsZ23 === 'function') for (const a of dgActorsZ23(zone, t, clipS, lclip)) out.push(a);
+  if (typeof dgActorsZ24 === 'function') for (const a of dgActorsZ24(zone, t, clipS, lclip)) out.push(a);
   return out;
 }
 // ---------------------------------------------------------------- props of the chamber: bone piles, the loot the heroes left
